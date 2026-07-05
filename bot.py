@@ -45,7 +45,7 @@ def load_db():
         try:
             with open(DB_FILE, 'r', encoding='utf-8') as f:
                 return json.load(f)
-        except:
+        except Exception:
             pass
     return {'sent_news': [], 'sent_magazines': []}
 
@@ -64,7 +64,7 @@ def translate(text, context='news'):
         r = client.chat.completions.create(
             model=MODEL_NAME,
             messages=[
-                {'role': 'system', 'content': 'Just translate to fluent Persian. Keep PCB, SMT, AI in English.'},
+                {'role': 'system', 'content': 'Just translate to fluent Persian. Keep PCB, SMT, AI, IPC in English.'},
                 {'role': 'user', 'content': context + chr(10) + chr(10) + text},
             ],
             max_tokens=600,
@@ -81,16 +81,23 @@ def send_telegram(text, photo_url=None):
     payload = {'chat_id': TELEGRAM_CHAT_ID, 'parse_mode': 'HTML', 'disable_web_page_preview': True}
     try:
         if photo_url:
-            payload['photo'] = photo_url
-            payload['caption'] = text[:1024]
-            r = requests.post(base + '/sendPhoto', json=payload, timeout=30)
-        else:
-            payload['text'] = text[:4096]
-            r = requests.post(base + '/sendMessage', json=payload, timeout=30)
+            try:
+                payload['photo'] = photo_url
+                payload['caption'] = text[:1024]
+                r = requests.post(base + '/sendPhoto', json=payload, timeout=20)
+                if r.status_code == 200:
+                    logger.info('Sent photo to Telegram')
+                    return True
+                logger.warning('Photo failed: %s', r.status_code)
+            except Exception as e:
+                logger.warning('Photo error: %s', e)
+
+        payload['text'] = text[:4096]
+        r = requests.post(base + '/sendMessage', json=payload, timeout=20)
         if r.status_code == 200:
-            logger.info('Sent to Telegram')
+            logger.info('Sent message to Telegram')
             return True
-        logger.warning('Telegram %s', r.status_code)
+        logger.warning('Message failed: %s', r.status_code)
     except Exception as e:
         logger.error('Telegram error: %s', e)
     return False
@@ -131,7 +138,7 @@ def scrape_landing_pages():
                     summary = next_h4.get_text(strip=True)
                 items.append({'title': title, 'link': full_url, 'category': category, 'summary_en': summary, 'image_url': img_url})
         except Exception as e:
-            logger.error('Scrape error: %s', e)
+            logger.error('Scrape error %s: %s', category, e)
     return items
 
 
@@ -174,13 +181,13 @@ def scrape_magazines():
             all_h = soup.find_all(['h2', 'h3'])
             for i, h in enumerate(all_h):
                 text = h.get_text(strip=True)
-                if not re.match(r'(January|February|March|April|May|June|July|August|September|October|November|December)' + chr(92) + 's+' + chr(92) + 'd{4}', text):
+                if not re.match(r'(January|February|March|April|May|June|July|August|September|October|November|December)\s+\d{4}', text):
                     continue
                 issue_date = text.strip()
                 issue_title = ''
                 if i + 1 < len(all_h):
                     nt = all_h[i + 1].get_text(strip=True)
-                    if not re.match(r'(January|February|March|April|May|June|July|August|September|October|November|December)' + chr(92) + 's+' + chr(92) + 'd{4}', nt):
+                    if not re.match(r'(January|February|March|April|May|June|July|August|September|October|November|December)\s+\d{4}', nt):
                         issue_title = nt
                 pdf_link = None
                 image_url = None
@@ -224,15 +231,17 @@ def fetch_article_content(url):
                 img_url = urllib.parse.urljoin(url, src)
                 break
         return content, img_url
-    except:
+    except Exception:
         return '', None
 
 
 def main():
     logger.info('Starting I-Connect007 News Bot')
     db = load_db()
+
     all_news = scrape_landing_pages() + scrape_newsletters()
     logger.info('Found %d items', len(all_news))
+
     sent_count = 0
     for item in all_news:
         if item['link'] in db['sent_news']:
@@ -245,16 +254,20 @@ def main():
                 img_url = fetched_img
         if not content:
             content = item['title']
-        title_fa = translate(item['title'], 'Translate to Persian')
-        summary_fa = translate(content[:800], 'Summarize in Persian')
+
+        title_fa = translate(item['title'], 'Translate title to Persian')
+        summary_fa = translate(content[:800], 'Summarize this news in Persian')
+
         cat = item.get('category', '')
         msg = chr(128240) + ' <b>' + cat + '</b>' + chr(10) + chr(10) + '<b>' + title_fa + '</b>' + chr(10) + chr(10) + summary_fa + chr(10) + chr(10)
-        msg += "<a href='" + item['link'] + "'>Read more</a>"
+        msg += "<a href='" + item['link'] + "'>مشاهده خبر</a>"
+
         if send_telegram(msg, photo_url=img_url):
             db['sent_news'].append(item['link'])
             sent_count += 1
         if sent_count >= MAX_NEWS_PER_RUN:
             break
+
     magazines = scrape_magazines()
     for mag in magazines:
         mag_id = mag['magazine_name'] + '|' + mag['issue_date']
@@ -263,10 +276,17 @@ def main():
         summary_fa = translate('New magazine: ' + mag['magazine_name'] + ' ' + mag['issue_date'], 'Summarize topics')
         msg = chr(128218) + ' <b>' + mag['magazine_name'] + '</b>' + chr(10) + mag['issue_date'] + chr(10) + mag['issue_title'] + chr(10) + chr(10)
         msg += summary_fa + chr(10) + chr(10)
-        msg += "<a href='" + mag['pdf_link'] + "'>Download PDF</a>"
+        msg += "<a href='" + mag['pdf_link'] + "'>دانلود PDF</a>"
         if send_telegram(msg, photo_url=mag.get('image_url')):
             db['sent_magazines'].append(mag_id)
+
     save_db(db)
+
+    # Send notification if no news found
+    if sent_count == 0 and len(all_news) == 0:
+        no_news_msg = chr(128221) + ' <b>هیچ خبر جدیدی یافت نشد</b>' + chr(10) + chr(10) + 'امروز خبر جدیدی در سایت‌های I-Connect007 منتشر نشده است.'
+        send_telegram(no_news_msg)
+
     logger.info('Done: %d news sent', sent_count)
 
 

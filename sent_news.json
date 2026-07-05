@@ -1,14 +1,4 @@
 {
-  "sent_news": [
-    "https://iconnect007.com/article/150657/50-years-in-fehring-ats-invests-millions-in-future-of-site-in-austria/150654/pcb",
-    "https://iconnect007.com/article/150650/north-american-pcb-market-gains-momentum-with-160-book-to-bill-ratio-in-may/150647/pcb",
-    "https://iconnect007.com/article/150637/somacis-completes-acquisition-of-group-acb-expanding-european-pcb-manufacturing-network/150634/pcb",
-    "https://iconnect007.com/article/150615/chemcut-delivers-xli-ferric-chloride-etch-system-to-texas-nameplate/150612/pcb",
-    "https://iconnect007.com/article/150582/mks-expanding-manufacturing-capability-to-enable-next-wave-of-ai-build-out/150579/pcb"
-  ],
-  "sent_magazines": [
-    "I-Connect007|June 2026",
-    "SMT007|July 2026",
-    "PCB007|June 2026"
-  ]
+  "sent_news": [],
+  "sent_magazines": []
 }
