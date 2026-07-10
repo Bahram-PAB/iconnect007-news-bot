@@ -118,7 +118,7 @@ def translate(text, context='news'):
     while tried < len(OPENROUTER_API_KEYS):
         key = OPENROUTER_API_KEYS[_api_key_idx % len(OPENROUTER_API_KEYS)]
         try:
-            client = OpenAI(base_url='https://openrouter.ai/api/v1', api_key=key)
+            client = OpenAI(base_url='https://openrouter.ai/api/v1', api_key=key, timeout=15.0, max_retries=1)
             r = client.chat.completions.create(
                 model=MODEL_NAME,
                 messages=[
