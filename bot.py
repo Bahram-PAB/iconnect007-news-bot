@@ -1,6 +1,7 @@
-import os, json, re, urllib.parse, logging, requests
+import os, json, re, time, urllib.parse, logging, requests
 from bs4 import BeautifulSoup
 from openai import OpenAI
+import feedparser
 
 logging.basicConfig(level=logging.INFO, format='%(asctime)s [%(levelname)s] %(message)s')
 logger = logging.getLogger(__name__)
@@ -9,7 +10,7 @@ DB_FILE = 'sent_news.json'
 TELEGRAM_TOKEN = os.environ.get('TELEGRAM_TOKEN', '')
 TELEGRAM_CHAT_ID = os.environ.get('TELEGRAM_CHAT_ID', '')
 OPENROUTER_API_KEY = os.environ.get('OPENROUTER_API_KEY', '')
-MODEL_NAME = 'openrouter/free'
+MODEL_NAME = 'nvidia/nemotron-3-ultra-550b-a55b:free'
 
 HEADERS = {'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36'}
 
@@ -36,18 +37,70 @@ MAGAZINE_URLS = [
     'https://iconnect007.com/magazines/pcb-magazine',
     'https://iconnect007.com/magazines/design-magazine',
 ]
+RSS_SOURCES = [
+    {'name': 'Hackaday', 'url': 'https://hackaday.com/feed/', 'cat': 'IoT/Hacking'},
+    {'name': 'EEVBlog', 'url': 'https://eevblog.com/feed/', 'cat': 'EE Reviews'},
+    {'name': 'Embedded.com', 'url': 'https://embedded.com/feed/', 'cat': 'Embedded'},
+    {'name': 'EE Journal', 'url': 'https://www.eejournal.com/feed/', 'cat': 'FPGA/Embedded'},
+    {'name': 'Adafruit Blog', 'url': 'https://blog.adafruit.com/feed/', 'cat': 'IoT/Maker'},
+    {'name': 'RTL-SDR Blog', 'url': 'https://www.rtl-sdr.com/feed/', 'cat': 'SDR'},
+    {'name': 'SDRplay Blog', 'url': 'https://www.sdrplay.com/feed/', 'cat': 'SDR'},
+    {'name': 'Electronics Weekly', 'url': 'https://www.electronicsweekly.com/feed/', 'cat': 'Industry'},
+    {'name': 'Electronic Design', 'url': 'https://www.electronicdesign.com/rss', 'cat': 'RF/Power'},
+    {'name': 'All About Circuits', 'url': 'https://www.allaboutcircuits.com/feed/', 'cat': 'EE Education'},
+    {'name': 'CNX Software', 'url': 'https://www.cnx-software.com/feed/', 'cat': 'SBC/Embedded'},
+    {'name': 'Electronics-Lab', 'url': 'https://www.electronics-lab.com/feed/', 'cat': 'Hardware'},
+    {'name': 'EDN', 'url': 'https://www.edn.com/feed/', 'cat': 'EE News'},
+    {'name': 'eeNews Europe', 'url': 'https://www.eenews.com/feed', 'cat': 'European EE'},
+    {'name': 'ST Blog', 'url': 'https://blog.st.com/feed/', 'cat': 'STM32/MCU'},
+    {'name': 'DigiKey Blog', 'url': 'https://blog.digikey.com/feed/', 'cat': 'Components'},
+    {'name': 'SpaceNews', 'url': 'https://spacenews.com/feed/', 'cat': 'CubeSat'},
+    {'name': 'SatNews Daily', 'url': 'https://spacenews.com/feed/', 'cat': 'Satellite'},
+    {'name': 'NASASpaceFlight', 'url': 'https://www.nasaspaceflight.com/feed/', 'cat': 'NASA/CubeSat'},
+    {'name': 'SpaceFlight Insider', 'url': 'https://spaceflightinsider.com/feed/', 'cat': 'Launches'},
+    {'name': 'AMSAT', 'url': 'https://amsat.org/feed/', 'cat': 'Amateur Radio'},
+    {'name': 'SatMagazine', 'url': 'https://www.satmagazine.com/feed', 'cat': 'Satellite'},
+    {'name': 'Radio World', 'url': 'https://www.radioworld.com/feed/', 'cat': 'RF/Broadcast'},
+    {'name': 'Electronics World', 'url': 'https://www.electronicsworld.co.uk/feed/', 'cat': 'RF/Microwave'},
+    {'name': 'SemiEngineering', 'url': 'https://semiengineering.com/feed/', 'cat': 'Semiconductor'},
+    {'name': 'EE Times', 'url': 'https://www.eetimes.com/feed/', 'cat': 'EE Industry'},
+    {'name': 'Electronics B2B', 'url': 'https://electronicsb2b.com/feed/', 'cat': 'Manufacturing'},
+    {'name': 'Arduino Blog', 'url': 'https://blog.arduino.org/feed/', 'cat': 'Arduino'},
+    {'name': 'IoT News', 'url': 'https://www.iotjournal.com/feed', 'cat': 'IoT'},
+]
 
-MAX_NEWS_PER_RUN = 5
+HTML_SOURCES = [
+    {'name': 'DeepBlueMbedded', 'url': 'https://deepbluembedded.com/', 'cat': 'STM32', 'selectors': {'item': 'article', 'title': 'h2 a, h3 a', 'summary': 'p', 'image': 'img'}},
+    {'name': 'Memfault', 'url': 'https://memfault.com/blog/', 'cat': 'Embedded', 'selectors': {'item': 'article, .post', 'title': 'h2 a', 'summary': 'p', 'image': 'img'}},
+    {'name': 'Random Nerd Tutorials', 'url': 'https://randomnerdtutorials.com/', 'cat': 'ESP32/Arduino', 'selectors': {'item': 'article, .post', 'title': 'h2 a', 'summary': 'p', 'image': 'img'}},
+    {'name': 'Circuit Schools', 'url': 'https://circuitschools.com/', 'cat': 'Maker', 'selectors': {'item': 'article, .post', 'title': 'h2 a', 'summary': 'p', 'image': 'img'}},
+    {'name': 'Hackster.io', 'url': 'https://www.hackster.io/news', 'cat': 'IoT', 'selectors': {'item': '.news-item, article', 'title': 'h3 a, h4 a', 'summary': 'p', 'image': 'img'}},
+    {'name': 'Altium Blog', 'url': 'https://resources.altium.com/blog', 'cat': 'PCB', 'selectors': {'item': 'article, .blog-card', 'title': 'h2 a, h3 a', 'summary': 'p', 'image': 'img'}},
+    {'name': 'Cadence Blog', 'url': 'https://www.cadence.com/blog', 'cat': 'PCB', 'selectors': {'item': 'article, .blog-item', 'title': 'h2 a, h3 a', 'summary': 'p', 'image': 'img'}},
+    {'name': 'PCBWay Blog', 'url': 'https://www.pcbway.com/blog/', 'cat': 'PCB Mfg', 'selectors': {'item': 'article, .post', 'title': 'h2 a, h3 a', 'summary': 'p', 'image': 'img'}},
+    {'name': 'EverythingRF', 'url': 'https://www.everythingrf.com/news', 'cat': 'RF', 'selectors': {'item': '.news-item, article', 'title': 'h3 a', 'summary': 'p', 'image': 'img'}},
+    {'name': 'SEGGER Blog', 'url': 'https://www.segger.com/news/blog/', 'cat': 'Embedded', 'selectors': {'item': 'article, .post', 'title': 'h2 a, h3 a', 'summary': 'p', 'image': 'img'}},
+    {'name': 'Analog Devices', 'url': 'https://www.analog.com/en/resources/technical-articles.html', 'cat': 'AD9361/RF', 'selectors': {'item': 'article, .resource-card', 'title': 'h3 a', 'summary': 'p', 'image': 'img'}},
+]
+
+
+MAX_NEWS_PER_RUN = 20
 
 
 def load_db():
     if os.path.exists(DB_FILE):
         try:
-            with open(DB_FILE, 'r', encoding='utf-8') as f:
-                return json.load(f)
+            with open(DB_FILE, "r", encoding="utf-8") as f:
+                data = json.load(f)
+            if isinstance(data, dict) and "sent_news" in data:
+                now = int(time.time())
+                cleaned = [e for e in data["sent_news"] 
+                          if isinstance(e, dict) and now - e.get("ts", 0) < 86400]
+                data["sent_news"] = cleaned
+                return data
         except Exception:
             pass
-    return {'sent_news': [], 'sent_magazines': []}
+    return {"sent_news": [], "sent_magazines": []}
 
 
 def save_db(db):
@@ -168,6 +221,79 @@ def scrape_newsletters():
     return items
 
 
+
+def scrape_rss(sources):
+    items = []
+    seen = set()
+    for src in sources:
+        try:
+            feed = feedparser.parse(src['url'], request_headers=HEADERS)
+            for entry in feed.entries[:10]:
+                link = entry.get('link', '')
+                if not link or link in seen:
+                    continue
+                seen.add(link)
+                summary = ''
+                if hasattr(entry, 'summary'):
+                    summary = BeautifulSoup(entry.summary, 'html.parser').get_text(strip=True)[:500]
+                elif hasattr(entry, 'description'):
+                    summary = BeautifulSoup(entry.description, 'html.parser').get_text(strip=True)[:500]
+                img_url = None
+                if hasattr(entry, 'media_content') and entry.media_content:
+                    img_url = entry.media_content[0].get('url')
+                elif hasattr(entry, 'media_thumbnail') and entry.media_thumbnail:
+                    img_url = entry.media_thumbnail[0].get('url')
+                elif hasattr(entry, 'enclosures') and entry.enclosures:
+                    for enc in entry.enclosures:
+                        if enc.get('type', '').startswith('image'):
+                            img_url = enc.get('href') or enc.get('url')
+                            break
+                items.append({'title': entry.get('title', ''), 'link': link, 'category': src['cat'], 'summary_en': summary, 'image_url': img_url, 'source_name': src['name'], 'source_type': 'rss'})
+            logger.info('RSS %s: found %d items', src['name'], len([i for i in items if i.get('source_name') == src['name']]))
+        except Exception as e:
+            logger.warning('RSS error %s: %s', src['name'], e)
+    return items
+
+
+def scrape_html_new(sources):
+    items = []
+    seen = set()
+    for src in sources:
+        try:
+            r = requests.get(src['url'], headers=HEADERS, timeout=15)
+            if r.status_code != 200:
+                continue
+            soup = BeautifulSoup(r.text, 'lxml')
+            sel = src['selectors']
+            for elem in soup.select(sel['item'])[:15]:
+                a = elem.select_one(sel['title'])
+                if not a:
+                    continue
+                link = a.get('href', '')
+                if not link:
+                    continue
+                link = urllib.parse.urljoin(src['url'], link)
+                if link in seen:
+                    continue
+                seen.add(link)
+                title = a.get_text(strip=True)
+                if len(title) < 10:
+                    continue
+                summary = ''
+                p = elem.select_one(sel['summary'])
+                if p:
+                    summary = p.get_text(strip=True)[:500]
+                img_url = None
+                img = elem.select_one(sel['image'])
+                if img:
+                    img_url = urllib.parse.urljoin(src['url'], img.get('src', ''))
+                items.append({'title': title, 'link': link, 'category': src['cat'], 'summary_en': summary, 'image_url': img_url, 'source_name': src['name'], 'source_type': 'html'})
+            logger.info('HTML %s: found items', src['name'])
+        except Exception as e:
+            logger.warning('HTML error %s: %s', src['name'], e)
+    return items
+
+
 def scrape_magazines():
     magazines = []
     for url in MAGAZINE_URLS:
@@ -240,6 +366,8 @@ def main():
     db = load_db()
 
     all_news = scrape_landing_pages() + scrape_newsletters()
+    all_news.extend(scrape_rss(RSS_SOURCES))
+    all_news.extend(scrape_html_new(HTML_SOURCES))
     logger.info('Found %d items', len(all_news))
 
     sent_count = 0
@@ -263,7 +391,7 @@ def main():
         msg += "<a href='" + item['link'] + "'>مشاهده خبر</a>"
 
         if send_telegram(msg, photo_url=img_url):
-            db['sent_news'].append(item['link'])
+            db['sent_news'].append({'link': item['link'], 'ts': int(time.time())})
             sent_count += 1
         if sent_count >= MAX_NEWS_PER_RUN:
             break
