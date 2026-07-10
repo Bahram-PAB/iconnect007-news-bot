@@ -9,7 +9,8 @@ logger = logging.getLogger(__name__)
 DB_FILE = 'sent_news.json'
 TELEGRAM_TOKEN = os.environ.get('TELEGRAM_TOKEN', '')
 TELEGRAM_CHAT_ID = os.environ.get('TELEGRAM_CHAT_ID', '')
-OPENROUTER_API_KEY = os.environ.get('OPENROUTER_API_KEY', '')
+OPENROUTER_API_KEYS = [k.strip() for k in os.environ.get('OPENROUTER_API_KEY', '').split(',') if k.strip()]
+_api_key_idx = 0
 MODEL_NAME = 'nvidia/nemotron-3-ultra-550b-a55b:free'
 
 HEADERS = {'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36'}
@@ -110,23 +111,35 @@ def save_db(db):
 
 
 def translate(text, context='news'):
-    if not OPENROUTER_API_KEY:
+    global _api_key_idx
+    if not OPENROUTER_API_KEYS:
         return text
-    try:
-        client = OpenAI(base_url='https://openrouter.ai/api/v1', api_key=OPENROUTER_API_KEY)
-        r = client.chat.completions.create(
-            model=MODEL_NAME,
-            messages=[
-                {'role': 'system', 'content': 'Just translate to fluent Persian. Keep PCB, SMT, AI, IPC in English.'},
-                {'role': 'user', 'content': context + chr(10) + chr(10) + text},
-            ],
-            max_tokens=600,
-        )
-        content = r.choices[0].message.content
-        return content.strip() if content else text
-    except Exception as e:
-        logger.error('Translation error: %s', e)
-        return text
+    tried = 0
+    while tried < len(OPENROUTER_API_KEYS):
+        key = OPENROUTER_API_KEYS[_api_key_idx % len(OPENROUTER_API_KEYS)]
+        try:
+            client = OpenAI(base_url='https://openrouter.ai/api/v1', api_key=key)
+            r = client.chat.completions.create(
+                model=MODEL_NAME,
+                messages=[
+                    {'role': 'system', 'content': 'Just translate to fluent Persian. Keep PCB, SMT, AI, IPC in English.'},
+                    {'role': 'user', 'content': context + chr(10) + chr(10) + text},
+                ],
+                max_tokens=600,
+            )
+            content = r.choices[0].message.content
+            return content.strip() if content else text
+        except Exception as e:
+            err_str = str(e)
+            if '429' in err_str or 'rate' in err_str.lower():
+                logger.warning('Key %d rate limited, rotating...', _api_key_idx)
+                _api_key_idx = (_api_key_idx + 1) % len(OPENROUTER_API_KEYS)
+                tried += 1
+                continue
+            logger.error('Translation error: %s', e)
+            return text
+    logger.error('All %d API keys exhausted', len(OPENROUTER_API_KEYS))
+    return text
 
 
 def send_telegram(text, photo_url=None):
