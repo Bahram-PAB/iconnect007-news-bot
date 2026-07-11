@@ -1,4 +1,85 @@
 {
-  "sent_news": [],
+  "sent_news": [
+    {
+      "link": "https://hackaday.com/2026/07/10/fixing-the-fix-for-a-3dfx-voodoo-cards-overly-bright-picture/",
+      "ts": 1783752004
+    },
+    {
+      "link": "https://hackaday.com/2026/07/10/reject-modernity-return-to-80s-learn-c/",
+      "ts": 1783752007
+    },
+    {
+      "link": "https://hackaday.com/2026/07/10/documenting-the-ir-protocol-of-the-pumpsaver-plus-device/",
+      "ts": 1783752014
+    },
+    {
+      "link": "https://hackaday.com/2026/07/10/how-to-use-those-tiny-and-slightly-odd-7-segment-lcds/",
+      "ts": 1783752019
+    },
+    {
+      "link": "https://hackaday.com/2026/07/10/robot-dog-in-browser/",
+      "ts": 1783752024
+    },
+    {
+      "link": "https://hackaday.com/2026/07/10/hackaday-podcast-episode-ep-377-parallel-pixels-wiggly-consoles-and-seven-segments/",
+      "ts": 1783752028
+    },
+    {
+      "link": "https://hackaday.com/2026/07/10/3d-printed-scooter-fits-in-your-luggage-some-assembly-required/",
+      "ts": 1783752033
+    },
+    {
+      "link": "https://www.embedded.com/renesas-365-dev-platform-nor-flash-safety-features-edge-intelligence-in-sdvs-embedded-week-insights/",
+      "ts": 1783752050
+    },
+    {
+      "link": "https://www.embedded.com/microchip-offers-free-mplab-compiler-and-ai-tools/",
+      "ts": 1783752057
+    },
+    {
+      "link": "https://www.embedded.com/esol-brings-game-engine-visualization-to-industrial-embedded-development/",
+      "ts": 1783752079
+    },
+    {
+      "link": "https://www.embedded.com/edge-intelligence-redefines-what-sdvs-can-do/",
+      "ts": 1783752093
+    },
+    {
+      "link": "https://www.embedded.com/qualcomm-unveils-dragonfly-data-center-portfolio-for-agentic-ai-infrastructure/",
+      "ts": 1783752097
+    },
+    {
+      "link": "https://www.embedded.com/advantech-introduces-dragonwing-iq9-based-edge-ai-solutions/",
+      "ts": 1783752101
+    },
+    {
+      "link": "https://www.embedded.com/how-nor-flash-memory-safety-features-protect-linux-systems/",
+      "ts": 1783752105
+    },
+    {
+      "link": "https://www.embedded.com/syslogic-ark-vision-partner-on-rugged-edge-ai-hardware/",
+      "ts": 1783752108
+    },
+    {
+      "link": "https://www.embedded.com/whats-next-for-the-renesas-365-development-platform/",
+      "ts": 1783752114
+    },
+    {
+      "link": "https://www.embedded.com/gigadevice-unveils-i2c-eeproms/",
+      "ts": 1783752118
+    },
+    {
+      "link": "https://www.eejournal.com/fish_fry/inside-ntts-photonics-breakthroughs-a-roadmap-to-light-based-computing/",
+      "ts": 1783752122
+    },
+    {
+      "link": "https://www.eejournal.com/industry_news/lightpath-to-deliver-ai-grade-fiber-infrastructure-to-two-new-hyperscale-data-center-campuses/",
+      "ts": 1783752126
+    },
+    {
+      "link": "https://www.eejournal.com/industry_news/deepinfra-expands-ai-inference-capacity-with-first-international-data-center-in-toronto/",
+      "ts": 1783752130
+    }
+  ],
   "sent_magazines": []
 }
