@@ -1,85 +1,90 @@
 {
   "sent_news": [
     {
-      "link": "https://hackaday.com/2026/07/10/fixing-the-fix-for-a-3dfx-voodoo-cards-overly-bright-picture/",
-      "ts": 1783752004
+      "link": "https://iconnect007.com/article/150730/ftg-announces-second-quarter-2026-financial-results/150727/pcb",
+      "ts": 1783840279
     },
     {
-      "link": "https://hackaday.com/2026/07/10/reject-modernity-return-to-80s-learn-c/",
-      "ts": 1783752007
+      "link": "https://iconnect007.com/article/150721/arlon-electronic-materials-is-hiring-a-technical-sales-manager/150718/pcb",
+      "ts": 1783840282
     },
     {
-      "link": "https://hackaday.com/2026/07/10/documenting-the-ir-protocol-of-the-pumpsaver-plus-device/",
-      "ts": 1783752014
+      "link": "https://iconnect007.com/article/150704/ncab-posts-strongest-ecovadis-score-yet-in-2026/150701/pcb",
+      "ts": 1783840290
     },
     {
-      "link": "https://hackaday.com/2026/07/10/how-to-use-those-tiny-and-slightly-odd-7-segment-lcds/",
-      "ts": 1783752019
+      "link": "https://iconnect007.com/article/150697/remtec-announces-the-industrys-most-complete-suite-of-plating-capabilities-including-pctf-technology-for-advanced-electronic-packaging/150694/pcb",
+      "ts": 1783840303
     },
     {
-      "link": "https://hackaday.com/2026/07/10/robot-dog-in-browser/",
-      "ts": 1783752024
+      "link": "https://iconnect007.com/article/150696/all-flex-solutions-partners-with-flex-interconnect-technologies/150693/pcb",
+      "ts": 1783840307
     },
     {
-      "link": "https://hackaday.com/2026/07/10/hackaday-podcast-episode-ep-377-parallel-pixels-wiggly-consoles-and-seven-segments/",
-      "ts": 1783752028
+      "link": "https://iconnect007.com/article/150731/iconnect007-editors-choice-five-mustreads-for-the-week/150728/pcb",
+      "ts": 1783840314
     },
     {
-      "link": "https://hackaday.com/2026/07/10/3d-printed-scooter-fits-in-your-luggage-some-assembly-required/",
-      "ts": 1783752033
+      "link": "https://iconnect007.com/article/150725/nomenil-aims-to-make-additive-manufacturing-productionready/150722/pcb",
+      "ts": 1783840326
     },
     {
-      "link": "https://www.embedded.com/renesas-365-dev-platform-nor-flash-safety-features-edge-intelligence-in-sdvs-embedded-week-insights/",
-      "ts": 1783752050
+      "link": "https://iconnect007.com/article/150511/punching-out-how-to-stay-focused-in-business-and-ma/150508/pcb",
+      "ts": 1783840331
     },
     {
-      "link": "https://www.embedded.com/microchip-offers-free-mplab-compiler-and-ai-tools/",
-      "ts": 1783752057
+      "link": "https://iconnect007.com/article/150436/marcys-musings-old-school-vs-new-schoolwhen-does-it-matter/150433/pcb",
+      "ts": 1783840335
     },
     {
-      "link": "https://www.embedded.com/esol-brings-game-engine-visualization-to-industrial-embedded-development/",
-      "ts": 1783752079
+      "link": "https://iconnect007.com/article/150415/beyond-the-board-the-hidden-enabler-of-autonomous-warfareadvanced-pcb-technologies-behind-defense-ai/150412/pcb",
+      "ts": 1783840342
     },
     {
-      "link": "https://www.embedded.com/edge-intelligence-redefines-what-sdvs-can-do/",
-      "ts": 1783752093
+      "link": "https://iconnect007.com/article/150742/liteon-june-revenue-up-37-yoy-on-ai-server-demand/150739/smt",
+      "ts": 1783840345
     },
     {
-      "link": "https://www.embedded.com/qualcomm-unveils-dragonfly-data-center-portfolio-for-agentic-ai-infrastructure/",
-      "ts": 1783752097
+      "link": "https://iconnect007.com/article/150740/jabil-to-open-manufacturing-facility-in-marshall-county/150737/smt",
+      "ts": 1783840351
     },
     {
-      "link": "https://www.embedded.com/advantech-introduces-dragonwing-iq9-based-edge-ai-solutions/",
-      "ts": 1783752101
+      "link": "https://iconnect007.com/article/150734/kitron-record-q2-results-and-broad-based-growth/150731/smt",
+      "ts": 1783840356
     },
     {
-      "link": "https://www.embedded.com/how-nor-flash-memory-safety-features-protect-linux-systems/",
-      "ts": 1783752105
+      "link": "https://iconnect007.com/article/150729/smta-international-technical-conference-program-announced/150726/smt",
+      "ts": 1783840363
     },
     {
-      "link": "https://www.embedded.com/syslogic-ark-vision-partner-on-rugged-edge-ai-hardware/",
-      "ts": 1783752108
+      "link": "https://iconnect007.com/article/150728/compal-posts-june-2026-sales-report/150725/smt",
+      "ts": 1783840370
     },
     {
-      "link": "https://www.embedded.com/whats-next-for-the-renesas-365-development-platform/",
-      "ts": 1783752114
+      "link": "https://iconnect007.com/article/150722/incap-germany-reflects-on-a-successful-20th-connector-user-congress/150719/smt",
+      "ts": 1783840374
     },
     {
-      "link": "https://www.embedded.com/gigadevice-unveils-i2c-eeproms/",
-      "ts": 1783752118
+      "link": "https://iconnect007.com/article/150732/follow-the-story-how-to-increase-your-supply-chain-intelligence/150729/smt",
+      "ts": 1783840395
     },
     {
-      "link": "https://www.eejournal.com/fish_fry/inside-ntts-photonics-breakthroughs-a-roadmap-to-light-based-computing/",
-      "ts": 1783752122
+      "link": "https://iconnect007.com/article/150731/iconnect007-editors-choice-five-mustreads-for-the-week/150728/smt",
+      "ts": 1783840400
     },
     {
-      "link": "https://www.eejournal.com/industry_news/lightpath-to-deliver-ai-grade-fiber-infrastructure-to-two-new-hyperscale-data-center-campuses/",
-      "ts": 1783752126
+      "link": "https://iconnect007.com/article/150603/learning-with-leo-solderingthe-interpretation-problem/150600/smt",
+      "ts": 1783840405
     },
     {
-      "link": "https://www.eejournal.com/industry_news/deepinfra-expands-ai-inference-capacity-with-first-international-data-center-in-toronto/",
-      "ts": 1783752130
+      "link": "https://iconnect007.com/article/150512/knocking-down-the-bone-pile-the-business-case-for-component-reclamation/150509/smt",
+      "ts": 1783840416
     }
   ],
-  "sent_magazines": []
+  "sent_magazines": [
+    "I-Connect007|June 2026",
+    "SMT007|July 2026",
+    "PCB007|June 2026",
+    "Design007|June 2026"
+  ]
 }
