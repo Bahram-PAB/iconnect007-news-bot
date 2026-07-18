@@ -1,86 +1,6 @@
 {
   "sent_news": [
     {
-      "link": "https://iconnect007.com/article/150807/pcb-people-reports-record-breaking-first-half-as-pcb-supply-chain-pressure-intensifies/150804/pcb",
-      "ts": 1784185514
-    },
-    {
-      "link": "https://iconnect007.com/article/150799/schmid-group-issues-q2-2026-update-and-full-year-order-guidance/150796/pcb",
-      "ts": 1784185552
-    },
-    {
-      "link": "https://iconnect007.com/article/150777/ttm-technologies-arrives-at-the-2026-farnborough-international-airshow/150774/pcb",
-      "ts": 1784185561
-    },
-    {
-      "link": "https://iconnect007.com/article/150759/wrth-elektronik-launches-bio-based-pcb-research/150756/pcb",
-      "ts": 1784185587
-    },
-    {
-      "link": "https://iconnect007.com/article/150730/ftg-announces-second-quarter-2026-financial-results/150727/pcb",
-      "ts": 1784185597
-    },
-    {
-      "link": "https://iconnect007.com/article/150793/july-iconnect007-magazine-business-diversification-and-display-electronics/150790/pcb",
-      "ts": 1784185607
-    },
-    {
-      "link": "https://iconnect007.com/article/150792/an-update-on-the-printed-circuit-board-and-substrates-act/150789/pcb",
-      "ts": 1784185609
-    },
-    {
-      "link": "https://iconnect007.com/article/150680/the-chemical-connection-back-to-basic-cupric-chloride-etching/150677/pcb",
-      "ts": 1784185617
-    },
-    {
-      "link": "https://iconnect007.com/article/150679/the-marketing-minute-the-tyranny-of-the-dashboard/150676/pcb",
-      "ts": 1784185622
-    },
-    {
-      "link": "https://iconnect007.com/article/150511/punching-out-how-to-stay-focused-in-business-and-ma/150508/pcb",
-      "ts": 1784185629
-    },
-    {
-      "link": "https://iconnect007.com/article/150803/hanza-acquires-company-adding-approximately-sek-19-billion-in-annual-revenue/150800/smt",
-      "ts": 1784185641
-    },
-    {
-      "link": "https://iconnect007.com/article/150802/note-releases-q2-2026-interim-report/150799/smt",
-      "ts": 1784185645
-    },
-    {
-      "link": "https://iconnect007.com/article/150791/liteon-advances-global-growth-strategy-with-919-million-investment-in-mckinney-texas/150788/smt",
-      "ts": 1784185656
-    },
-    {
-      "link": "https://iconnect007.com/article/150788/delta-thailand-recognized-on-cdps-2025-supplier-engagement-a-list-for-the-third-time/150785/smt",
-      "ts": 1784185660
-    },
-    {
-      "link": "https://iconnect007.com/article/150787/kyzens-chelsea-jewell-named-to-smta-next-gen-10-list-of-emerging-electronics-industry-leaders/150784/smt",
-      "ts": 1784185675
-    },
-    {
-      "link": "https://iconnect007.com/article/150769/global-sourcing-spotlight-making-global-sourcing-simple-again/150766/smt",
-      "ts": 1784185722
-    },
-    {
-      "link": "https://iconnect007.com/article/150796/ionic-contamination-debate-highlights-growing-divide-in-automotive-electronics/150793/smt",
-      "ts": 1784185765
-    },
-    {
-      "link": "https://iconnect007.com/article/150678/the-government-circuit-new-council-now-helps-shape-policy-decisions-in-the-electronics-supply-chain/150675/smt",
-      "ts": 1784185824
-    },
-    {
-      "link": "https://iconnect007.com/article/150603/learning-with-leo-solderingthe-interpretation-problem/150600/smt",
-      "ts": 1784185830
-    },
-    {
-      "link": "https://iconnect007.com/article/150512/knocking-down-the-bone-pile-the-business-case-for-component-reclamation/150509/smt",
-      "ts": 1784185852
-    },
-    {
       "link": "https://iconnect007.com/article/150826/global-electronics-association-names-dominik-grau-vice-president-of-europe/150823/pcb",
       "ts": 1784270642
     },
@@ -159,6 +79,86 @@
     {
       "link": "https://iconnect007.com/article/150512/knocking-down-the-bone-pile-the-business-case-for-component-reclamation/150509/smt",
       "ts": 1784270908
+    },
+    {
+      "link": "https://hackaday.com/2026/07/17/flex-filament-stuck-to-your-build-platform-reach-for-the-isopropanol/",
+      "ts": 1784356335
+    },
+    {
+      "link": "https://hackaday.com/2026/07/17/using-solar-air-heating-to-dry-clothes/",
+      "ts": 1784356337
+    },
+    {
+      "link": "https://hackaday.com/2026/07/17/how-octopuses-hacked-their-ribosome-to-become-smart/",
+      "ts": 1784356341
+    },
+    {
+      "link": "https://hackaday.com/2026/07/17/the-bornhack-2026-cyber-aegg-is-a-badge-with-a-life-afterwards/",
+      "ts": 1784356349
+    },
+    {
+      "link": "https://hackaday.com/2026/07/17/hackaday-podcast-episode-378-c-coders-ceramic-printers-and-shadow-archives/",
+      "ts": 1784356351
+    },
+    {
+      "link": "https://hackaday.com/2026/07/17/macsurf-hits-2-0-to-bring-powerpcs-back-online/",
+      "ts": 1784356354
+    },
+    {
+      "link": "https://hackaday.com/2026/07/17/this-week-in-security-another-record-patch-tuesday-lame-is-more-secure-secure-boot-is-less-secure-and-milk-malware/",
+      "ts": 1784356358
+    },
+    {
+      "link": "https://www.embedded.com/the-protocol-wars-in-factories-nvidias-thor-modules-for-robotics-and-edge-ai-mind-of-the-engineer-survey-embedded-week-insights/",
+      "ts": 1784356362
+    },
+    {
+      "link": "https://www.embedded.com/the-cmmc-pause-the-dod-suspends-phase-2-requirements/",
+      "ts": 1784356367
+    },
+    {
+      "link": "https://www.embedded.com/vector-photonics-develops-new-pcsel-packaging-technology/",
+      "ts": 1784356376
+    },
+    {
+      "link": "https://www.embedded.com/the-protocol-wars-the-factory-floors-fragmentation-problem/",
+      "ts": 1784356379
+    },
+    {
+      "link": "https://www.embedded.com/nvidia-expands-thor-modules-for-scalable-robotics-and-edge-ai/",
+      "ts": 1784356382
+    },
+    {
+      "link": "https://www.embedded.com/arteris-arm-partner-to-strengthen-hardware-security-verification/",
+      "ts": 1784356388
+    },
+    {
+      "link": "https://www.embedded.com/microchip-releases-free-vectorblox-3-0-sdk/",
+      "ts": 1784356391
+    },
+    {
+      "link": "https://www.embedded.com/liquid-instruments-unveils-geninst-studio-for-custom-test-design/",
+      "ts": 1784356394
+    },
+    {
+      "link": "https://www.embedded.com/swissbit-nexperia-partner-on-secure-hardware-platforms/",
+      "ts": 1784356398
+    },
+    {
+      "link": "https://www.embedded.com/melexis-expands-pressure-sensor-family/",
+      "ts": 1784356401
+    },
+    {
+      "link": "https://www.eejournal.com/fish_fry/securing-the-silicon-the-seismic-shift-to-hardware-security/",
+      "ts": 1784356406
+    },
+    {
+      "link": "https://www.eejournal.com/industry_news/emis-advanced-single-phase-and-three-phase-common-mode-facility-power-line-filters/",
+      "ts": 1784356411
+    },
+    {
+      "link": "https://www.eejournal.com/article/ai-changes-the-conversation-the-network-on-chip-strikes-back/",
+      "ts": 1784356414
     }
   ],
   "sent_magazines": [
