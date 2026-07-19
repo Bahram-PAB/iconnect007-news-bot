@@ -2,163 +2,83 @@
   "sent_news": [
     {
       "link": "https://iconnect007.com/article/150826/global-electronics-association-names-dominik-grau-vice-president-of-europe/150823/pcb",
-      "ts": 1784270642
+      "ts": 1784444997
     },
     {
       "link": "https://iconnect007.com/article/150817/eipc-returns-to-electronica/150814/pcb",
-      "ts": 1784270679
+      "ts": 1784445000
     },
     {
       "link": "https://iconnect007.com/article/150813/technica-usa-demo-center-continues-to-showcase-innovative-manufacturing-solutions/150810/pcb",
-      "ts": 1784270691
+      "ts": 1784445008
     },
     {
       "link": "https://iconnect007.com/article/150807/pcb-people-reports-record-breaking-first-half-as-pcb-supply-chain-pressure-intensifies/150804/pcb",
-      "ts": 1784270695
+      "ts": 1784445011
     },
     {
       "link": "https://iconnect007.com/article/150799/schmid-group-issues-q2-2026-update-and-full-year-order-guidance/150796/pcb",
-      "ts": 1784270740
+      "ts": 1784445014
+    },
+    {
+      "link": "https://iconnect007.com/article/150829/iconnect007-editors-choice-five-mustreads-for-the-week/150826/pcb",
+      "ts": 1784445022
     },
     {
       "link": "https://iconnect007.com/article/150808/marcys-musings-from-business-diversification-to-designing-display-electronics/150805/pcb",
-      "ts": 1784270748
-    },
-    {
-      "link": "https://iconnect007.com/article/150810/why-principal-mineral-bought-isola-the-vision-behind-the-acquisition/150807/pcb",
-      "ts": 1784270757
+      "ts": 1784445045
     },
     {
       "link": "https://iconnect007.com/article/150680/the-chemical-connection-back-to-basic-cupric-chloride-etching/150677/pcb",
-      "ts": 1784270761
+      "ts": 1784445053
     },
     {
       "link": "https://iconnect007.com/article/150679/the-marketing-minute-the-tyranny-of-the-dashboard/150676/pcb",
-      "ts": 1784270781
+      "ts": 1784445057
     },
     {
       "link": "https://iconnect007.com/article/150511/punching-out-how-to-stay-focused-in-business-and-ma/150508/pcb",
-      "ts": 1784270787
+      "ts": 1784445062
+    },
+    {
+      "link": "https://iconnect007.com/article/150838/incap-germany-receives-strong-defence-orders-from-knds-for-leopard-tank-programme/150835/smt",
+      "ts": 1784445068
+    },
+    {
+      "link": "https://iconnect007.com/article/150837/the-foxconn-education-foundations-quantum-camp-enters-its-seventh-year/150834/smt",
+      "ts": 1784445072
+    },
+    {
+      "link": "https://iconnect007.com/article/150831/scanfil-delivers-a-strong-q2-as-strategic-progress-reshapes-the-company/150828/smt",
+      "ts": 1784445076
+    },
+    {
+      "link": "https://iconnect007.com/article/150832/smta-announces-expansion-of-advanced-electronics-assembly-conference-into-asia/150829/smt",
+      "ts": 1784445083
     },
     {
       "link": "https://iconnect007.com/article/150826/global-electronics-association-names-dominik-grau-vice-president-of-europe/150823/smt",
-      "ts": 1784270790
+      "ts": 1784445088
     },
     {
       "link": "https://iconnect007.com/article/150813/technica-usa-demo-center-continues-to-showcase-innovative-manufacturing-solutions/150810/smt",
-      "ts": 1784270812
+      "ts": 1784445092
     },
     {
-      "link": "https://iconnect007.com/article/150828/jabil-opens-next-generation-intelligent-logistics-hub-in-penang/150825/smt",
-      "ts": 1784270819
-    },
-    {
-      "link": "https://iconnect007.com/article/150803/hanza-acquires-company-adding-approximately-sek-19-billion-in-annual-revenue/150800/smt",
-      "ts": 1784270828
-    },
-    {
-      "link": "https://iconnect007.com/article/150787/kyzens-chelsea-jewell-named-to-smta-next-gen-10-list-of-emerging-electronics-industry-leaders/150784/smt",
-      "ts": 1784270832
+      "link": "https://iconnect007.com/article/150829/iconnect007-editors-choice-five-mustreads-for-the-week/150826/smt",
+      "ts": 1784445099
     },
     {
       "link": "https://iconnect007.com/article/150769/global-sourcing-spotlight-making-global-sourcing-simple-again/150766/smt",
-      "ts": 1784270845
-    },
-    {
-      "link": "https://iconnect007.com/article/150796/ionic-contamination-debate-highlights-growing-divide-in-automotive-electronics/150793/smt",
-      "ts": 1784270894
+      "ts": 1784445105
     },
     {
       "link": "https://iconnect007.com/article/150678/the-government-circuit-new-council-now-helps-shape-policy-decisions-in-the-electronics-supply-chain/150675/smt",
-      "ts": 1784270899
+      "ts": 1784445114
     },
     {
       "link": "https://iconnect007.com/article/150603/learning-with-leo-solderingthe-interpretation-problem/150600/smt",
-      "ts": 1784270903
-    },
-    {
-      "link": "https://iconnect007.com/article/150512/knocking-down-the-bone-pile-the-business-case-for-component-reclamation/150509/smt",
-      "ts": 1784270908
-    },
-    {
-      "link": "https://hackaday.com/2026/07/17/flex-filament-stuck-to-your-build-platform-reach-for-the-isopropanol/",
-      "ts": 1784356335
-    },
-    {
-      "link": "https://hackaday.com/2026/07/17/using-solar-air-heating-to-dry-clothes/",
-      "ts": 1784356337
-    },
-    {
-      "link": "https://hackaday.com/2026/07/17/how-octopuses-hacked-their-ribosome-to-become-smart/",
-      "ts": 1784356341
-    },
-    {
-      "link": "https://hackaday.com/2026/07/17/the-bornhack-2026-cyber-aegg-is-a-badge-with-a-life-afterwards/",
-      "ts": 1784356349
-    },
-    {
-      "link": "https://hackaday.com/2026/07/17/hackaday-podcast-episode-378-c-coders-ceramic-printers-and-shadow-archives/",
-      "ts": 1784356351
-    },
-    {
-      "link": "https://hackaday.com/2026/07/17/macsurf-hits-2-0-to-bring-powerpcs-back-online/",
-      "ts": 1784356354
-    },
-    {
-      "link": "https://hackaday.com/2026/07/17/this-week-in-security-another-record-patch-tuesday-lame-is-more-secure-secure-boot-is-less-secure-and-milk-malware/",
-      "ts": 1784356358
-    },
-    {
-      "link": "https://www.embedded.com/the-protocol-wars-in-factories-nvidias-thor-modules-for-robotics-and-edge-ai-mind-of-the-engineer-survey-embedded-week-insights/",
-      "ts": 1784356362
-    },
-    {
-      "link": "https://www.embedded.com/the-cmmc-pause-the-dod-suspends-phase-2-requirements/",
-      "ts": 1784356367
-    },
-    {
-      "link": "https://www.embedded.com/vector-photonics-develops-new-pcsel-packaging-technology/",
-      "ts": 1784356376
-    },
-    {
-      "link": "https://www.embedded.com/the-protocol-wars-the-factory-floors-fragmentation-problem/",
-      "ts": 1784356379
-    },
-    {
-      "link": "https://www.embedded.com/nvidia-expands-thor-modules-for-scalable-robotics-and-edge-ai/",
-      "ts": 1784356382
-    },
-    {
-      "link": "https://www.embedded.com/arteris-arm-partner-to-strengthen-hardware-security-verification/",
-      "ts": 1784356388
-    },
-    {
-      "link": "https://www.embedded.com/microchip-releases-free-vectorblox-3-0-sdk/",
-      "ts": 1784356391
-    },
-    {
-      "link": "https://www.embedded.com/liquid-instruments-unveils-geninst-studio-for-custom-test-design/",
-      "ts": 1784356394
-    },
-    {
-      "link": "https://www.embedded.com/swissbit-nexperia-partner-on-secure-hardware-platforms/",
-      "ts": 1784356398
-    },
-    {
-      "link": "https://www.embedded.com/melexis-expands-pressure-sensor-family/",
-      "ts": 1784356401
-    },
-    {
-      "link": "https://www.eejournal.com/fish_fry/securing-the-silicon-the-seismic-shift-to-hardware-security/",
-      "ts": 1784356406
-    },
-    {
-      "link": "https://www.eejournal.com/industry_news/emis-advanced-single-phase-and-three-phase-common-mode-facility-power-line-filters/",
-      "ts": 1784356411
-    },
-    {
-      "link": "https://www.eejournal.com/article/ai-changes-the-conversation-the-network-on-chip-strikes-back/",
-      "ts": 1784356414
+      "ts": 1784445128
     }
   ],
   "sent_magazines": [
