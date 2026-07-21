@@ -1,6 +1,5 @@
 import os, json, re, time, urllib.parse, logging, requests
 from bs4 import BeautifulSoup
-from openai import OpenAI
 import feedparser
 
 logging.basicConfig(level=logging.INFO, format='%(asctime)s [%(levelname)s] %(message)s')
@@ -11,7 +10,7 @@ TELEGRAM_TOKEN = os.environ.get('TELEGRAM_TOKEN', '')
 TELEGRAM_CHAT_ID = os.environ.get('TELEGRAM_CHAT_ID', '')
 OPENROUTER_API_KEYS = [k.strip() for k in os.environ.get('OPENROUTER_API_KEY', '').split(',') if k.strip()]
 _api_key_idx = 0
-MODEL_NAME = 'nvidia/nemotron-3-ultra-550b-a55b:free'
+MODEL_NAME = 'deepseek/deepseek-chat-v3-0324'
 
 HEADERS = {'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36'}
 
@@ -87,6 +86,38 @@ HTML_SOURCES = [
 
 MAX_NEWS_PER_RUN = 20
 
+SYSTEM_PROMPT = """You are a professional Farsi (Persian) translator specializing in electronics, 
+PCB design, SMT manufacturing, embedded systems, STM32, Arduino, IoT, SDR/RF, 
+satellite technology, semiconductor, and hardware engineering news.
+
+Your task: Translate the given news article into professional, fluent Farsi.
+Write as if a seasoned Iranian technology journalist wrote it - natural, engaging, and informative.
+
+IMPORTANT RULES:
+1. Use proper Persian/Farsi terminology for electronics and engineering terms.
+   Keep these in English (do NOT translate): PCB, SMT, IoT, STM32, Arduino, FPGA, RFID, 
+   USB, SPI, I2C, UART, CAN, Wi-Fi, Bluetooth, GPS, RF, SDR, ADC, DAC, MCU, CPU, GPU,
+   MEMS, SoC, SiP, BGA, QFN, IPC, HDI, EDA, GERBER, OSP, ENIG, HASL, Vias,
+   CubeSat, ADS-B, GNU Radio, PlutoSDR, AD9361, LNA, PA, VCO, PLL, DDS, Mixers.
+   Translate these to Persian: circuit = مدار, board = برد, chip = تراشه/چیپ,
+   sensor = سنسور/حسگر, microcontroller = میکروکنترلر,
+   firmware = فی‌رمور, antenna = آنتن, signal = سیگنال,
+   frequency = فرکانس, bandwidth = پهنای باند.
+
+2. The output MUST be in this exact JSON format:
+{
+  "title_fa": "توضیح خبر به فارسی",
+  "summary_fa": "خلاصه خبر به فارسی (۳-۵ جمله، حرفه‌ای و جذاب)",
+  "category_fa": "دسته‌بندی خبر به فارسی"
+}
+
+3. Title should be catchy and news-worthy, like a headline.
+4. Summary should be 3-5 sentences, comprehensive but informative.
+   DO NOT shorten or summarize - include ALL important information.
+5. ONLY return the JSON object. No extra text, no markdown code blocks."""
+
+CHANNEL_FOOTER = "──────────────\n🌐 اخبار الکترونیک | PCB، SMT، Embedded\n📢 @iconnect007_bot"
+
 
 def load_db():
     if os.path.exists(DB_FILE):
@@ -110,25 +141,49 @@ def save_db(db):
     logger.info('DB saved')
 
 
-def translate(text, context='news'):
+def translate_article(text, context='news'):
+    """Translate news to Farsi using structured JSON output. Returns dict or {} on failure."""
     global _api_key_idx
     if not OPENROUTER_API_KEYS:
-        return text
+        logger.warning('No API keys configured')
+        return {}
     tried = 0
     while tried < len(OPENROUTER_API_KEYS):
         key = OPENROUTER_API_KEYS[_api_key_idx % len(OPENROUTER_API_KEYS)]
         try:
-            client = OpenAI(base_url='https://openrouter.ai/api/v1', api_key=key, timeout=15.0, max_retries=1)
-            r = client.chat.completions.create(
-                model=MODEL_NAME,
-                messages=[
-                    {'role': 'system', 'content': 'Just translate to fluent Persian. Keep PCB, SMT, AI, IPC in English.'},
-                    {'role': 'user', 'content': context + chr(10) + chr(10) + text},
-                ],
-                max_tokens=600,
+            resp = requests.post(
+                'https://openrouter.ai/api/v1/chat/completions',
+                headers={'Authorization': f'Bearer {key}', 'Content-Type': 'application/json'},
+                json={
+                    'model': MODEL_NAME,
+                    'messages': [
+                        {'role': 'system', 'content': SYSTEM_PROMPT},
+                        {'role': 'user', 'content': context + '\n\n' + text},
+                    ],
+                    'temperature': 0.3,
+                    'max_tokens': 2000,
+                },
+                timeout=60,
             )
-            content = r.choices[0].message.content
-            return content.strip() if content else text
+            if resp.status_code == 429:
+                logger.warning('Key %d rate limited, rotating...', _api_key_idx)
+                _api_key_idx = (_api_key_idx + 1) % len(OPENROUTER_API_KEYS)
+                tried += 1
+                continue
+            resp.raise_for_status()
+            content = resp.json()['choices'][0]['message']['content'].strip()
+            if content.startswith('```'):
+                content = re.sub(r'^```(?:json)?\s*', '', content)
+                content = re.sub(r'\s*```$', '', content)
+            result = json.loads(content)
+            if 'title_fa' in result and 'summary_fa' in result:
+                result.setdefault('category_fa', context)
+                return result
+            logger.warning('Translation missing required fields')
+            return {}
+        except json.JSONDecodeError as e:
+            logger.error('JSON parse error: %s', e)
+            return {}
         except Exception as e:
             err_str = str(e)
             if '429' in err_str or 'rate' in err_str.lower():
@@ -137,9 +192,21 @@ def translate(text, context='news'):
                 tried += 1
                 continue
             logger.error('Translation error: %s', e)
-            return text
+            return {}
     logger.error('All %d API keys exhausted', len(OPENROUTER_API_KEYS))
-    return text
+    return {}
+
+
+def format_message(title_fa, summary_fa, category_fa, original_url, source_name):
+    """Format a translated news article for Telegram."""
+    return (
+        f"📰 <b>{title_fa}</b>\n\n"
+        f"{summary_fa}\n\n"
+        f"🏷️ {category_fa}\n"
+        f"🔗 {original_url}\n"
+        f"📡 منبع: {source_name}\n\n"
+        f"{CHANNEL_FOOTER}"
+    )
 
 
 def send_telegram(text, photo_url=None):
@@ -396,12 +463,15 @@ def main():
         if not content:
             content = item['title']
 
-        title_fa = translate(item['title'], 'Translate title to Persian')
-        summary_fa = translate(content[:800], 'Summarize this news in Persian')
-
-        cat = item.get('category', '')
-        msg = chr(128240) + ' <b>' + cat + '</b>' + chr(10) + chr(10) + '<b>' + title_fa + '</b>' + chr(10) + chr(10) + summary_fa + chr(10) + chr(10)
-        msg += "<a href='" + item['link'] + "'>مشاهده خبر</a>"
+        translation = translate_article(content[:800], item.get('category', 'news'))
+        if not translation:
+            logger.warning('Skipping article (translation failed): %s', item['title'][:50])
+            continue
+        source_name = item.get('source_name', item.get('category', 'I-Connect007'))
+        msg = format_message(
+            translation['title_fa'], translation['summary_fa'],
+            translation['category_fa'], item['link'], source_name,
+        )
 
         if send_telegram(msg, photo_url=img_url):
             db['sent_news'].append({'link': item['link'], 'ts': int(time.time())})
@@ -414,7 +484,7 @@ def main():
         mag_id = mag['magazine_name'] + '|' + mag['issue_date']
         if mag_id in db['sent_magazines']:
             continue
-        summary_fa = translate('New magazine: ' + mag['magazine_name'] + ' ' + mag['issue_date'], 'Summarize topics')
+        summary_fa = 'New magazine: ' + mag['magazine_name'] + ' ' + mag['issue_date']
         msg = chr(128218) + ' <b>' + mag['magazine_name'] + '</b>' + chr(10) + mag['issue_date'] + chr(10) + mag['issue_title'] + chr(10) + chr(10)
         msg += summary_fa + chr(10) + chr(10)
         msg += "<a href='" + mag['pdf_link'] + "'>دانلود PDF</a>"
