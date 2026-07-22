@@ -10,7 +10,7 @@ TELEGRAM_TOKEN = os.environ.get('TELEGRAM_TOKEN', '')
 TELEGRAM_CHAT_ID = os.environ.get('TELEGRAM_CHAT_ID', '')
 OPENROUTER_API_KEYS = [k.strip() for k in os.environ.get('OPENROUTER_API_KEY', '').split(',') if k.strip()]
 _api_key_idx = 0
-MODEL_NAME = 'deepseek/deepseek-chat-v3-0324'
+MODEL_NAME = 'deepseek/deepseek-chat-v3-0324:free'
 
 HEADERS = {'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36'}
 
@@ -452,7 +452,7 @@ def main():
 
     sent_count = 0
     for item in all_news:
-        if item['link'] in db['sent_news']:
+        if any(e.get('link') == item['link'] if isinstance(e, dict) else e == item['link'] for e in db['sent_news']):
             continue
         content = item.get('summary_en', '')
         img_url = item.get('image_url')
@@ -463,7 +463,7 @@ def main():
         if not content:
             content = item['title']
 
-        translation = translate_article(content[:800], item.get('category', 'news'))
+        translation = translate_article('TITLE: ' + item['title'] + '\n\n' + content[:800], item.get('category', 'news'))
         if not translation:
             logger.warning('Skipping article (translation failed): %s', item['title'][:50])
             continue
@@ -494,8 +494,8 @@ def main():
     save_db(db)
 
     # Send notification if no news found
-    if sent_count == 0 and len(all_news) == 0:
-        no_news_msg = chr(128221) + ' <b>هیچ خبر جدیدی یافت نشد</b>' + chr(10) + chr(10) + 'امروز خبر جدیدی در سایت‌های I-Connect007 منتشر نشده است.'
+    if sent_count == 0:
+        no_news_msg = chr(128221) + ' <b>هیچ خبر جدیدی یافت نشد</b>' + chr(10) + chr(10) + 'خبری ارسال نشد. ممکن است تمام اخبار قبلاً ارسال شده باشند یا خطای ترجمه رخ داده باشد.'
         send_telegram(no_news_msg)
 
     logger.info('Done: %d news sent', sent_count)
