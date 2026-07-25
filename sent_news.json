@@ -1,86 +1,6 @@
 {
   "sent_news": [
     {
-      "link": "https://iconnect007.com/article/150891/cicor-reports-strong-h1-orders-returns-to-organic-growth-in-q2/150888/pcb",
-      "ts": 1784790660
-    },
-    {
-      "link": "https://iconnect007.com/article/150886/united-electronics-corporation-expands-drilling-and-routing-capacity-with-two-new-schmoll-machines/150883/pcb",
-      "ts": 1784790679
-    },
-    {
-      "link": "https://iconnect007.com/article/150871/ibiden-selected-for-continuous-inclusion-in-ftse-russell-esg-investment-indexes/150868/pcb",
-      "ts": 1784790695
-    },
-    {
-      "link": "https://iconnect007.com/article/150865/henniker-plasma-targets-throughput-and-process-stability-with-stratus-manufacturing-solution/150862/pcb",
-      "ts": 1784790720
-    },
-    {
-      "link": "https://iconnect007.com/article/150855/ibiden-selected-for-continuous-inclusion-in-msci-esg-indexes/150852/pcb",
-      "ts": 1784790725
-    },
-    {
-      "link": "https://iconnect007.com/article/150888/beyond-the-board-diversification-as-strategy/150885/pcb",
-      "ts": 1784790735
-    },
-    {
-      "link": "https://iconnect007.com/article/150892/from-prototype-to-product-why-etextile-standards-matter/150889/pcb",
-      "ts": 1784790744
-    },
-    {
-      "link": "https://iconnect007.com/article/150808/marcys-musings-from-business-diversification-to-designing-display-electronics/150805/pcb",
-      "ts": 1784790760
-    },
-    {
-      "link": "https://iconnect007.com/article/150680/the-chemical-connection-back-to-basic-cupric-chloride-etching/150677/pcb",
-      "ts": 1784790773
-    },
-    {
-      "link": "https://iconnect007.com/article/150679/the-marketing-minute-the-tyranny-of-the-dashboard/150676/pcb",
-      "ts": 1784790818
-    },
-    {
-      "link": "https://iconnect007.com/article/150898/keiron-printing-technologies-raises-207m-to-revolutionize-lift-precision-solder-paste-printing-for-high-reliability-electronics/150895/smt",
-      "ts": 1784790835
-    },
-    {
-      "link": "https://iconnect007.com/article/150893/federal-electronics-expands-advanced-manufacturing-for-military-and-aerospace-cable-and-wire-harness-programs/150890/smt",
-      "ts": 1784790860
-    },
-    {
-      "link": "https://iconnect007.com/article/150890/wistron-opens-first-us-smart-factory/150887/smt",
-      "ts": 1784790864
-    },
-    {
-      "link": "https://iconnect007.com/article/150891/cicor-reports-strong-h1-orders-returns-to-organic-growth-in-q2/150888/smt",
-      "ts": 1784790870
-    },
-    {
-      "link": "https://iconnect007.com/article/150881/koh-young-america-promotes-ramiro-mora-to-lead-service-and-applications-in-mexico-and-south-america/150878/smt",
-      "ts": 1784790946
-    },
-    {
-      "link": "https://iconnect007.com/article/150894/meet-the-author-podcast-bert-horner-on-design-for-test/150891/smt",
-      "ts": 1784791008
-    },
-    {
-      "link": "https://iconnect007.com/article/150843/smt-perspectives-prospects-the-architecture-of-winston-churchills-leadership/150840/smt",
-      "ts": 1784791023
-    },
-    {
-      "link": "https://iconnect007.com/article/150678/the-government-circuit-new-council-now-helps-shape-policy-decisions-in-the-electronics-supply-chain/150675/smt",
-      "ts": 1784791066
-    },
-    {
-      "link": "https://iconnect007.com/article/150603/learning-with-leo-solderingthe-interpretation-problem/150600/smt",
-      "ts": 1784791111
-    },
-    {
-      "link": "https://iconnect007.com/article/150512/knocking-down-the-bone-pile-the-business-case-for-component-reclamation/150509/smt",
-      "ts": 1784791124
-    },
-    {
       "link": "https://iconnect007.com/article/150918/mks-launches-european-laser-applications-lab-to-help-accelerate-development-time/150915/pcb",
       "ts": 1784877196
     },
@@ -159,6 +79,86 @@
     {
       "link": "https://iconnect007.com/article/150902/teledyne-announces-strategic-five-year-partnership-with-royal-national-lifeboat-institution/150899/milaero",
       "ts": 1784877709
+    },
+    {
+      "link": "https://iconnect007.com/article/150917/mks-inc-named-in-us-news--world-reports-2026-2027-best-companies-to-work-for/150914/pcb",
+      "ts": 1784961757
+    },
+    {
+      "link": "https://iconnect007.com/article/150914/iconnect007-editors-choice-five-mustreads-for-the-week/150911/pcb",
+      "ts": 1784961771
+    },
+    {
+      "link": "https://iconnect007.com/article/150913/circularity-for-a-resilient-supply-chain-pfas-and-more/150910/pcb",
+      "ts": 1784961794
+    },
+    {
+      "link": "https://iconnect007.com/article/150841/american-made-advocacy-pcbaas-fifth-annual-meetinggrowing-membership-and-valuable-relationships/150838/pcb",
+      "ts": 1784961806
+    },
+    {
+      "link": "https://iconnect007.com/article/150808/marcys-musings-from-business-diversification-to-designing-display-electronics/150805/pcb",
+      "ts": 1784961829
+    },
+    {
+      "link": "https://iconnect007.com/article/150680/the-chemical-connection-back-to-basic-cupric-chloride-etching/150677/pcb",
+      "ts": 1784961841
+    },
+    {
+      "link": "https://iconnect007.com/article/150905/mycronic-secures-slx-mask-writer-order-in-asia/150902/smt",
+      "ts": 1784961851
+    },
+    {
+      "link": "https://iconnect007.com/article/150893/federal-electronics-expands-advanced-manufacturing-for-military-and-aerospace-cable-and-wire-harness-programs/150890/smt",
+      "ts": 1784961917
+    },
+    {
+      "link": "https://iconnect007.com/article/150914/iconnect007-editors-choice-five-mustreads-for-the-week/150911/smt",
+      "ts": 1784961927
+    },
+    {
+      "link": "https://iconnect007.com/article/150913/circularity-for-a-resilient-supply-chain-pfas-and-more/150910/smt",
+      "ts": 1784961943
+    },
+    {
+      "link": "https://iconnect007.com/article/150843/smt-perspectives-prospects-the-architecture-of-winston-churchills-leadership/150840/smt",
+      "ts": 1784961958
+    },
+    {
+      "link": "https://iconnect007.com/article/150678/the-government-circuit-new-council-now-helps-shape-policy-decisions-in-the-electronics-supply-chain/150675/smt",
+      "ts": 1784961966
+    },
+    {
+      "link": "https://iconnect007.com/article/150603/learning-with-leo-solderingthe-interpretation-problem/150600/smt",
+      "ts": 1784961974
+    },
+    {
+      "link": "https://iconnect007.com/article/150925/mixx-technologies-acquires-sophic-silicon-technologies-and-announces-manufacturing-collaboration-with-kaynes-semicon/150922/ein",
+      "ts": 1784961986
+    },
+    {
+      "link": "https://iconnect007.com/article/150924/enersys-refines-plans-for-defensefocused-lithium-cell-manufacturing-facility-with-doe-support/150921/ein",
+      "ts": 1784961991
+    },
+    {
+      "link": "https://iconnect007.com/article/150807/pcb-people-reports-record-breaking-first-half-as-pcb-supply-chain-pressure-intensifies/150804/flex",
+      "ts": 1784962017
+    },
+    {
+      "link": "https://iconnect007.com/article/150733/flexible-pcb-market-to-reach-417-billion-by-2030-growing-at-123-cagr/150730/flex",
+      "ts": 1784962041
+    },
+    {
+      "link": "https://iconnect007.com/article/150897/acumentrics-partners-with-trilogic-systems-to-expand-northeast-presence/150894/milaero",
+      "ts": 1784962046
+    },
+    {
+      "link": "https://iconnect007.com/article/150893/federal-electronics-expands-advanced-manufacturing-for-military-and-aerospace-cable-and-wire-harness-programs/150890/milaero",
+      "ts": 1784962054
+    },
+    {
+      "link": "https://iconnect007.com/article/150914/iconnect007-editors-choice-five-mustreads-for-the-week/150911/milaero",
+      "ts": 1784962075
     }
   ],
   "sent_magazines": [
