@@ -2,163 +2,83 @@
   "sent_news": [
     {
       "link": "https://iconnect007.com/article/150918/mks-launches-european-laser-applications-lab-to-help-accelerate-development-time/150915/pcb",
-      "ts": 1784877196
-    },
-    {
-      "link": "https://iconnect007.com/article/150907/advancedpcb-strengthens-aurora-manufacturing-with-new-strip-etch-strip-line/150904/pcb",
-      "ts": 1784877210
-    },
-    {
-      "link": "https://iconnect007.com/article/150906/ncab-posts-25-sales-growth-in-q2-2026/150903/pcb",
-      "ts": 1784877215
-    },
-    {
-      "link": "https://iconnect007.com/article/150900/continued-customer-activity-prompts-technica-usa-to-announce-remaining-2026-demo--applications-center-schedule/150897/pcb",
-      "ts": 1784877241
-    },
-    {
-      "link": "https://iconnect007.com/article/150922/jlc-digital-manufacturing-achieves-pci-dss-v401-level-1-certification/150919/smt",
-      "ts": 1784877409
-    },
-    {
-      "link": "https://iconnect007.com/article/150900/continued-customer-activity-prompts-technica-usa-to-announce-remaining-2026-demo--applications-center-schedule/150897/smt",
-      "ts": 1784877420
-    },
-    {
-      "link": "https://iconnect007.com/article/150911/kimball-electronics-indianapolis-volunteers-support-local-caregivers-through-community-partnership/150908/smt",
-      "ts": 1784877424
-    },
-    {
-      "link": "https://iconnect007.com/article/150769/global-sourcing-spotlight-making-global-sourcing-simple-again/150766/smt",
-      "ts": 1784877458
-    },
-    {
-      "link": "https://iconnect007.com/article/150915/amd-and-anthropic-announce-strategic-partnership-to-deploy-up-to-2-gigawatts-of-amd-instinct-mi450-series-gpus/150912/ein",
-      "ts": 1784877468
-    },
-    {
-      "link": "https://iconnect007.com/article/150916/ibm-to-acquire-hrl-laboratories-to-power-the-future-of-quantum/150913/ein",
-      "ts": 1784877500
-    },
-    {
-      "link": "https://iconnect007.com/article/150909/semi-urges-congress-to-extend-section-48d-tax-credit/150906/ein",
-      "ts": 1784877502
-    },
-    {
-      "link": "https://iconnect007.com/article/150908/optimim-announces-official-opening-of-optimim-global-manufacturing-facility-in-india/150905/ein",
-      "ts": 1784877554
-    },
-    {
-      "link": "https://iconnect007.com/article/150721/arlon-electronic-materials-is-hiring-a-technical-sales-manager/150718/flex",
-      "ts": 1784877587
-    },
-    {
-      "link": "https://iconnect007.com/article/150706/amphenol-trackwise-announces-record-breaking-100-metre-multi-layer-flexible-circuit-for-industrial-customer/150703/flex",
-      "ts": 1784877595
-    },
-    {
-      "link": "https://iconnect007.com/article/150696/all-flex-solutions-partners-with-flex-interconnect-technologies/150693/flex",
-      "ts": 1784877635
-    },
-    {
-      "link": "https://iconnect007.com/article/150914/iconnect007-editors-choice-five-mustreads-for-the-week/150911/flex",
-      "ts": 1784877642
-    },
-    {
-      "link": "https://iconnect007.com/article/150888/beyond-the-board-diversification-as-strategy/150885/flex",
-      "ts": 1784877670
-    },
-    {
-      "link": "https://iconnect007.com/article/150924/enersys-refines-plans-for-defensefocused-lithium-cell-manufacturing-facility-with-doe-support/150921/milaero",
-      "ts": 1784877677
-    },
-    {
-      "link": "https://iconnect007.com/article/150923/rtx-reports-q2-2026-results/150920/milaero",
-      "ts": 1784877700
-    },
-    {
-      "link": "https://iconnect007.com/article/150902/teledyne-announces-strategic-five-year-partnership-with-royal-national-lifeboat-institution/150899/milaero",
-      "ts": 1784877709
+      "ts": 1785050121
     },
     {
       "link": "https://iconnect007.com/article/150917/mks-inc-named-in-us-news--world-reports-2026-2027-best-companies-to-work-for/150914/pcb",
-      "ts": 1784961757
+      "ts": 1785050126
+    },
+    {
+      "link": "https://iconnect007.com/article/150906/ncab-posts-25-sales-growth-in-q2-2026/150903/pcb",
+      "ts": 1785050132
+    },
+    {
+      "link": "https://iconnect007.com/article/150900/continued-customer-activity-prompts-technica-usa-to-announce-remaining-2026-demo--applications-center-schedule/150897/pcb",
+      "ts": 1785050154
     },
     {
       "link": "https://iconnect007.com/article/150914/iconnect007-editors-choice-five-mustreads-for-the-week/150911/pcb",
-      "ts": 1784961771
+      "ts": 1785050182
     },
     {
       "link": "https://iconnect007.com/article/150913/circularity-for-a-resilient-supply-chain-pfas-and-more/150910/pcb",
-      "ts": 1784961794
+      "ts": 1785050240
     },
     {
       "link": "https://iconnect007.com/article/150841/american-made-advocacy-pcbaas-fifth-annual-meetinggrowing-membership-and-valuable-relationships/150838/pcb",
-      "ts": 1784961806
+      "ts": 1785050271
     },
     {
       "link": "https://iconnect007.com/article/150808/marcys-musings-from-business-diversification-to-designing-display-electronics/150805/pcb",
-      "ts": 1784961829
+      "ts": 1785050317
     },
     {
       "link": "https://iconnect007.com/article/150680/the-chemical-connection-back-to-basic-cupric-chloride-etching/150677/pcb",
-      "ts": 1784961841
+      "ts": 1785050344
     },
     {
       "link": "https://iconnect007.com/article/150905/mycronic-secures-slx-mask-writer-order-in-asia/150902/smt",
-      "ts": 1784961851
+      "ts": 1785050359
+    },
+    {
+      "link": "https://iconnect007.com/article/150922/jlc-digital-manufacturing-achieves-pci-dss-v401-level-1-certification/150919/smt",
+      "ts": 1785050385
+    },
+    {
+      "link": "https://iconnect007.com/article/150900/continued-customer-activity-prompts-technica-usa-to-announce-remaining-2026-demo--applications-center-schedule/150897/smt",
+      "ts": 1785050405
+    },
+    {
+      "link": "https://iconnect007.com/article/150898/keiron-printing-technologies-raises-207m-to-revolutionize-lift-precision-solder-paste-printing-for-high-reliability-electronics/150895/smt",
+      "ts": 1785050460
     },
     {
       "link": "https://iconnect007.com/article/150893/federal-electronics-expands-advanced-manufacturing-for-military-and-aerospace-cable-and-wire-harness-programs/150890/smt",
-      "ts": 1784961917
+      "ts": 1785050467
     },
     {
       "link": "https://iconnect007.com/article/150914/iconnect007-editors-choice-five-mustreads-for-the-week/150911/smt",
-      "ts": 1784961927
-    },
-    {
-      "link": "https://iconnect007.com/article/150913/circularity-for-a-resilient-supply-chain-pfas-and-more/150910/smt",
-      "ts": 1784961943
+      "ts": 1785050476
     },
     {
       "link": "https://iconnect007.com/article/150843/smt-perspectives-prospects-the-architecture-of-winston-churchills-leadership/150840/smt",
-      "ts": 1784961958
+      "ts": 1785050501
+    },
+    {
+      "link": "https://iconnect007.com/article/150769/global-sourcing-spotlight-making-global-sourcing-simple-again/150766/smt",
+      "ts": 1785050543
     },
     {
       "link": "https://iconnect007.com/article/150678/the-government-circuit-new-council-now-helps-shape-policy-decisions-in-the-electronics-supply-chain/150675/smt",
-      "ts": 1784961966
+      "ts": 1785050550
     },
     {
       "link": "https://iconnect007.com/article/150603/learning-with-leo-solderingthe-interpretation-problem/150600/smt",
-      "ts": 1784961974
+      "ts": 1785050556
     },
     {
       "link": "https://iconnect007.com/article/150925/mixx-technologies-acquires-sophic-silicon-technologies-and-announces-manufacturing-collaboration-with-kaynes-semicon/150922/ein",
-      "ts": 1784961986
-    },
-    {
-      "link": "https://iconnect007.com/article/150924/enersys-refines-plans-for-defensefocused-lithium-cell-manufacturing-facility-with-doe-support/150921/ein",
-      "ts": 1784961991
-    },
-    {
-      "link": "https://iconnect007.com/article/150807/pcb-people-reports-record-breaking-first-half-as-pcb-supply-chain-pressure-intensifies/150804/flex",
-      "ts": 1784962017
-    },
-    {
-      "link": "https://iconnect007.com/article/150733/flexible-pcb-market-to-reach-417-billion-by-2030-growing-at-123-cagr/150730/flex",
-      "ts": 1784962041
-    },
-    {
-      "link": "https://iconnect007.com/article/150897/acumentrics-partners-with-trilogic-systems-to-expand-northeast-presence/150894/milaero",
-      "ts": 1784962046
-    },
-    {
-      "link": "https://iconnect007.com/article/150893/federal-electronics-expands-advanced-manufacturing-for-military-and-aerospace-cable-and-wire-harness-programs/150890/milaero",
-      "ts": 1784962054
-    },
-    {
-      "link": "https://iconnect007.com/article/150914/iconnect007-editors-choice-five-mustreads-for-the-week/150911/milaero",
-      "ts": 1784962075
+      "ts": 1785050621
     }
   ],
   "sent_magazines": [
