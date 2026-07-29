@@ -1,106 +1,6 @@
 {
   "sent_news": [
     {
-      "link": "https://hackaday.com/2026/07/27/a-music-box-with-a-very-modern-heart/",
-      "ts": 1785139585
-    },
-    {
-      "link": "https://hackaday.com/2026/07/26/scanwheel-a-pocket-sized-pov-tv/",
-      "ts": 1785139589
-    },
-    {
-      "link": "https://hackaday.com/2026/07/26/2026-frikkin-lasers-challenge-measuring-nanometer-scale-displacements-with-an-optical-cavity/",
-      "ts": 1785139598
-    },
-    {
-      "link": "https://hackaday.com/2026/07/26/hackaday-links-july-26-2026/",
-      "ts": 1785139676
-    },
-    {
-      "link": "https://hackaday.com/2026/07/26/filling-high-pressure-co2-tanks-from-sugar-fermentation-gas/",
-      "ts": 1785139687
-    },
-    {
-      "link": "https://hackaday.com/2026/07/26/ever-seen-claude-use-fusion-360/",
-      "ts": 1785139708
-    },
-    {
-      "link": "https://hackaday.com/2026/07/26/repairing-a-for-parts-canon-7d-mark-ii-dslr/",
-      "ts": 1785139717
-    },
-    {
-      "link": "https://www.embedded.com/hybrid-mcus-low-power-embedded-design-pros-and-cons-of-mcu-hw-and-sw-peripherals-embedded-week-insights/",
-      "ts": 1785139743
-    },
-    {
-      "link": "https://www.embedded.com/aetina-adds-jetson-t3000-and-t2000-support-to-edge-ai-systems/",
-      "ts": 1785139781
-    },
-    {
-      "link": "https://www.embedded.com/hybrid-microcontrollers-reshape-embedded-computing/",
-      "ts": 1785139803
-    },
-    {
-      "link": "https://www.embedded.com/siemens-expands-eda-portfolio-with-defacto-technologies-acquisition/",
-      "ts": 1785139846
-    },
-    {
-      "link": "https://www.embedded.com/nxp-unveils-single-chip-automotive-audio-and-radio-processor/",
-      "ts": 1785139941
-    },
-    {
-      "link": "https://www.embedded.com/pros-and-cons-of-mcu-hardware-and-software-peripherals/",
-      "ts": 1785139946
-    },
-    {
-      "link": "https://www.embedded.com/ultralytics-optimizes-yolo26-for-intel-openvino/",
-      "ts": 1785139949
-    },
-    {
-      "link": "https://www.embedded.com/partnership-advances-agentic-ai-for-soc-design/",
-      "ts": 1785139954
-    },
-    {
-      "link": "https://www.eejournal.com/industry_news/digikey-and-arduino-unveil-challenge-to-award-20000-in-prizes/",
-      "ts": 1785139963
-    },
-    {
-      "link": "https://www.eejournal.com/industry_news/obtains-iec-62443-4-1-certification-for-industrial-automation-control-systems/",
-      "ts": 1785139971
-    },
-    {
-      "link": "https://www.eejournal.com/industry_news/altus-adds-lpkf-cuttingmaster-3290-to-depaneling-portfolio/",
-      "ts": 1785139981
-    },
-    {
-      "link": "https://www.eejournal.com/industry_news/darveen-launches-en-50155-certified-tvp-310-railway-panel-pc/",
-      "ts": 1785140019
-    },
-    {
-      "link": "https://www.eejournal.com/fish_fry/drone-in-a-box-revolution-inside-birdstops-autonomous-aerial-innovation/",
-      "ts": 1785140023
-    },
-    {
-      "link": "https://iconnect007.com/article/150944/qnity-receives-zhen-ding-2026-distinguished-contribution-award/150941/pcb",
-      "ts": 1785223202
-    },
-    {
-      "link": "https://iconnect007.com/article/150935/lpkf-presents-half-year-2026-financial-report/150932/pcb",
-      "ts": 1785223261
-    },
-    {
-      "link": "https://iconnect007.com/article/150933/zhen-ding-strengthens-semiconductor-talent-development-in-thailand/150930/pcb",
-      "ts": 1785223287
-    },
-    {
-      "link": "https://iconnect007.com/article/150932/panasonic-industry-earns-iec-62443-4-1-certification/150929/pcb",
-      "ts": 1785223300
-    },
-    {
-      "link": "https://iconnect007.com/article/150918/mks-launches-european-laser-applications-lab-to-help-accelerate-development-time/150915/pcb",
-      "ts": 1785223313
-    },
-    {
       "link": "https://iconnect007.com/article/150927/trouble-in-your-tank-at-40-ghz-everything-matters-part-2/150924/pcb",
       "ts": 1785223369
     },
@@ -159,6 +59,86 @@
     {
       "link": "https://iconnect007.com/article/150947/gartner-forecasts-worldwide-it-spending-to-grow-142-in-2026-totaling-637-trillion/150944/ein",
       "ts": 1785223622
+    },
+    {
+      "link": "https://hackaday.com/2026/07/28/doom-using-regular-expressions/",
+      "ts": 1785309910
+    },
+    {
+      "link": "https://hackaday.com/2026/07/28/how-the-vagus-nerve-promotes-healthy-cognition-via-acetylcholine-signaling/",
+      "ts": 1785309978
+    },
+    {
+      "link": "https://hackaday.com/2026/07/28/improving-the-microcontroller-gaming-performance-with-picogame/",
+      "ts": 1785309981
+    },
+    {
+      "link": "https://hackaday.com/2026/07/28/why-is-textile-work-not-taught-to-engineers/",
+      "ts": 1785309990
+    },
+    {
+      "link": "https://hackaday.com/2026/07/28/samsungs-smartthings-api-terminates-free-access/",
+      "ts": 1785310023
+    },
+    {
+      "link": "https://hackaday.com/2026/07/28/sharkfin-bites-attack-shark/",
+      "ts": 1785310036
+    },
+    {
+      "link": "https://www.embedded.com/tdk-lg-innotek-collaborate-on-physical-ai-solutions/",
+      "ts": 1785310078
+    },
+    {
+      "link": "https://www.embedded.com/a-new-route-to-fault-tolerant-quantum-computers/",
+      "ts": 1785310083
+    },
+    {
+      "link": "https://www.embedded.com/congatec-launches-ryzen-ai-based-com-hpc-module/",
+      "ts": 1785310339
+    },
+    {
+      "link": "https://www.embedded.com/hybrid-mcus-low-power-embedded-design-pros-and-cons-of-mcu-hw-and-sw-peripherals-embedded-week-insights/",
+      "ts": 1785310462
+    },
+    {
+      "link": "https://www.embedded.com/emass-bosch-sensortec-collaborate-on-asset-tracking-platform/",
+      "ts": 1785310503
+    },
+    {
+      "link": "https://www.embedded.com/low-power-embedded-design-are-you-optimizing-the-wrong-thing/",
+      "ts": 1785310546
+    },
+    {
+      "link": "https://www.embedded.com/aetina-adds-jetson-t3000-and-t2000-support-to-edge-ai-systems/",
+      "ts": 1785310589
+    },
+    {
+      "link": "https://www.embedded.com/siemens-expands-eda-portfolio-with-defacto-technologies-acquisition/",
+      "ts": 1785310605
+    },
+    {
+      "link": "https://www.eejournal.com/industry_news/andes-technology-and-mirabilis-design-announce-collaboration-on-system-level-models-for-andes-risc-v-processor-ip/",
+      "ts": 1785310636
+    },
+    {
+      "link": "https://www.eejournal.com/industry_news/ai-can-predict-and-plan-ahead-for-drought-with-access-to-the-right-data-experts-say/",
+      "ts": 1785310646
+    },
+    {
+      "link": "https://www.eejournal.com/industry_news/synopsys-and-intel-foundry-fast-track-customer-readiness-from-silicon-to-systems-on-intel-14a/",
+      "ts": 1785310658
+    },
+    {
+      "link": "https://www.eejournal.com/industry_news/synopsys-advances-agentic-ai-chip-design-with-amd-and-microsoft/",
+      "ts": 1785310731
+    },
+    {
+      "link": "https://www.eejournal.com/industry_news/rs-and-rs-pro-streamline-control-panel-integration-in-automated-industrial-environments/",
+      "ts": 1785310749
+    },
+    {
+      "link": "https://www.eejournal.com/article/2000-ai-routed-pcbs-a-week/",
+      "ts": 1785310768
     }
   ],
   "sent_magazines": [
