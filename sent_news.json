@@ -1,66 +1,6 @@
 {
   "sent_news": [
     {
-      "link": "https://iconnect007.com/article/150927/trouble-in-your-tank-at-40-ghz-everything-matters-part-2/150924/pcb",
-      "ts": 1785223369
-    },
-    {
-      "link": "https://iconnect007.com/article/150841/american-made-advocacy-pcbaas-fifth-annual-meetinggrowing-membership-and-valuable-relationships/150838/pcb",
-      "ts": 1785223378
-    },
-    {
-      "link": "https://iconnect007.com/article/150808/marcys-musings-from-business-diversification-to-designing-display-electronics/150805/pcb",
-      "ts": 1785223427
-    },
-    {
-      "link": "https://iconnect007.com/article/150680/the-chemical-connection-back-to-basic-cupric-chloride-etching/150677/pcb",
-      "ts": 1785223431
-    },
-    {
-      "link": "https://iconnect007.com/article/150937/escatec-expands-smart-manufacturing-capabilities-with-new-automated-line-in-penang/150934/smt",
-      "ts": 1785223443
-    },
-    {
-      "link": "https://iconnect007.com/article/150905/mycronic-secures-slx-mask-writer-order-in-asia/150902/smt",
-      "ts": 1785223447
-    },
-    {
-      "link": "https://iconnect007.com/article/150922/jlc-digital-manufacturing-achieves-pci-dss-v401-level-1-certification/150919/smt",
-      "ts": 1785223464
-    },
-    {
-      "link": "https://iconnect007.com/article/150900/continued-customer-activity-prompts-technica-usa-to-announce-remaining-2026-demo--applications-center-schedule/150897/smt",
-      "ts": 1785223486
-    },
-    {
-      "link": "https://iconnect007.com/article/150911/kimball-electronics-indianapolis-volunteers-support-local-caregivers-through-community-partnership/150908/smt",
-      "ts": 1785223507
-    },
-    {
-      "link": "https://iconnect007.com/article/150898/keiron-printing-technologies-raises-207m-to-revolutionize-lift-precision-solder-paste-printing-for-high-reliability-electronics/150895/smt",
-      "ts": 1785223523
-    },
-    {
-      "link": "https://iconnect007.com/article/150926/its-only-common-sense-stop-watching-the-headlines-and-start-watching-the-opportunity/150923/smt",
-      "ts": 1785223528
-    },
-    {
-      "link": "https://iconnect007.com/article/150769/global-sourcing-spotlight-making-global-sourcing-simple-again/150766/smt",
-      "ts": 1785223602
-    },
-    {
-      "link": "https://iconnect007.com/article/150678/the-government-circuit-new-council-now-helps-shape-policy-decisions-in-the-electronics-supply-chain/150675/smt",
-      "ts": 1785223614
-    },
-    {
-      "link": "https://iconnect007.com/article/150603/learning-with-leo-solderingthe-interpretation-problem/150600/smt",
-      "ts": 1785223619
-    },
-    {
-      "link": "https://iconnect007.com/article/150947/gartner-forecasts-worldwide-it-spending-to-grow-142-in-2026-totaling-637-trillion/150944/ein",
-      "ts": 1785223622
-    },
-    {
       "link": "https://hackaday.com/2026/07/28/doom-using-regular-expressions/",
       "ts": 1785309910
     },
@@ -139,6 +79,86 @@
     {
       "link": "https://www.eejournal.com/article/2000-ai-routed-pcbs-a-week/",
       "ts": 1785310768
+    },
+    {
+      "link": "https://iconnect007.com/article/150986/element-solutions-inc-reports-record-q2-2026-financial-results/150983/pcb",
+      "ts": 1785395918
+    },
+    {
+      "link": "https://iconnect007.com/article/150965/pcb-industry-momentum-continues-with-12-shipment-growth-and-strong-book-to-bill/150962/pcb",
+      "ts": 1785395936
+    },
+    {
+      "link": "https://iconnect007.com/article/150957/exeter-street-recapitalizes-price-circuits-circuitronics/150954/pcb",
+      "ts": 1785395978
+    },
+    {
+      "link": "https://iconnect007.com/article/150782/below-the-surface-ceramic-vs-pcbwhen-good-enough-becomes-system-failure/150779/pcb",
+      "ts": 1785395996
+    },
+    {
+      "link": "https://iconnect007.com/article/150949/summit-interconnect-celebrates-10-years/150946/pcb",
+      "ts": 1785396012
+    },
+    {
+      "link": "https://iconnect007.com/article/150841/american-made-advocacy-pcbaas-fifth-annual-meetinggrowing-membership-and-valuable-relationships/150838/pcb",
+      "ts": 1785396103
+    },
+    {
+      "link": "https://iconnect007.com/article/150808/marcys-musings-from-business-diversification-to-designing-display-electronics/150805/pcb",
+      "ts": 1785396125
+    },
+    {
+      "link": "https://iconnect007.com/article/150680/the-chemical-connection-back-to-basic-cupric-chloride-etching/150677/pcb",
+      "ts": 1785396132
+    },
+    {
+      "link": "https://iconnect007.com/article/150991/global-electronics-association-releases-ipc-a-630a-for-electronic-box-assemblies/150988/smt",
+      "ts": 1785396148
+    },
+    {
+      "link": "https://iconnect007.com/article/150983/north-american-ems-shipments-rise-67-in-june-as-book-to-bill-reaches-133/150980/smt",
+      "ts": 1785396152
+    },
+    {
+      "link": "https://iconnect007.com/article/150972/will-your-vias-survive-the-heat-new-book-from-i-connect007-has-the-answers/150969/smt",
+      "ts": 1785396169
+    },
+    {
+      "link": "https://iconnect007.com/article/150970/celestica-reports-record-q2-2026-results-raises-full-year-outlook/150967/smt",
+      "ts": 1785396177
+    },
+    {
+      "link": "https://iconnect007.com/article/150969/incap-ceo-otto-pukk-contributes-to-finnchams-estonia-country-review/150966/smt",
+      "ts": 1785396183
+    },
+    {
+      "link": "https://iconnect007.com/article/150968/saki-expands-selecs-gmbhs-distribution-territory-to-austria/150965/smt",
+      "ts": 1785396218
+    },
+    {
+      "link": "https://iconnect007.com/article/150929/standard-of-excellence-building-intelligent-supply-chain-ecosystems-before-your-competitors-do/150926/smt",
+      "ts": 1785396235
+    },
+    {
+      "link": "https://iconnect007.com/article/150982/smtlink-in-the-evolution-of-mexicos-electronics-industry/150979/smt",
+      "ts": 1785396242
+    },
+    {
+      "link": "https://iconnect007.com/article/150769/global-sourcing-spotlight-making-global-sourcing-simple-again/150766/smt",
+      "ts": 1785396294
+    },
+    {
+      "link": "https://iconnect007.com/article/150678/the-government-circuit-new-council-now-helps-shape-policy-decisions-in-the-electronics-supply-chain/150675/smt",
+      "ts": 1785396303
+    },
+    {
+      "link": "https://iconnect007.com/article/150603/learning-with-leo-solderingthe-interpretation-problem/150600/smt",
+      "ts": 1785396314
+    },
+    {
+      "link": "https://iconnect007.com/article/150981/semi-reports-worldwide-silicon-wafer-shipments-increase-74-year-on-year-in-q2-2026/150978/ein",
+      "ts": 1785396320
     }
   ],
   "sent_magazines": [
