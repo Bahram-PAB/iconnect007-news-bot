@@ -1,138 +1,6 @@
 {
   "sent_news": [
     {
-      "link": "https://hackaday.com/2026/07/28/doom-using-regular-expressions/",
-      "ts": 1785309910
-    },
-    {
-      "link": "https://hackaday.com/2026/07/28/how-the-vagus-nerve-promotes-healthy-cognition-via-acetylcholine-signaling/",
-      "ts": 1785309978
-    },
-    {
-      "link": "https://hackaday.com/2026/07/28/improving-the-microcontroller-gaming-performance-with-picogame/",
-      "ts": 1785309981
-    },
-    {
-      "link": "https://hackaday.com/2026/07/28/why-is-textile-work-not-taught-to-engineers/",
-      "ts": 1785309990
-    },
-    {
-      "link": "https://hackaday.com/2026/07/28/samsungs-smartthings-api-terminates-free-access/",
-      "ts": 1785310023
-    },
-    {
-      "link": "https://hackaday.com/2026/07/28/sharkfin-bites-attack-shark/",
-      "ts": 1785310036
-    },
-    {
-      "link": "https://www.embedded.com/tdk-lg-innotek-collaborate-on-physical-ai-solutions/",
-      "ts": 1785310078
-    },
-    {
-      "link": "https://www.embedded.com/a-new-route-to-fault-tolerant-quantum-computers/",
-      "ts": 1785310083
-    },
-    {
-      "link": "https://www.embedded.com/congatec-launches-ryzen-ai-based-com-hpc-module/",
-      "ts": 1785310339
-    },
-    {
-      "link": "https://www.embedded.com/hybrid-mcus-low-power-embedded-design-pros-and-cons-of-mcu-hw-and-sw-peripherals-embedded-week-insights/",
-      "ts": 1785310462
-    },
-    {
-      "link": "https://www.embedded.com/emass-bosch-sensortec-collaborate-on-asset-tracking-platform/",
-      "ts": 1785310503
-    },
-    {
-      "link": "https://www.embedded.com/low-power-embedded-design-are-you-optimizing-the-wrong-thing/",
-      "ts": 1785310546
-    },
-    {
-      "link": "https://www.embedded.com/aetina-adds-jetson-t3000-and-t2000-support-to-edge-ai-systems/",
-      "ts": 1785310589
-    },
-    {
-      "link": "https://www.embedded.com/siemens-expands-eda-portfolio-with-defacto-technologies-acquisition/",
-      "ts": 1785310605
-    },
-    {
-      "link": "https://www.eejournal.com/industry_news/andes-technology-and-mirabilis-design-announce-collaboration-on-system-level-models-for-andes-risc-v-processor-ip/",
-      "ts": 1785310636
-    },
-    {
-      "link": "https://www.eejournal.com/industry_news/ai-can-predict-and-plan-ahead-for-drought-with-access-to-the-right-data-experts-say/",
-      "ts": 1785310646
-    },
-    {
-      "link": "https://www.eejournal.com/industry_news/synopsys-and-intel-foundry-fast-track-customer-readiness-from-silicon-to-systems-on-intel-14a/",
-      "ts": 1785310658
-    },
-    {
-      "link": "https://www.eejournal.com/industry_news/synopsys-advances-agentic-ai-chip-design-with-amd-and-microsoft/",
-      "ts": 1785310731
-    },
-    {
-      "link": "https://www.eejournal.com/industry_news/rs-and-rs-pro-streamline-control-panel-integration-in-automated-industrial-environments/",
-      "ts": 1785310749
-    },
-    {
-      "link": "https://www.eejournal.com/article/2000-ai-routed-pcbs-a-week/",
-      "ts": 1785310768
-    },
-    {
-      "link": "https://iconnect007.com/article/150986/element-solutions-inc-reports-record-q2-2026-financial-results/150983/pcb",
-      "ts": 1785395918
-    },
-    {
-      "link": "https://iconnect007.com/article/150965/pcb-industry-momentum-continues-with-12-shipment-growth-and-strong-book-to-bill/150962/pcb",
-      "ts": 1785395936
-    },
-    {
-      "link": "https://iconnect007.com/article/150957/exeter-street-recapitalizes-price-circuits-circuitronics/150954/pcb",
-      "ts": 1785395978
-    },
-    {
-      "link": "https://iconnect007.com/article/150782/below-the-surface-ceramic-vs-pcbwhen-good-enough-becomes-system-failure/150779/pcb",
-      "ts": 1785395996
-    },
-    {
-      "link": "https://iconnect007.com/article/150949/summit-interconnect-celebrates-10-years/150946/pcb",
-      "ts": 1785396012
-    },
-    {
-      "link": "https://iconnect007.com/article/150841/american-made-advocacy-pcbaas-fifth-annual-meetinggrowing-membership-and-valuable-relationships/150838/pcb",
-      "ts": 1785396103
-    },
-    {
-      "link": "https://iconnect007.com/article/150808/marcys-musings-from-business-diversification-to-designing-display-electronics/150805/pcb",
-      "ts": 1785396125
-    },
-    {
-      "link": "https://iconnect007.com/article/150680/the-chemical-connection-back-to-basic-cupric-chloride-etching/150677/pcb",
-      "ts": 1785396132
-    },
-    {
-      "link": "https://iconnect007.com/article/150991/global-electronics-association-releases-ipc-a-630a-for-electronic-box-assemblies/150988/smt",
-      "ts": 1785396148
-    },
-    {
-      "link": "https://iconnect007.com/article/150983/north-american-ems-shipments-rise-67-in-june-as-book-to-bill-reaches-133/150980/smt",
-      "ts": 1785396152
-    },
-    {
-      "link": "https://iconnect007.com/article/150972/will-your-vias-survive-the-heat-new-book-from-i-connect007-has-the-answers/150969/smt",
-      "ts": 1785396169
-    },
-    {
-      "link": "https://iconnect007.com/article/150970/celestica-reports-record-q2-2026-results-raises-full-year-outlook/150967/smt",
-      "ts": 1785396177
-    },
-    {
-      "link": "https://iconnect007.com/article/150969/incap-ceo-otto-pukk-contributes-to-finnchams-estonia-country-review/150966/smt",
-      "ts": 1785396183
-    },
-    {
       "link": "https://iconnect007.com/article/150968/saki-expands-selecs-gmbhs-distribution-territory-to-austria/150965/smt",
       "ts": 1785396218
     },
@@ -159,6 +27,86 @@
     {
       "link": "https://iconnect007.com/article/150981/semi-reports-worldwide-silicon-wafer-shipments-increase-74-year-on-year-in-q2-2026/150978/ein",
       "ts": 1785396320
+    },
+    {
+      "link": "https://iconnect007.com/article/150972/will-your-vias-survive-the-heat-new-book-from-i-connect007-has-the-answers/150969/pcb",
+      "ts": 1785482806
+    },
+    {
+      "link": "https://iconnect007.com/article/150989/amphenol-reports-record-q2-2026-results-sales-reach-88b/150986/pcb",
+      "ts": 1785482836
+    },
+    {
+      "link": "https://iconnect007.com/article/150986/element-solutions-inc-reports-record-q2-2026-financial-results/150983/pcb",
+      "ts": 1785482850
+    },
+    {
+      "link": "https://iconnect007.com/article/150965/pcb-industry-momentum-continues-with-12-shipment-growth-and-strong-book-to-bill/150962/pcb",
+      "ts": 1785482857
+    },
+    {
+      "link": "https://iconnect007.com/article/150957/exeter-street-recapitalizes-price-circuits-circuitronics/150954/pcb",
+      "ts": 1785482873
+    },
+    {
+      "link": "https://iconnect007.com/article/150928/punching-out-ma-deals-in-north-american-pcb-and-ems-sectors-for-the-first-half-of-2026/150925/pcb",
+      "ts": 1785482878
+    },
+    {
+      "link": "https://iconnect007.com/article/150782/below-the-surface-ceramic-vs-pcbwhen-good-enough-becomes-system-failure/150779/pcb",
+      "ts": 1785482895
+    },
+    {
+      "link": "https://iconnect007.com/article/150841/american-made-advocacy-pcbaas-fifth-annual-meetinggrowing-membership-and-valuable-relationships/150838/pcb",
+      "ts": 1785482914
+    },
+    {
+      "link": "https://iconnect007.com/article/150808/marcys-musings-from-business-diversification-to-designing-display-electronics/150805/pcb",
+      "ts": 1785482961
+    },
+    {
+      "link": "https://iconnect007.com/article/150680/the-chemical-connection-back-to-basic-cupric-chloride-etching/150677/pcb",
+      "ts": 1785482988
+    },
+    {
+      "link": "https://iconnect007.com/article/150972/will-your-vias-survive-the-heat-new-book-from-i-connect007-has-the-answers/150969/smt",
+      "ts": 1785482991
+    },
+    {
+      "link": "https://iconnect007.com/article/151002/dymax-launches-9310-adhesive-for-high-reliability-pcb-reinforcement/150999/smt",
+      "ts": 1785483008
+    },
+    {
+      "link": "https://iconnect007.com/article/151003/nordson-announces-leadership-transition-in-investor-relations/151000/smt",
+      "ts": 1785483011
+    },
+    {
+      "link": "https://iconnect007.com/article/150999/uwtsd-to-host-worldskills-uk-cnc-finals-as-tt-electronics-apprentices-secure-national-final-places/150996/smt",
+      "ts": 1785483030
+    },
+    {
+      "link": "https://iconnect007.com/article/150998/flex-announces-leadership-teams-for-flex-and-planned-cloud-and-power-infrastructure-spin-off/150995/smt",
+      "ts": 1785483032
+    },
+    {
+      "link": "https://iconnect007.com/article/150991/global-electronics-association-releases-ipc-a-630a-for-electronic-box-assemblies/150988/smt",
+      "ts": 1785483041
+    },
+    {
+      "link": "https://iconnect007.com/article/150928/punching-out-ma-deals-in-north-american-pcb-and-ems-sectors-for-the-first-half-of-2026/150925/smt",
+      "ts": 1785483066
+    },
+    {
+      "link": "https://iconnect007.com/article/150809/book-excerpt-the-printed-circuit-designers-guide-to-uv-curable-conformal-coatings-chapter-4/150806/smt",
+      "ts": 1785483079
+    },
+    {
+      "link": "https://iconnect007.com/article/150843/smt-perspectives-prospects-the-architecture-of-winston-churchills-leadership/150840/smt",
+      "ts": 1785483084
+    },
+    {
+      "link": "https://iconnect007.com/article/150972/will-your-vias-survive-the-heat-new-book-from-i-connect007-has-the-answers/150969/ein",
+      "ts": 1785483100
     }
   ],
   "sent_magazines": [
