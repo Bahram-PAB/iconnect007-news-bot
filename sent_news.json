@@ -1,34 +1,6 @@
 {
   "sent_news": [
     {
-      "link": "https://iconnect007.com/article/150968/saki-expands-selecs-gmbhs-distribution-territory-to-austria/150965/smt",
-      "ts": 1785396218
-    },
-    {
-      "link": "https://iconnect007.com/article/150929/standard-of-excellence-building-intelligent-supply-chain-ecosystems-before-your-competitors-do/150926/smt",
-      "ts": 1785396235
-    },
-    {
-      "link": "https://iconnect007.com/article/150982/smtlink-in-the-evolution-of-mexicos-electronics-industry/150979/smt",
-      "ts": 1785396242
-    },
-    {
-      "link": "https://iconnect007.com/article/150769/global-sourcing-spotlight-making-global-sourcing-simple-again/150766/smt",
-      "ts": 1785396294
-    },
-    {
-      "link": "https://iconnect007.com/article/150678/the-government-circuit-new-council-now-helps-shape-policy-decisions-in-the-electronics-supply-chain/150675/smt",
-      "ts": 1785396303
-    },
-    {
-      "link": "https://iconnect007.com/article/150603/learning-with-leo-solderingthe-interpretation-problem/150600/smt",
-      "ts": 1785396314
-    },
-    {
-      "link": "https://iconnect007.com/article/150981/semi-reports-worldwide-silicon-wafer-shipments-increase-74-year-on-year-in-q2-2026/150978/ein",
-      "ts": 1785396320
-    },
-    {
       "link": "https://iconnect007.com/article/150972/will-your-vias-survive-the-heat-new-book-from-i-connect007-has-the-answers/150969/pcb",
       "ts": 1785482806
     },
@@ -107,6 +79,86 @@
     {
       "link": "https://iconnect007.com/article/150972/will-your-vias-survive-the-heat-new-book-from-i-connect007-has-the-answers/150969/ein",
       "ts": 1785483100
+    },
+    {
+      "link": "https://hackaday.com/2026/07/31/casual-repair-and-maintenance-on-an-amiga-1000/",
+      "ts": 1785568014
+    },
+    {
+      "link": "https://hackaday.com/2026/07/31/turning-glass-into-a-touch-sensitive-button/",
+      "ts": 1785568030
+    },
+    {
+      "link": "https://hackaday.com/2026/07/31/a-complex-way-to-push-a-button/",
+      "ts": 1785568061
+    },
+    {
+      "link": "https://hackaday.com/2026/07/31/tiny-desktop-robot-has-radar/",
+      "ts": 1785568095
+    },
+    {
+      "link": "https://hackaday.com/2026/07/31/hackaday-podcast-episode-380-3d-printing-the-rainbow-ir-and-ip-camera-hacks-and-americium-241-on-the-loose/",
+      "ts": 1785568115
+    },
+    {
+      "link": "https://hackaday.com/2026/07/31/hacking-a-commercial-colorimeter-to-add-ral-color-code-support/",
+      "ts": 1785568225
+    },
+    {
+      "link": "https://www.embedded.com/fault-tolerant-quantum-computers-sustained-performance-defines-the-next-phase-of-edge-ai-agentic-ai-for-eda-embedded-week-insights/",
+      "ts": 1785568228
+    },
+    {
+      "link": "https://www.embedded.com/mikroe-integrates-swift-navigation-skylark-with-gnss-19-click/",
+      "ts": 1785568277
+    },
+    {
+      "link": "https://www.embedded.com/renesas-upgrades-ddr5-mrdimm-chipset/",
+      "ts": 1785568318
+    },
+    {
+      "link": "https://www.embedded.com/why-sustained-performance-defines-the-next-phase-of-edge-ai/",
+      "ts": 1785568327
+    },
+    {
+      "link": "https://www.embedded.com/brainchip-launches-akd1500-m-2-module-for-fanless-edge-ai/",
+      "ts": 1785568345
+    },
+    {
+      "link": "https://www.embedded.com/emerson-expands-ai-capabilities-across-test-environment/",
+      "ts": 1785568406
+    },
+    {
+      "link": "https://www.embedded.com/tdk-lg-innotek-collaborate-on-physical-ai-solutions/",
+      "ts": 1785568413
+    },
+    {
+      "link": "https://www.embedded.com/a-new-route-to-fault-tolerant-quantum-computers/",
+      "ts": 1785568424
+    },
+    {
+      "link": "https://www.embedded.com/synopsys-amd-and-microsoft-expand-agentic-ai-for-eda/",
+      "ts": 1785568428
+    },
+    {
+      "link": "https://www.embedded.com/congatec-launches-ryzen-ai-based-com-hpc-module/",
+      "ts": 1785568443
+    },
+    {
+      "link": "https://www.eejournal.com/industry_news/innodisk-introduces-ddr5-12800-mt-s-mrdimm-for-ai-and-high-performance-computing/",
+      "ts": 1785568453
+    },
+    {
+      "link": "https://www.eejournal.com/industry_news/new-small-dp12ip-series-current-transducer-from-danisense-delivers-ppm-class-precision/",
+      "ts": 1785568459
+    },
+    {
+      "link": "https://www.eejournal.com/industry_news/new-ufs-5-0-embedded-flash-memory-devices-from-kioxia-enable-on-device-ai/",
+      "ts": 1785568499
+    },
+    {
+      "link": "https://www.eejournal.com/industry_news/ids-expands-its-range-of-rugged-industrial-cameras-with-sony-starvis-2-sensors/",
+      "ts": 1785568539
     }
   ],
   "sent_magazines": [
