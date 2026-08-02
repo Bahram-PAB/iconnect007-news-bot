@@ -1,94 +1,6 @@
 {
   "sent_news": [
     {
-      "link": "https://iconnect007.com/article/150972/will-your-vias-survive-the-heat-new-book-from-i-connect007-has-the-answers/150969/pcb",
-      "ts": 1785482806
-    },
-    {
-      "link": "https://iconnect007.com/article/150989/amphenol-reports-record-q2-2026-results-sales-reach-88b/150986/pcb",
-      "ts": 1785482836
-    },
-    {
-      "link": "https://iconnect007.com/article/150986/element-solutions-inc-reports-record-q2-2026-financial-results/150983/pcb",
-      "ts": 1785482850
-    },
-    {
-      "link": "https://iconnect007.com/article/150965/pcb-industry-momentum-continues-with-12-shipment-growth-and-strong-book-to-bill/150962/pcb",
-      "ts": 1785482857
-    },
-    {
-      "link": "https://iconnect007.com/article/150957/exeter-street-recapitalizes-price-circuits-circuitronics/150954/pcb",
-      "ts": 1785482873
-    },
-    {
-      "link": "https://iconnect007.com/article/150928/punching-out-ma-deals-in-north-american-pcb-and-ems-sectors-for-the-first-half-of-2026/150925/pcb",
-      "ts": 1785482878
-    },
-    {
-      "link": "https://iconnect007.com/article/150782/below-the-surface-ceramic-vs-pcbwhen-good-enough-becomes-system-failure/150779/pcb",
-      "ts": 1785482895
-    },
-    {
-      "link": "https://iconnect007.com/article/150841/american-made-advocacy-pcbaas-fifth-annual-meetinggrowing-membership-and-valuable-relationships/150838/pcb",
-      "ts": 1785482914
-    },
-    {
-      "link": "https://iconnect007.com/article/150808/marcys-musings-from-business-diversification-to-designing-display-electronics/150805/pcb",
-      "ts": 1785482961
-    },
-    {
-      "link": "https://iconnect007.com/article/150680/the-chemical-connection-back-to-basic-cupric-chloride-etching/150677/pcb",
-      "ts": 1785482988
-    },
-    {
-      "link": "https://iconnect007.com/article/150972/will-your-vias-survive-the-heat-new-book-from-i-connect007-has-the-answers/150969/smt",
-      "ts": 1785482991
-    },
-    {
-      "link": "https://iconnect007.com/article/151002/dymax-launches-9310-adhesive-for-high-reliability-pcb-reinforcement/150999/smt",
-      "ts": 1785483008
-    },
-    {
-      "link": "https://iconnect007.com/article/151003/nordson-announces-leadership-transition-in-investor-relations/151000/smt",
-      "ts": 1785483011
-    },
-    {
-      "link": "https://iconnect007.com/article/150999/uwtsd-to-host-worldskills-uk-cnc-finals-as-tt-electronics-apprentices-secure-national-final-places/150996/smt",
-      "ts": 1785483030
-    },
-    {
-      "link": "https://iconnect007.com/article/150998/flex-announces-leadership-teams-for-flex-and-planned-cloud-and-power-infrastructure-spin-off/150995/smt",
-      "ts": 1785483032
-    },
-    {
-      "link": "https://iconnect007.com/article/150991/global-electronics-association-releases-ipc-a-630a-for-electronic-box-assemblies/150988/smt",
-      "ts": 1785483041
-    },
-    {
-      "link": "https://iconnect007.com/article/150928/punching-out-ma-deals-in-north-american-pcb-and-ems-sectors-for-the-first-half-of-2026/150925/smt",
-      "ts": 1785483066
-    },
-    {
-      "link": "https://iconnect007.com/article/150809/book-excerpt-the-printed-circuit-designers-guide-to-uv-curable-conformal-coatings-chapter-4/150806/smt",
-      "ts": 1785483079
-    },
-    {
-      "link": "https://iconnect007.com/article/150843/smt-perspectives-prospects-the-architecture-of-winston-churchills-leadership/150840/smt",
-      "ts": 1785483084
-    },
-    {
-      "link": "https://iconnect007.com/article/150972/will-your-vias-survive-the-heat-new-book-from-i-connect007-has-the-answers/150969/ein",
-      "ts": 1785483100
-    },
-    {
-      "link": "https://hackaday.com/2026/07/31/casual-repair-and-maintenance-on-an-amiga-1000/",
-      "ts": 1785568014
-    },
-    {
-      "link": "https://hackaday.com/2026/07/31/turning-glass-into-a-touch-sensitive-button/",
-      "ts": 1785568030
-    },
-    {
       "link": "https://hackaday.com/2026/07/31/a-complex-way-to-push-a-button/",
       "ts": 1785568061
     },
@@ -159,6 +71,86 @@
     {
       "link": "https://www.eejournal.com/industry_news/ids-expands-its-range-of-rugged-industrial-cameras-with-sony-starvis-2-sensors/",
       "ts": 1785568539
+    },
+    {
+      "link": "https://iconnect007.com/article/151017/first-global-ats-family-day-celebrates-a-successful-debut/151014/pcb",
+      "ts": 1785654645
+    },
+    {
+      "link": "https://iconnect007.com/article/151013/icape-q2-revenue-rises-229-to-618m/151010/pcb",
+      "ts": 1785654656
+    },
+    {
+      "link": "https://iconnect007.com/article/151011/qnity-university-of-delaware-partner-on-manufacturing-innovation/151008/pcb",
+      "ts": 1785654670
+    },
+    {
+      "link": "https://iconnect007.com/article/151015/zhen-ding-breaks-ground-on-ai-focused-smart-pcb-manufacturing-base/151012/pcb",
+      "ts": 1785654682
+    },
+    {
+      "link": "https://iconnect007.com/article/151005/iconnect007-editors-choice-five-mustreads-for-the-week/151002/pcb",
+      "ts": 1785654691
+    },
+    {
+      "link": "https://iconnect007.com/article/150928/punching-out-ma-deals-in-north-american-pcb-and-ems-sectors-for-the-first-half-of-2026/150925/pcb",
+      "ts": 1785654699
+    },
+    {
+      "link": "https://iconnect007.com/article/150927/trouble-in-your-tank-at-40-ghz-everything-matters-part-2/150924/pcb",
+      "ts": 1785654711
+    },
+    {
+      "link": "https://iconnect007.com/article/150841/american-made-advocacy-pcbaas-fifth-annual-meetinggrowing-membership-and-valuable-relationships/150838/pcb",
+      "ts": 1785654717
+    },
+    {
+      "link": "https://iconnect007.com/article/150808/marcys-musings-from-business-diversification-to-designing-display-electronics/150805/pcb",
+      "ts": 1785654774
+    },
+    {
+      "link": "https://iconnect007.com/article/151012/benchmark-reports-strong-q2-results/151009/smt",
+      "ts": 1785654800
+    },
+    {
+      "link": "https://iconnect007.com/article/151002/dymax-launches-9310-adhesive-for-high-reliability-pcb-reinforcement/150999/smt",
+      "ts": 1785654850
+    },
+    {
+      "link": "https://iconnect007.com/article/151003/nordson-announces-leadership-transition-in-investor-relations/151000/smt",
+      "ts": 1785654853
+    },
+    {
+      "link": "https://iconnect007.com/article/150999/uwtsd-to-host-worldskills-uk-cnc-finals-as-tt-electronics-apprentices-secure-national-final-places/150996/smt",
+      "ts": 1785654862
+    },
+    {
+      "link": "https://iconnect007.com/article/150998/flex-announces-leadership-teams-for-flex-and-planned-cloud-and-power-infrastructure-spin-off/150995/smt",
+      "ts": 1785654870
+    },
+    {
+      "link": "https://iconnect007.com/article/151005/iconnect007-editors-choice-five-mustreads-for-the-week/151002/smt",
+      "ts": 1785654923
+    },
+    {
+      "link": "https://iconnect007.com/article/150928/punching-out-ma-deals-in-north-american-pcb-and-ems-sectors-for-the-first-half-of-2026/150925/smt",
+      "ts": 1785654928
+    },
+    {
+      "link": "https://iconnect007.com/article/150769/global-sourcing-spotlight-making-global-sourcing-simple-again/150766/smt",
+      "ts": 1785654966
+    },
+    {
+      "link": "https://iconnect007.com/article/150678/the-government-circuit-new-council-now-helps-shape-policy-decisions-in-the-electronics-supply-chain/150675/smt",
+      "ts": 1785655021
+    },
+    {
+      "link": "https://iconnect007.com/article/150603/learning-with-leo-solderingthe-interpretation-problem/150600/smt",
+      "ts": 1785655043
+    },
+    {
+      "link": "https://iconnect007.com/article/151018/siemens-launches-simatic-ax-wincc-unified-elements/151015/ein",
+      "ts": 1785655054
     }
   ],
   "sent_magazines": [
@@ -168,6 +160,7 @@
     "Design007|June 2026",
     "I-Connect007|July 2026",
     "PCB007|July 2026",
-    "Design007|July 2026"
+    "Design007|July 2026",
+    "SMT007|August 2026"
   ]
 }
