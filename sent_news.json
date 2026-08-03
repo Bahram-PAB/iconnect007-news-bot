@@ -1,156 +1,84 @@
 {
   "sent_news": [
     {
-      "link": "https://hackaday.com/2026/07/31/a-complex-way-to-push-a-button/",
-      "ts": 1785568061
-    },
-    {
-      "link": "https://hackaday.com/2026/07/31/tiny-desktop-robot-has-radar/",
-      "ts": 1785568095
-    },
-    {
-      "link": "https://hackaday.com/2026/07/31/hackaday-podcast-episode-380-3d-printing-the-rainbow-ir-and-ip-camera-hacks-and-americium-241-on-the-loose/",
-      "ts": 1785568115
-    },
-    {
-      "link": "https://hackaday.com/2026/07/31/hacking-a-commercial-colorimeter-to-add-ral-color-code-support/",
-      "ts": 1785568225
-    },
-    {
-      "link": "https://www.embedded.com/fault-tolerant-quantum-computers-sustained-performance-defines-the-next-phase-of-edge-ai-agentic-ai-for-eda-embedded-week-insights/",
-      "ts": 1785568228
-    },
-    {
-      "link": "https://www.embedded.com/mikroe-integrates-swift-navigation-skylark-with-gnss-19-click/",
-      "ts": 1785568277
-    },
-    {
-      "link": "https://www.embedded.com/renesas-upgrades-ddr5-mrdimm-chipset/",
-      "ts": 1785568318
-    },
-    {
-      "link": "https://www.embedded.com/why-sustained-performance-defines-the-next-phase-of-edge-ai/",
-      "ts": 1785568327
-    },
-    {
-      "link": "https://www.embedded.com/brainchip-launches-akd1500-m-2-module-for-fanless-edge-ai/",
-      "ts": 1785568345
-    },
-    {
-      "link": "https://www.embedded.com/emerson-expands-ai-capabilities-across-test-environment/",
-      "ts": 1785568406
-    },
-    {
-      "link": "https://www.embedded.com/tdk-lg-innotek-collaborate-on-physical-ai-solutions/",
-      "ts": 1785568413
-    },
-    {
-      "link": "https://www.embedded.com/a-new-route-to-fault-tolerant-quantum-computers/",
-      "ts": 1785568424
-    },
-    {
-      "link": "https://www.embedded.com/synopsys-amd-and-microsoft-expand-agentic-ai-for-eda/",
-      "ts": 1785568428
-    },
-    {
-      "link": "https://www.embedded.com/congatec-launches-ryzen-ai-based-com-hpc-module/",
-      "ts": 1785568443
-    },
-    {
-      "link": "https://www.eejournal.com/industry_news/innodisk-introduces-ddr5-12800-mt-s-mrdimm-for-ai-and-high-performance-computing/",
-      "ts": 1785568453
-    },
-    {
-      "link": "https://www.eejournal.com/industry_news/new-small-dp12ip-series-current-transducer-from-danisense-delivers-ppm-class-precision/",
-      "ts": 1785568459
-    },
-    {
-      "link": "https://www.eejournal.com/industry_news/new-ufs-5-0-embedded-flash-memory-devices-from-kioxia-enable-on-device-ai/",
-      "ts": 1785568499
-    },
-    {
-      "link": "https://www.eejournal.com/industry_news/ids-expands-its-range-of-rugged-industrial-cameras-with-sony-starvis-2-sensors/",
-      "ts": 1785568539
-    },
-    {
       "link": "https://iconnect007.com/article/151017/first-global-ats-family-day-celebrates-a-successful-debut/151014/pcb",
-      "ts": 1785654645
+      "ts": 1785744131
     },
     {
       "link": "https://iconnect007.com/article/151013/icape-q2-revenue-rises-229-to-618m/151010/pcb",
-      "ts": 1785654656
+      "ts": 1785744140
     },
     {
       "link": "https://iconnect007.com/article/151011/qnity-university-of-delaware-partner-on-manufacturing-innovation/151008/pcb",
-      "ts": 1785654670
+      "ts": 1785744185
     },
     {
       "link": "https://iconnect007.com/article/151015/zhen-ding-breaks-ground-on-ai-focused-smart-pcb-manufacturing-base/151012/pcb",
-      "ts": 1785654682
+      "ts": 1785744195
     },
     {
       "link": "https://iconnect007.com/article/151005/iconnect007-editors-choice-five-mustreads-for-the-week/151002/pcb",
-      "ts": 1785654691
+      "ts": 1785744221
     },
     {
       "link": "https://iconnect007.com/article/150928/punching-out-ma-deals-in-north-american-pcb-and-ems-sectors-for-the-first-half-of-2026/150925/pcb",
-      "ts": 1785654699
+      "ts": 1785744242
     },
     {
       "link": "https://iconnect007.com/article/150927/trouble-in-your-tank-at-40-ghz-everything-matters-part-2/150924/pcb",
-      "ts": 1785654711
+      "ts": 1785744257
     },
     {
       "link": "https://iconnect007.com/article/150841/american-made-advocacy-pcbaas-fifth-annual-meetinggrowing-membership-and-valuable-relationships/150838/pcb",
-      "ts": 1785654717
+      "ts": 1785744318
     },
     {
       "link": "https://iconnect007.com/article/150808/marcys-musings-from-business-diversification-to-designing-display-electronics/150805/pcb",
-      "ts": 1785654774
+      "ts": 1785744335
     },
     {
       "link": "https://iconnect007.com/article/151012/benchmark-reports-strong-q2-results/151009/smt",
-      "ts": 1785654800
+      "ts": 1785744350
     },
     {
       "link": "https://iconnect007.com/article/151002/dymax-launches-9310-adhesive-for-high-reliability-pcb-reinforcement/150999/smt",
-      "ts": 1785654850
+      "ts": 1785744361
     },
     {
       "link": "https://iconnect007.com/article/151003/nordson-announces-leadership-transition-in-investor-relations/151000/smt",
-      "ts": 1785654853
+      "ts": 1785744375
     },
     {
       "link": "https://iconnect007.com/article/150999/uwtsd-to-host-worldskills-uk-cnc-finals-as-tt-electronics-apprentices-secure-national-final-places/150996/smt",
-      "ts": 1785654862
+      "ts": 1785744382
     },
     {
       "link": "https://iconnect007.com/article/150998/flex-announces-leadership-teams-for-flex-and-planned-cloud-and-power-infrastructure-spin-off/150995/smt",
-      "ts": 1785654870
+      "ts": 1785744443
     },
     {
       "link": "https://iconnect007.com/article/151005/iconnect007-editors-choice-five-mustreads-for-the-week/151002/smt",
-      "ts": 1785654923
+      "ts": 1785744449
     },
     {
       "link": "https://iconnect007.com/article/150928/punching-out-ma-deals-in-north-american-pcb-and-ems-sectors-for-the-first-half-of-2026/150925/smt",
-      "ts": 1785654928
+      "ts": 1785744468
     },
     {
       "link": "https://iconnect007.com/article/150769/global-sourcing-spotlight-making-global-sourcing-simple-again/150766/smt",
-      "ts": 1785654966
+      "ts": 1785744543
     },
     {
       "link": "https://iconnect007.com/article/150678/the-government-circuit-new-council-now-helps-shape-policy-decisions-in-the-electronics-supply-chain/150675/smt",
-      "ts": 1785655021
+      "ts": 1785744551
     },
     {
-      "link": "https://iconnect007.com/article/150603/learning-with-leo-solderingthe-interpretation-problem/150600/smt",
-      "ts": 1785655043
+      "link": "https://iconnect007.com/article/151011/qnity-university-of-delaware-partner-on-manufacturing-innovation/151008/ein",
+      "ts": 1785744712
     },
     {
-      "link": "https://iconnect007.com/article/151018/siemens-launches-simatic-ax-wincc-unified-elements/151015/ein",
-      "ts": 1785655054
+      "link": "https://iconnect007.com/article/151010/omdia-ai-demand-drives-941-surge-in-semiconductor-forecast-for-2026/151007/ein",
+      "ts": 1785744762
     }
   ],
   "sent_magazines": [
