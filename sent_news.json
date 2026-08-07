@@ -1,86 +1,6 @@
 {
   "sent_news": [
     {
-      "link": "https://iconnect007.com/article/151065/calumet-electronics-installs-fully-automated-atg-a9a-and-a9al-flying-probe-technology-for-high-speed-electrical-test/151062/pcb",
-      "ts": 1785914415
-    },
-    {
-      "link": "https://iconnect007.com/article/151046/qnity-q2-sales-up-22-raises-full-year-outlook/151043/pcb",
-      "ts": 1785914473
-    },
-    {
-      "link": "https://iconnect007.com/article/151019/the-chemical-connection-when-history-repeats-itself-on-diversification/151016/pcb",
-      "ts": 1785914496
-    },
-    {
-      "link": "https://iconnect007.com/article/150927/trouble-in-your-tank-at-40-ghz-everything-matters-part-2/150924/pcb",
-      "ts": 1785914513
-    },
-    {
-      "link": "https://iconnect007.com/article/150841/american-made-advocacy-pcbaas-fifth-annual-meetinggrowing-membership-and-valuable-relationships/150838/pcb",
-      "ts": 1785914538
-    },
-    {
-      "link": "https://iconnect007.com/article/150808/marcys-musings-from-business-diversification-to-designing-display-electronics/150805/pcb",
-      "ts": 1785914549
-    },
-    {
-      "link": "https://iconnect007.com/article/151064/remtec-to-participate-at-pcb-west-2026-showcasing-advanced-ceramic-pcb-technologies-for-high-reliability-electronics/151061/smt",
-      "ts": 1785914566
-    },
-    {
-      "link": "https://iconnect007.com/article/151054/delta-electronics-expands-malaysia-presence-with-new-office-and-ai-forum/151051/smt",
-      "ts": 1785914582
-    },
-    {
-      "link": "https://iconnect007.com/article/151052/liteon-invests-in-denselight-to-strengthen-optical-communications-for-ai-infrastructure/151049/smt",
-      "ts": 1785914598
-    },
-    {
-      "link": "https://iconnect007.com/article/151051/compal-launches-employee-stock-ownership-trust-program-to-strengthen-talent-sustainability/151048/smt",
-      "ts": 1785914602
-    },
-    {
-      "link": "https://iconnect007.com/article/150678/the-government-circuit-new-council-now-helps-shape-policy-decisions-in-the-electronics-supply-chain/150675/smt",
-      "ts": 1785914798
-    },
-    {
-      "link": "https://iconnect007.com/article/151058/visionbayai-launches-taiwans-largest-nvidia-hgx-b300-ai-cluster/151055/ein",
-      "ts": 1785914802
-    },
-    {
-      "link": "https://iconnect007.com/article/151057/fujitsu-monash-and-csiro-strengthen-australiajapan-quantum-partnership/151054/ein",
-      "ts": 1785914852
-    },
-    {
-      "link": "https://iconnect007.com/article/151050/crealights-locks-in-forward-supply-of-10-million-dsp-chips-fortifying-ai-optical-interconnect-leadership/151047/ein",
-      "ts": 1785914859
-    },
-    {
-      "link": "https://iconnect007.com/article/151044/taiwan-panel-giants-to-reshape-display-supply-by-2028/151041/ein",
-      "ts": 1785914891
-    },
-    {
-      "link": "https://iconnect007.com/article/150944/qnity-receives-zhen-ding-2026-distinguished-contribution-award/150941/flex",
-      "ts": 1785914923
-    },
-    {
-      "link": "https://iconnect007.com/article/150807/pcb-people-reports-record-breaking-first-half-as-pcb-supply-chain-pressure-intensifies/150804/flex",
-      "ts": 1785914948
-    },
-    {
-      "link": "https://iconnect007.com/article/150733/flexible-pcb-market-to-reach-417-billion-by-2030-growing-at-123-cagr/150730/flex",
-      "ts": 1785914975
-    },
-    {
-      "link": "https://iconnect007.com/article/151005/iconnect007-editors-choice-five-mustreads-for-the-week/151002/flex",
-      "ts": 1785914980
-    },
-    {
-      "link": "https://iconnect007.com/article/150972/will-your-vias-survive-the-heat-new-book-from-i-connect007-has-the-answers/150969/milaero",
-      "ts": 1785915032
-    },
-    {
       "link": "https://iconnect007.com/article/151082/flexible-circuit-technologies-fct-welcomes-mark-duarte-as-director-of-global-business-development/151079/pcb",
       "ts": 1786000871
     },
@@ -159,6 +79,86 @@
     {
       "link": "https://iconnect007.com/article/150965/pcb-industry-momentum-continues-with-12-shipment-growth-and-strong-book-to-bill/150962/flex",
       "ts": 1786001567
+    },
+    {
+      "link": "https://hackaday.com/2026/08/06/a-3d-printed-cycloidal-gearbox/",
+      "ts": 1786082378
+    },
+    {
+      "link": "https://hackaday.com/2026/08/06/nasas-just-prolonged-voyager-2s-science-mission-with-a-big-bang/",
+      "ts": 1786082398
+    },
+    {
+      "link": "https://hackaday.com/2026/08/06/rubidium-frequency-standard-explained/",
+      "ts": 1786082408
+    },
+    {
+      "link": "https://hackaday.com/2026/08/06/phantomdrive-keeps-your-secrets-out-of-sight/",
+      "ts": 1786082421
+    },
+    {
+      "link": "https://hackaday.com/2026/08/06/cncd-cnc-inspired-adjustable-wrench-wont-round-your-bolts/",
+      "ts": 1786082465
+    },
+    {
+      "link": "https://hackaday.com/2026/08/06/calculus-free-pid-almost-in-a-spreadsheet/",
+      "ts": 1786082479
+    },
+    {
+      "link": "https://www.embedded.com/last-level-caches-matter-even-more-in-the-hbm-era/",
+      "ts": 1786082496
+    },
+    {
+      "link": "https://www.embedded.com/partnership-delivers-ai-powered-design-to-engineers/",
+      "ts": 1786082725
+    },
+    {
+      "link": "https://www.embedded.com/samsung-advances-ai-memory-with-new-3d-architecture/",
+      "ts": 1786082753
+    },
+    {
+      "link": "https://www.embedded.com/ambiq-launches-heliaprofiler-for-edge-ai-development/",
+      "ts": 1786082797
+    },
+    {
+      "link": "https://www.embedded.com/cadence-develops-agentic-ai-platform-for-pcb-design/",
+      "ts": 1786082808
+    },
+    {
+      "link": "https://www.embedded.com/optical-zonu-launches-miniature-ku-band-rfof-transmitter/",
+      "ts": 1786082819
+    },
+    {
+      "link": "https://www.embedded.com/fault-tolerant-quantum-computers-sustained-performance-defines-the-next-phase-of-edge-ai-agentic-ai-for-eda-embedded-week-insights/",
+      "ts": 1786082828
+    },
+    {
+      "link": "https://www.embedded.com/mikroe-integrates-swift-navigation-skylark-with-gnss-19-click/",
+      "ts": 1786082851
+    },
+    {
+      "link": "https://www.embedded.com/renesas-upgrades-ddr5-mrdimm-chipset/",
+      "ts": 1786082865
+    },
+    {
+      "link": "https://www.eejournal.com/industry_news/ensilica-joins-european-5g-antenna-consortium-to-advance-ka-band-5g-ntn-satellite-user-terminals/",
+      "ts": 1786082957
+    },
+    {
+      "link": "https://www.eejournal.com/industry_news/stackpole-introduces-high-temperature-chip-resistors-for-automotive-aerospace-and-industrial-applications/",
+      "ts": 1786082979
+    },
+    {
+      "link": "https://www.eejournal.com/industry_news/saelig-unveils-the-eecl-div-100-10-sq-high-precision-100mhz-to-10mhz-frequency-divider-module/",
+      "ts": 1786083012
+    },
+    {
+      "link": "https://www.eejournal.com/article/practical-ai-dont-work-harder-work-smarter/",
+      "ts": 1786083021
+    },
+    {
+      "link": "https://www.eejournal.com/chalk_talks/calibre-vision-ai-accelerating-early-chip-integration-and-debug-siemens/",
+      "ts": 1786083051
     }
   ],
   "sent_magazines": [
