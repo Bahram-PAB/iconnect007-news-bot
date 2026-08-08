@@ -1,86 +1,6 @@
 {
   "sent_news": [
     {
-      "link": "https://iconnect007.com/article/151082/flexible-circuit-technologies-fct-welcomes-mark-duarte-as-director-of-global-business-development/151079/pcb",
-      "ts": 1786000871
-    },
-    {
-      "link": "https://iconnect007.com/article/151076/ibiden-raises-fy2026-outlook-on-strong-ai-semiconductor-demand/151073/pcb",
-      "ts": 1786000891
-    },
-    {
-      "link": "https://iconnect007.com/article/151064/remtec-to-participate-at-pcb-west-2026-showcasing-advanced-ceramic-pcb-technologies-for-high-reliability-electronics/151061/pcb",
-      "ts": 1786000910
-    },
-    {
-      "link": "https://iconnect007.com/article/151070/removing-the-bottleneck-zots-transition-to-direct-imaging/151067/pcb",
-      "ts": 1786000980
-    },
-    {
-      "link": "https://iconnect007.com/article/151067/diversification-where-do-you-grow-from-here/151064/pcb",
-      "ts": 1786000998
-    },
-    {
-      "link": "https://iconnect007.com/article/151078/the-spirit-of-giving-never-ends-at-kimball-electronics-thailand/151075/smt",
-      "ts": 1786001060
-    },
-    {
-      "link": "https://iconnect007.com/article/151066/rehm-thermal-systems-at-efx-2026-practical-expertise-and-innovative-solutions-for-electronics-manufacturing/151063/smt",
-      "ts": 1786001067
-    },
-    {
-      "link": "https://iconnect007.com/article/151077/3-key-takeaways-design-for-test-starts-long-before-the-first-test/151074/smt",
-      "ts": 1786001142
-    },
-    {
-      "link": "https://iconnect007.com/article/151022/learning-with-leo-where-reliability-actually-hides/151019/smt",
-      "ts": 1786001165
-    },
-    {
-      "link": "https://iconnect007.com/article/150769/global-sourcing-spotlight-making-global-sourcing-simple-again/150766/smt",
-      "ts": 1786001187
-    },
-    {
-      "link": "https://iconnect007.com/article/150603/learning-with-leo-solderingthe-interpretation-problem/150600/smt",
-      "ts": 1786001249
-    },
-    {
-      "link": "https://iconnect007.com/article/151081/sahajanand-medical-technologies-accelerates-innovation-with-siemens-teamcenter/151078/ein",
-      "ts": 1786001255
-    },
-    {
-      "link": "https://iconnect007.com/article/151080/neo-semiconductor-launches-neoai-memory-platform-to-solve-ais-two-biggest-memory-bottlenecks/151077/ein",
-      "ts": 1786001271
-    },
-    {
-      "link": "https://iconnect007.com/article/151079/rice-to-lead-15m-army-research-center-for-next-generation-sensing-and-communications/151076/ein",
-      "ts": 1786001274
-    },
-    {
-      "link": "https://iconnect007.com/article/151075/netlist-announces-strategic-alliance-with-samsung-for-advanced-memory-technology/151072/ein",
-      "ts": 1786001287
-    },
-    {
-      "link": "https://iconnect007.com/article/151074/brewer-science-acquires-heraeus-epurio-semiconductor-chemicals-business/151071/ein",
-      "ts": 1786001367
-    },
-    {
-      "link": "https://iconnect007.com/article/151071/dram-supply-to-remain-tight-in-2027-prompting-nvidia-to-lower-hbm-configurations-for-rubin-ultra/151068/ein",
-      "ts": 1786001439
-    },
-    {
-      "link": "https://iconnect007.com/article/151082/flexible-circuit-technologies-fct-welcomes-mark-duarte-as-director-of-global-business-development/151079/flex",
-      "ts": 1786001503
-    },
-    {
-      "link": "https://iconnect007.com/article/150972/will-your-vias-survive-the-heat-new-book-from-i-connect007-has-the-answers/150969/flex",
-      "ts": 1786001545
-    },
-    {
-      "link": "https://iconnect007.com/article/150965/pcb-industry-momentum-continues-with-12-shipment-growth-and-strong-book-to-bill/150962/flex",
-      "ts": 1786001567
-    },
-    {
       "link": "https://hackaday.com/2026/08/06/a-3d-printed-cycloidal-gearbox/",
       "ts": 1786082378
     },
@@ -159,6 +79,86 @@
     {
       "link": "https://www.eejournal.com/chalk_talks/calibre-vision-ai-accelerating-early-chip-integration-and-debug-siemens/",
       "ts": 1786083051
+    },
+    {
+      "link": "https://iconnect007.com/article/151097/cicor-secures-chf-425m-credit-facilities-to-support-growth/151094/pcb",
+      "ts": 1786166670
+    },
+    {
+      "link": "https://iconnect007.com/article/151095/mks-reports-q2-2026-financial-results/151092/pcb",
+      "ts": 1786166679
+    },
+    {
+      "link": "https://iconnect007.com/article/151091/global-electronics-association-brings-ipc-builds-standards-development-event-to-paris/151088/pcb",
+      "ts": 1786166709
+    },
+    {
+      "link": "https://iconnect007.com/article/151085/ttm-technologies-reports-q2-2026-results-new-sales-up-37/151082/pcb",
+      "ts": 1786166722
+    },
+    {
+      "link": "https://iconnect007.com/article/151084/zhen-ding-reports-record-july-revenue-on-strong-ai-and-mobile-demand/151081/pcb",
+      "ts": 1786166732
+    },
+    {
+      "link": "https://iconnect007.com/article/151111/iconnect007-editors-choice-five-mustreads-for-the-week/151108/pcb",
+      "ts": 1786166751
+    },
+    {
+      "link": "https://iconnect007.com/article/151070/removing-the-bottleneck-zots-transition-to-direct-imaging/151067/pcb",
+      "ts": 1786166762
+    },
+    {
+      "link": "https://iconnect007.com/article/150841/american-made-advocacy-pcbaas-fifth-annual-meetinggrowing-membership-and-valuable-relationships/150838/pcb",
+      "ts": 1786166842
+    },
+    {
+      "link": "https://iconnect007.com/article/151100/kyzen-focuses-on-aqueous-cleaning-solutions-and-process-monitoring-and-control-at-smta-chihuahua-expo-and-tech-forum/151097/smt",
+      "ts": 1786166853
+    },
+    {
+      "link": "https://iconnect007.com/article/151091/global-electronics-association-brings-ipc-builds-standards-development-event-to-paris/151088/smt",
+      "ts": 1786166885
+    },
+    {
+      "link": "https://iconnect007.com/article/151088/two-kyzen-aqueous-chemistries-and-process-control-to-be-featured-at-smta-ohio-valley-expo--tech-forum/151085/smt",
+      "ts": 1786166896
+    },
+    {
+      "link": "https://iconnect007.com/article/151087/koh-young-brings-smart-ai-solutions-to-productronica-india-2026-south-and-expands-regional-presence/151084/smt",
+      "ts": 1786166921
+    },
+    {
+      "link": "https://iconnect007.com/article/151078/the-spirit-of-giving-never-ends-at-kimball-electronics-thailand/151075/smt",
+      "ts": 1786166937
+    },
+    {
+      "link": "https://iconnect007.com/article/151111/iconnect007-editors-choice-five-mustreads-for-the-week/151108/smt",
+      "ts": 1786166944
+    },
+    {
+      "link": "https://iconnect007.com/article/151040/nolans-notes-the-cmmc-certification-question-mark/151037/smt",
+      "ts": 1786166986
+    },
+    {
+      "link": "https://iconnect007.com/article/151022/learning-with-leo-where-reliability-actually-hides/151019/smt",
+      "ts": 1786167001
+    },
+    {
+      "link": "https://iconnect007.com/article/151113/spacex-tesla-plan-massive-texas-semiconductor-facility-to-support-ai-space-technologies/151110/ein",
+      "ts": 1786167023
+    },
+    {
+      "link": "https://iconnect007.com/article/151109/qualcomm-completes-acquisition-of-modular/151106/ein",
+      "ts": 1786167035
+    },
+    {
+      "link": "https://iconnect007.com/article/151108/tdk-added-to-three-ftse-russell-esg-indices/151105/ein",
+      "ts": 1786167038
+    },
+    {
+      "link": "https://iconnect007.com/article/151107/ibm-red-hat-offer-lightwell-free-to-universities-and-ngos/151104/ein",
+      "ts": 1786167040
     }
   ],
   "sent_magazines": [
