@@ -1,146 +1,6 @@
 {
   "sent_news": [
     {
-      "link": "https://hackaday.com/2026/08/06/a-3d-printed-cycloidal-gearbox/",
-      "ts": 1786082378
-    },
-    {
-      "link": "https://hackaday.com/2026/08/06/nasas-just-prolonged-voyager-2s-science-mission-with-a-big-bang/",
-      "ts": 1786082398
-    },
-    {
-      "link": "https://hackaday.com/2026/08/06/rubidium-frequency-standard-explained/",
-      "ts": 1786082408
-    },
-    {
-      "link": "https://hackaday.com/2026/08/06/phantomdrive-keeps-your-secrets-out-of-sight/",
-      "ts": 1786082421
-    },
-    {
-      "link": "https://hackaday.com/2026/08/06/cncd-cnc-inspired-adjustable-wrench-wont-round-your-bolts/",
-      "ts": 1786082465
-    },
-    {
-      "link": "https://hackaday.com/2026/08/06/calculus-free-pid-almost-in-a-spreadsheet/",
-      "ts": 1786082479
-    },
-    {
-      "link": "https://www.embedded.com/last-level-caches-matter-even-more-in-the-hbm-era/",
-      "ts": 1786082496
-    },
-    {
-      "link": "https://www.embedded.com/partnership-delivers-ai-powered-design-to-engineers/",
-      "ts": 1786082725
-    },
-    {
-      "link": "https://www.embedded.com/samsung-advances-ai-memory-with-new-3d-architecture/",
-      "ts": 1786082753
-    },
-    {
-      "link": "https://www.embedded.com/ambiq-launches-heliaprofiler-for-edge-ai-development/",
-      "ts": 1786082797
-    },
-    {
-      "link": "https://www.embedded.com/cadence-develops-agentic-ai-platform-for-pcb-design/",
-      "ts": 1786082808
-    },
-    {
-      "link": "https://www.embedded.com/optical-zonu-launches-miniature-ku-band-rfof-transmitter/",
-      "ts": 1786082819
-    },
-    {
-      "link": "https://www.embedded.com/fault-tolerant-quantum-computers-sustained-performance-defines-the-next-phase-of-edge-ai-agentic-ai-for-eda-embedded-week-insights/",
-      "ts": 1786082828
-    },
-    {
-      "link": "https://www.embedded.com/mikroe-integrates-swift-navigation-skylark-with-gnss-19-click/",
-      "ts": 1786082851
-    },
-    {
-      "link": "https://www.embedded.com/renesas-upgrades-ddr5-mrdimm-chipset/",
-      "ts": 1786082865
-    },
-    {
-      "link": "https://www.eejournal.com/industry_news/ensilica-joins-european-5g-antenna-consortium-to-advance-ka-band-5g-ntn-satellite-user-terminals/",
-      "ts": 1786082957
-    },
-    {
-      "link": "https://www.eejournal.com/industry_news/stackpole-introduces-high-temperature-chip-resistors-for-automotive-aerospace-and-industrial-applications/",
-      "ts": 1786082979
-    },
-    {
-      "link": "https://www.eejournal.com/industry_news/saelig-unveils-the-eecl-div-100-10-sq-high-precision-100mhz-to-10mhz-frequency-divider-module/",
-      "ts": 1786083012
-    },
-    {
-      "link": "https://www.eejournal.com/article/practical-ai-dont-work-harder-work-smarter/",
-      "ts": 1786083021
-    },
-    {
-      "link": "https://www.eejournal.com/chalk_talks/calibre-vision-ai-accelerating-early-chip-integration-and-debug-siemens/",
-      "ts": 1786083051
-    },
-    {
-      "link": "https://iconnect007.com/article/151097/cicor-secures-chf-425m-credit-facilities-to-support-growth/151094/pcb",
-      "ts": 1786166670
-    },
-    {
-      "link": "https://iconnect007.com/article/151095/mks-reports-q2-2026-financial-results/151092/pcb",
-      "ts": 1786166679
-    },
-    {
-      "link": "https://iconnect007.com/article/151091/global-electronics-association-brings-ipc-builds-standards-development-event-to-paris/151088/pcb",
-      "ts": 1786166709
-    },
-    {
-      "link": "https://iconnect007.com/article/151085/ttm-technologies-reports-q2-2026-results-new-sales-up-37/151082/pcb",
-      "ts": 1786166722
-    },
-    {
-      "link": "https://iconnect007.com/article/151084/zhen-ding-reports-record-july-revenue-on-strong-ai-and-mobile-demand/151081/pcb",
-      "ts": 1786166732
-    },
-    {
-      "link": "https://iconnect007.com/article/151111/iconnect007-editors-choice-five-mustreads-for-the-week/151108/pcb",
-      "ts": 1786166751
-    },
-    {
-      "link": "https://iconnect007.com/article/151070/removing-the-bottleneck-zots-transition-to-direct-imaging/151067/pcb",
-      "ts": 1786166762
-    },
-    {
-      "link": "https://iconnect007.com/article/150841/american-made-advocacy-pcbaas-fifth-annual-meetinggrowing-membership-and-valuable-relationships/150838/pcb",
-      "ts": 1786166842
-    },
-    {
-      "link": "https://iconnect007.com/article/151100/kyzen-focuses-on-aqueous-cleaning-solutions-and-process-monitoring-and-control-at-smta-chihuahua-expo-and-tech-forum/151097/smt",
-      "ts": 1786166853
-    },
-    {
-      "link": "https://iconnect007.com/article/151091/global-electronics-association-brings-ipc-builds-standards-development-event-to-paris/151088/smt",
-      "ts": 1786166885
-    },
-    {
-      "link": "https://iconnect007.com/article/151088/two-kyzen-aqueous-chemistries-and-process-control-to-be-featured-at-smta-ohio-valley-expo--tech-forum/151085/smt",
-      "ts": 1786166896
-    },
-    {
-      "link": "https://iconnect007.com/article/151087/koh-young-brings-smart-ai-solutions-to-productronica-india-2026-south-and-expands-regional-presence/151084/smt",
-      "ts": 1786166921
-    },
-    {
-      "link": "https://iconnect007.com/article/151078/the-spirit-of-giving-never-ends-at-kimball-electronics-thailand/151075/smt",
-      "ts": 1786166937
-    },
-    {
-      "link": "https://iconnect007.com/article/151111/iconnect007-editors-choice-five-mustreads-for-the-week/151108/smt",
-      "ts": 1786166944
-    },
-    {
-      "link": "https://iconnect007.com/article/151040/nolans-notes-the-cmmc-certification-question-mark/151037/smt",
-      "ts": 1786166986
-    },
-    {
       "link": "https://iconnect007.com/article/151022/learning-with-leo-where-reliability-actually-hides/151019/smt",
       "ts": 1786167001
     },
@@ -159,6 +19,86 @@
     {
       "link": "https://iconnect007.com/article/151107/ibm-red-hat-offer-lightwell-free-to-universities-and-ngos/151104/ein",
       "ts": 1786167040
+    },
+    {
+      "link": "https://hackaday.com/2026/08/08/tracking-bees-with-a-stereo-camera/",
+      "ts": 1786253571
+    },
+    {
+      "link": "https://hackaday.com/2026/08/08/track-bird-visitors-with-a-raspberry-pi-and-a-usb-mic/",
+      "ts": 1786253580
+    },
+    {
+      "link": "https://hackaday.com/2026/08/08/grading-tomatoes-with-an-esp32-and-ml/",
+      "ts": 1786253588
+    },
+    {
+      "link": "https://hackaday.com/2026/08/08/robotic-screw-and-bolt-sorter-seeks-a-new-challenge/",
+      "ts": 1786253612
+    },
+    {
+      "link": "https://hackaday.com/2026/08/08/junkbin-a-way-to-efficiently-reuse-your-old-electronics/",
+      "ts": 1786253618
+    },
+    {
+      "link": "https://hackaday.com/2026/08/08/tim-hunkins-history-of-arcade-machines/",
+      "ts": 1786253624
+    },
+    {
+      "link": "https://www.embedded.com/hbm-agentic-ai-platform-for-pcb-design-ku-band-rfof-transmitter-embedded-week-insights/",
+      "ts": 1786253636
+    },
+    {
+      "link": "https://www.embedded.com/marvell-introduces-new-ai-memory-infrastructure-solutions/",
+      "ts": 1786253640
+    },
+    {
+      "link": "https://www.embedded.com/last-level-caches-matter-even-more-in-the-hbm-era/",
+      "ts": 1786253661
+    },
+    {
+      "link": "https://www.embedded.com/partnership-delivers-ai-powered-design-to-engineers/",
+      "ts": 1786253673
+    },
+    {
+      "link": "https://www.embedded.com/samsung-advances-ai-memory-with-new-3d-architecture/",
+      "ts": 1786253678
+    },
+    {
+      "link": "https://www.embedded.com/silicon-labs-delivers-its-lowest-power-bluetooth-le-soc/",
+      "ts": 1786253693
+    },
+    {
+      "link": "https://www.embedded.com/ambiq-launches-heliaprofiler-for-edge-ai-development/",
+      "ts": 1786253713
+    },
+    {
+      "link": "https://www.embedded.com/cadence-develops-agentic-ai-platform-for-pcb-design/",
+      "ts": 1786253730
+    },
+    {
+      "link": "https://www.embedded.com/optical-zonu-launches-miniature-ku-band-rfof-transmitter/",
+      "ts": 1786253736
+    },
+    {
+      "link": "https://www.embedded.com/fault-tolerant-quantum-computers-sustained-performance-defines-the-next-phase-of-edge-ai-agentic-ai-for-eda-embedded-week-insights/",
+      "ts": 1786253777
+    },
+    {
+      "link": "https://www.eejournal.com/chalk_talks/production-ready-embedded-computing-toradex-nxp-and-mouser-electronics/",
+      "ts": 1786253796
+    },
+    {
+      "link": "https://www.eejournal.com/industry_news/ensilica-joins-european-5g-antenna-consortium-to-advance-ka-band-5g-ntn-satellite-user-terminals/",
+      "ts": 1786253857
+    },
+    {
+      "link": "https://www.eejournal.com/industry_news/stackpole-introduces-high-temperature-chip-resistors-for-automotive-aerospace-and-industrial-applications/",
+      "ts": 1786253868
+    },
+    {
+      "link": "https://www.eejournal.com/industry_news/saelig-unveils-the-eecl-div-100-10-sq-high-precision-100mhz-to-10mhz-frequency-divider-module/",
+      "ts": 1786253875
     }
   ],
   "sent_magazines": [
