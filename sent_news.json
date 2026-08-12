@@ -1,164 +1,84 @@
 {
   "sent_news": [
     {
-      "link": "https://hackaday.com/2026/08/09/creating-a-supersonic-trebuchet/",
-      "ts": 1786341586
-    },
-    {
-      "link": "https://hackaday.com/2026/08/09/retrotechtacular-a-view-of-the-moon-from-1964/",
-      "ts": 1786341596
-    },
-    {
-      "link": "https://hackaday.com/2026/08/09/hackaday-links-august-9-2026/",
-      "ts": 1786341607
-    },
-    {
-      "link": "https://hackaday.com/2026/08/09/the-stages-of-grief-in-repairing-a-trinitron-found-in-the-trash/",
-      "ts": 1786341627
-    },
-    {
-      "link": "https://hackaday.com/2026/08/09/the-chinese-smart-glasses-proving-that-smart-glasses-can-be-repairable/",
-      "ts": 1786341639
-    },
-    {
-      "link": "https://hackaday.com/2026/08/09/transmitting-analog-video-via-frikkin-laser-beams/",
-      "ts": 1786341657
-    },
-    {
-      "link": "https://hackaday.com/2026/08/09/continously-extruding-3d-printed-tubes-with-compressed-air/",
-      "ts": 1786341676
-    },
-    {
-      "link": "https://www.embedded.com/hbm-agentic-ai-platform-for-pcb-design-ku-band-rfof-transmitter-embedded-week-insights/",
-      "ts": 1786341713
-    },
-    {
-      "link": "https://www.embedded.com/marvell-introduces-new-ai-memory-infrastructure-solutions/",
-      "ts": 1786341800
-    },
-    {
-      "link": "https://www.embedded.com/last-level-caches-matter-even-more-in-the-hbm-era/",
-      "ts": 1786341810
-    },
-    {
-      "link": "https://www.embedded.com/samsung-advances-ai-memory-with-new-3d-architecture/",
-      "ts": 1786341837
-    },
-    {
-      "link": "https://www.embedded.com/silicon-labs-delivers-its-lowest-power-bluetooth-le-soc/",
-      "ts": 1786341852
-    },
-    {
-      "link": "https://www.embedded.com/ambiq-launches-heliaprofiler-for-edge-ai-development/",
-      "ts": 1786341886
-    },
-    {
-      "link": "https://www.embedded.com/cadence-develops-agentic-ai-platform-for-pcb-design/",
-      "ts": 1786341933
-    },
-    {
-      "link": "https://www.embedded.com/optical-zonu-launches-miniature-ku-band-rfof-transmitter/",
-      "ts": 1786341940
-    },
-    {
-      "link": "https://www.eejournal.com/fish_fry/grounded-ai-making-agentic-ai-work-for-complex-engineering-systems/",
-      "ts": 1786341977
-    },
-    {
-      "link": "https://www.eejournal.com/chalk_talks/production-ready-embedded-computing-toradex-nxp-and-mouser-electronics/",
-      "ts": 1786342014
-    },
-    {
-      "link": "https://www.eejournal.com/industry_news/tdk-adds-vibration-resistant-axial-and-soldering-star-capacitors-for-125-v-and-upgrades-63-v-series/",
-      "ts": 1786342051
-    },
-    {
-      "link": "https://www.eejournal.com/industry_news/stackpole-introduces-high-temperature-chip-resistors-for-automotive-aerospace-and-industrial-applications/",
-      "ts": 1786342122
-    },
-    {
-      "link": "https://www.eejournal.com/industry_news/saelig-unveils-the-eecl-div-100-10-sq-high-precision-100mhz-to-10mhz-frequency-divider-module/",
-      "ts": 1786342125
-    },
-    {
       "link": "https://iconnect007.com/article/151126/american-standard-circuits-to-exhibit-at-the-2026-space-and-missile-defense-symposium-in-huntsville/151123/pcb",
-      "ts": 1786426778
+      "ts": 1786514535
     },
     {
       "link": "https://iconnect007.com/article/151124/polars-speedstack-eases-material-identification-and-adds-ventec-glass-free-materials/151121/pcb",
-      "ts": 1786426806
+      "ts": 1786514569
     },
     {
       "link": "https://iconnect007.com/article/151133/nano-dimension-posts-q2-2026-results-cuts-cash-burn-by-25m/151130/pcb",
-      "ts": 1786426834
+      "ts": 1786514599
     },
     {
       "link": "https://iconnect007.com/article/151132/ats-ranks-among-most-visible-atx-companies-leads-in-positive-media-coverage/151129/pcb",
-      "ts": 1786426838
+      "ts": 1786514623
     },
     {
       "link": "https://iconnect007.com/article/151120/schweizer-grows-group-revenue-lifts-ebitda-in-1h-2026/151117/pcb",
-      "ts": 1786426865
+      "ts": 1786514664
     },
     {
-      "link": "https://iconnect007.com/article/151114/its-only-common-sense-why-engineering-expertise-has-become-the-ultimate-competitive-advantage/151111/pcb",
-      "ts": 1786426885
-    },
-    {
-      "link": "https://iconnect007.com/article/151111/iconnect007-editors-choice-five-mustreads-for-the-week/151108/pcb",
-      "ts": 1786426913
+      "link": "https://iconnect007.com/article/151115/happys-tech-talk-49-stop-do-you-have-a-digital-strategy-for-the-future/151112/pcb",
+      "ts": 1786514765
     },
     {
       "link": "https://iconnect007.com/article/150928/punching-out-ma-deals-in-north-american-pcb-and-ems-sectors-for-the-first-half-of-2026/150925/pcb",
-      "ts": 1786426944
+      "ts": 1786514854
     },
     {
-      "link": "https://iconnect007.com/article/150927/trouble-in-your-tank-at-40-ghz-everything-matters-part-2/150924/pcb",
-      "ts": 1786426968
+      "link": "https://iconnect007.com/article/151148/indium-opens-new-manufacturing-facility-in-guadalajara-mexico-expanding-global-production-network/151145/smt",
+      "ts": 1786514900
     },
     {
-      "link": "https://iconnect007.com/article/150841/american-made-advocacy-pcbaas-fifth-annual-meetinggrowing-membership-and-valuable-relationships/150838/pcb",
-      "ts": 1786427000
+      "link": "https://iconnect007.com/article/151149/bassel-haddad-assumes-leadership-of-asmpt-as-group-chief-executive-officer/151146/smt",
+      "ts": 1786514907
+    },
+    {
+      "link": "https://iconnect007.com/article/151144/zero-defects-international-doubles-pcba-testing-service-capacity/151141/smt",
+      "ts": 1786514951
+    },
+    {
+      "link": "https://iconnect007.com/article/151141/imi-reports-h1-2026-revenue-growth-higher-margins-and-earnings/151138/smt",
+      "ts": 1786514957
+    },
+    {
+      "link": "https://iconnect007.com/article/151139/osi-systems-receives-orders-of-10-million-for-electronic-sub-assemblies/151136/smt",
+      "ts": 1786514963
     },
     {
       "link": "https://iconnect007.com/article/151119/omega-ems-completes-major-solar-installation-offsets-60-of-electricity-consumption/151116/smt",
-      "ts": 1786427014
+      "ts": 1786514969
     },
     {
-      "link": "https://iconnect007.com/article/151122/neotech-completes-acquisition-of-virtex/151119/smt",
-      "ts": 1786427037
-    },
-    {
-      "link": "https://iconnect007.com/article/151121/telecom-electronic-manufacturing-services-market-size-to-hit-41470-billion-by-2035/151118/smt",
-      "ts": 1786427054
-    },
-    {
-      "link": "https://iconnect007.com/article/151112/the-test-connection-inc-to-exhibit-at-keysight-user-group-mexico-2026/151109/smt",
-      "ts": 1786427068
-    },
-    {
-      "link": "https://iconnect007.com/article/151100/kyzen-focuses-on-aqueous-cleaning-solutions-and-process-monitoring-and-control-at-smta-chihuahua-expo-and-tech-forum/151097/smt",
-      "ts": 1786427089
-    },
-    {
-      "link": "https://iconnect007.com/article/151091/global-electronics-association-brings-ipc-builds-standards-development-event-to-paris/151088/smt",
-      "ts": 1786427098
-    },
-    {
-      "link": "https://iconnect007.com/article/151020/knocking-down-the-bone-pile-xray-inspection-of-ball-grid-array-solder-joints/151017/smt",
-      "ts": 1786427137
-    },
-    {
-      "link": "https://iconnect007.com/article/151111/iconnect007-editors-choice-five-mustreads-for-the-week/151108/smt",
-      "ts": 1786427182
+      "link": "https://iconnect007.com/article/151040/nolans-notes-the-cmmc-certification-question-mark/151037/smt",
+      "ts": 1786515010
     },
     {
       "link": "https://iconnect007.com/article/151022/learning-with-leo-where-reliability-actually-hides/151019/smt",
-      "ts": 1786427267
+      "ts": 1786515026
     },
     {
       "link": "https://iconnect007.com/article/150929/standard-of-excellence-building-intelligent-supply-chain-ecosystems-before-your-competitors-do/150926/smt",
-      "ts": 1786427296
+      "ts": 1786515033
+    },
+    {
+      "link": "https://iconnect007.com/article/151146/sony-semiconductor-solutions-and-tsmc-agreed-to-establish-joint-venture-for-next-generation/151143/ein",
+      "ts": 1786515110
+    },
+    {
+      "link": "https://iconnect007.com/article/151136/starlink-v3-deployment-to-drive-satellite-launch-market-to-us404b-by-2028/151133/ein",
+      "ts": 1786515168
+    },
+    {
+      "link": "https://iconnect007.com/article/151134/docomo-samsung-electronics-achieves-successful-validation-of-user-level-ai-ran-technology/151131/ein",
+      "ts": 1786515185
+    },
+    {
+      "link": "https://iconnect007.com/article/151131/pasqal-brings-qubit-control-on-chip-advancing-fault-tolerant-quantum-computing/151128/ein",
+      "ts": 1786515213
     }
   ],
   "sent_magazines": [
