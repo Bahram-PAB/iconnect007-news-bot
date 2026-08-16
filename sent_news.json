@@ -1,94 +1,6 @@
 {
   "sent_news": [
     {
-      "link": "https://iconnect007.com/article/151188/ventecs-glass-free-revolution-smarter-material-data-for-next-gen-pcb-designs/151185/pcb",
-      "ts": 1786687294
-    },
-    {
-      "link": "https://iconnect007.com/article/151182/high-frequency-high-speed-ccl-market-to-reach-31b-by-2035/151179/pcb",
-      "ts": 1786687342
-    },
-    {
-      "link": "https://iconnect007.com/article/151175/schweizer-electronic-moves-to-scale-segment/151172/pcb",
-      "ts": 1786687401
-    },
-    {
-      "link": "https://iconnect007.com/article/151151/zenatech-begins-in-house-pcb-flight-testing-for-ndaa-compliant-blue-uas/151148/pcb",
-      "ts": 1786687416
-    },
-    {
-      "link": "https://iconnect007.com/article/151172/catching-up-with-fuji-pcb-and-fs-qualitys-president-mr-tianming-liu/151169/pcb",
-      "ts": 1786687472
-    },
-    {
-      "link": "https://iconnect007.com/article/151173/a-practical-approach-to-material-selection-for-high-power-pcbs/151170/pcb",
-      "ts": 1786687487
-    },
-    {
-      "link": "https://iconnect007.com/article/150928/punching-out-ma-deals-in-north-american-pcb-and-ems-sectors-for-the-first-half-of-2026/150925/pcb",
-      "ts": 1786687521
-    },
-    {
-      "link": "https://iconnect007.com/article/151193/kimball-electronics-reports-q4-results-provides-fy2027-guidance/151190/smt",
-      "ts": 1786687602
-    },
-    {
-      "link": "https://iconnect007.com/article/151184/semtech-to-sell-cellular-module-business-to-compal-electronics/151181/smt",
-      "ts": 1786687656
-    },
-    {
-      "link": "https://iconnect007.com/article/151174/sel-releases-2026-index-of-freedom/151171/smt",
-      "ts": 1786687668
-    },
-    {
-      "link": "https://iconnect007.com/article/151022/learning-with-leo-where-reliability-actually-hides/151019/smt",
-      "ts": 1786687831
-    },
-    {
-      "link": "https://iconnect007.com/article/150929/standard-of-excellence-building-intelligent-supply-chain-ecosystems-before-your-competitors-do/150926/smt",
-      "ts": 1786687922
-    },
-    {
-      "link": "https://iconnect007.com/article/151195/interlink-electronics-reports-q2-2026-results/151192/ein",
-      "ts": 1786687943
-    },
-    {
-      "link": "https://iconnect007.com/article/151190/qtrex-dod-lab-target-q4-2026-for-joint-quantum-program/151187/ein",
-      "ts": 1786688036
-    },
-    {
-      "link": "https://iconnect007.com/article/151189/nvidia-partners-with-major-firms-to-mobilize-500b-for-ai-infrastructure/151186/ein",
-      "ts": 1786688155
-    },
-    {
-      "link": "https://iconnect007.com/article/151186/quantinuum-oracle-partner-on-hybrid-quantum-computing/151183/ein",
-      "ts": 1786688163
-    },
-    {
-      "link": "https://iconnect007.com/article/151185/heron-power-selects-first-us-factory-for-next-generation-power-electronics/151182/ein",
-      "ts": 1786688179
-    },
-    {
-      "link": "https://iconnect007.com/article/151181/global-oled-monitor-shipments-grew-261-qoq-in-2q26/151178/ein",
-      "ts": 1786688203
-    },
-    {
-      "link": "https://iconnect007.com/article/150972/will-your-vias-survive-the-heat-new-book-from-i-connect007-has-the-answers/150969/flex",
-      "ts": 1786688234
-    },
-    {
-      "link": "https://iconnect007.com/article/151116/the-marketing-minute-why-i-wrotemarketing-in-17-minutes/151113/flex",
-      "ts": 1786688252
-    },
-    {
-      "link": "https://iconnect007.com/article/151156/zhen-ding-reports-record-1h26-revenue-and-gross-margin-on-ai-driven-growth/151153/pcb",
-      "ts": 1786770078
-    },
-    {
-      "link": "https://iconnect007.com/article/151198/iconnect007-editors-choice-five-mustreads-for-the-week/151195/pcb",
-      "ts": 1786770108
-    },
-    {
       "link": "https://iconnect007.com/article/151199/ipc-standards-released-for-q2-2026/151196/pcb",
       "ts": 1786770153
     },
@@ -159,6 +71,86 @@
     {
       "link": "https://iconnect007.com/article/151196/rocket-lab-advances-iridium-acquisition-with-regulatory-filings/151193/milaero",
       "ts": 1786770670
+    },
+    {
+      "link": "https://iconnect007.com/article/151188/ventecs-glass-free-revolution-smarter-material-data-for-next-gen-pcb-designs/151185/pcb",
+      "ts": 1786856719
+    },
+    {
+      "link": "https://iconnect007.com/article/151182/high-frequency-high-speed-ccl-market-to-reach-31b-by-2035/151179/pcb",
+      "ts": 1786856736
+    },
+    {
+      "link": "https://iconnect007.com/article/151175/schweizer-electronic-moves-to-scale-segment/151172/pcb",
+      "ts": 1786856760
+    },
+    {
+      "link": "https://iconnect007.com/article/151156/zhen-ding-reports-record-1h26-revenue-and-gross-margin-on-ai-driven-growth/151153/pcb",
+      "ts": 1786856771
+    },
+    {
+      "link": "https://iconnect007.com/article/151151/zenatech-begins-in-house-pcb-flight-testing-for-ndaa-compliant-blue-uas/151148/pcb",
+      "ts": 1786856789
+    },
+    {
+      "link": "https://iconnect007.com/article/151019/the-chemical-connection-when-history-repeats-itself-on-diversification/151016/pcb",
+      "ts": 1786856833
+    },
+    {
+      "link": "https://iconnect007.com/article/150928/punching-out-ma-deals-in-north-american-pcb-and-ems-sectors-for-the-first-half-of-2026/150925/pcb",
+      "ts": 1786856903
+    },
+    {
+      "link": "https://iconnect007.com/article/151197/technica-usa-lunch--learn-highlights-advances-in-pcb-cleaning-and-thermal-processing/151194/smt",
+      "ts": 1786856916
+    },
+    {
+      "link": "https://iconnect007.com/article/151193/kimball-electronics-reports-q4-results-provides-fy2027-guidance/151190/smt",
+      "ts": 1786856929
+    },
+    {
+      "link": "https://iconnect007.com/article/151184/semtech-to-sell-cellular-module-business-to-compal-electronics/151181/smt",
+      "ts": 1786856936
+    },
+    {
+      "link": "https://iconnect007.com/article/151199/ipc-standards-released-for-q2-2026/151196/smt",
+      "ts": 1786856953
+    },
+    {
+      "link": "https://iconnect007.com/article/151020/knocking-down-the-bone-pile-xray-inspection-of-ball-grid-array-solder-joints/151017/smt",
+      "ts": 1786856970
+    },
+    {
+      "link": "https://iconnect007.com/article/150929/standard-of-excellence-building-intelligent-supply-chain-ecosystems-before-your-competitors-do/150926/smt",
+      "ts": 1786856975
+    },
+    {
+      "link": "https://iconnect007.com/article/150843/smt-perspectives-prospects-the-architecture-of-winston-churchills-leadership/150840/smt",
+      "ts": 1786857096
+    },
+    {
+      "link": "https://iconnect007.com/article/151208/marvell-advances-ai-memory-infrastructure-portfolio-to-accelerate-agentic-ai-inference/151205/ein",
+      "ts": 1786857117
+    },
+    {
+      "link": "https://iconnect007.com/article/150972/will-your-vias-survive-the-heat-new-book-from-i-connect007-has-the-answers/150969/flex",
+      "ts": 1786857143
+    },
+    {
+      "link": "https://iconnect007.com/article/151194/heart-aerospace-completes-first-flight-of-largest-electric-aircraft/151191/milaero",
+      "ts": 1786857155
+    },
+    {
+      "link": "https://iconnect007.com/article/151190/qtrex-dod-lab-target-q4-2026-for-joint-quantum-program/151187/milaero",
+      "ts": 1786857161
+    },
+    {
+      "link": "https://iconnect007.com/article/151183/teledyne-marine-advances-allied-undersea-capabilities-during-aukus-exercise-lanternfish/151180/milaero",
+      "ts": 1786857224
+    },
+    {
+      "link": "https://iconnect007.com/article/151198/iconnect007-editors-choice-five-mustreads-for-the-week/151195/milaero",
+      "ts": 1786857230
     }
   ],
   "sent_magazines": [
