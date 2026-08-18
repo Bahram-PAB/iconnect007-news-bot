@@ -1,34 +1,6 @@
 {
   "sent_news": [
     {
-      "link": "https://iconnect007.com/article/150843/smt-perspectives-prospects-the-architecture-of-winston-churchills-leadership/150840/smt",
-      "ts": 1786857096
-    },
-    {
-      "link": "https://iconnect007.com/article/151208/marvell-advances-ai-memory-infrastructure-portfolio-to-accelerate-agentic-ai-inference/151205/ein",
-      "ts": 1786857117
-    },
-    {
-      "link": "https://iconnect007.com/article/150972/will-your-vias-survive-the-heat-new-book-from-i-connect007-has-the-answers/150969/flex",
-      "ts": 1786857143
-    },
-    {
-      "link": "https://iconnect007.com/article/151194/heart-aerospace-completes-first-flight-of-largest-electric-aircraft/151191/milaero",
-      "ts": 1786857155
-    },
-    {
-      "link": "https://iconnect007.com/article/151190/qtrex-dod-lab-target-q4-2026-for-joint-quantum-program/151187/milaero",
-      "ts": 1786857161
-    },
-    {
-      "link": "https://iconnect007.com/article/151183/teledyne-marine-advances-allied-undersea-capabilities-during-aukus-exercise-lanternfish/151180/milaero",
-      "ts": 1786857224
-    },
-    {
-      "link": "https://iconnect007.com/article/151198/iconnect007-editors-choice-five-mustreads-for-the-week/151195/milaero",
-      "ts": 1786857230
-    },
-    {
       "link": "https://iconnect007.com/article/151188/ventecs-glass-free-revolution-smarter-material-data-for-next-gen-pcb-designs/151185/pcb",
       "ts": 1786943656
     },
@@ -107,6 +79,86 @@
     {
       "link": "https://iconnect007.com/article/151210/nxp-semiconductors-breaks-ground-on-assembly-and-test-site-expansion-in-malaysia/151207/ein",
       "ts": 1786944704
+    },
+    {
+      "link": "https://iconnect007.com/article/151219/ttm-technologies-to-acquire-epiq-solutions-to-expand-advanced-technology-offerings/151216/pcb",
+      "ts": 1787029589
+    },
+    {
+      "link": "https://iconnect007.com/article/151115/happys-tech-talk-49-stop-do-you-have-a-digital-strategy-for-the-future/151112/pcb",
+      "ts": 1787029609
+    },
+    {
+      "link": "https://iconnect007.com/article/151229/foxconn-acquires-land-in-tucheng-industrial-zone-as-a-future-operational-plan/151226/smt",
+      "ts": 1787029677
+    },
+    {
+      "link": "https://iconnect007.com/article/151222/bert-horner-to-present-flying-probe-testing-at-dallas-smta-failure-analysis-and-test-information-day/151219/smt",
+      "ts": 1787029682
+    },
+    {
+      "link": "https://iconnect007.com/article/151220/3-key-takeaways-factory-analytics-turns-data-into-action/151217/smt",
+      "ts": 1787029713
+    },
+    {
+      "link": "https://iconnect007.com/article/151020/knocking-down-the-bone-pile-xray-inspection-of-ball-grid-array-solder-joints/151017/smt",
+      "ts": 1787029728
+    },
+    {
+      "link": "https://iconnect007.com/article/151232/hitachi-energy-invests-300m-in-china-to-expand-global-manufacturing-capacity/151229/ein",
+      "ts": 1787029799
+    },
+    {
+      "link": "https://iconnect007.com/article/151227/indias-manufacturing-future-depends-on-engineers-who-understand-world-class-production/151224/ein",
+      "ts": 1787029827
+    },
+    {
+      "link": "https://iconnect007.com/article/151221/liquid-cooling-to-reach-53-of-high-end-ai-infrastructure-in-2026/151218/ein",
+      "ts": 1787029849
+    },
+    {
+      "link": "https://iconnect007.com/article/151126/american-standard-circuits-to-exhibit-at-the-2026-space-and-missile-defense-symposium-in-huntsville/151123/flex",
+      "ts": 1787029909
+    },
+    {
+      "link": "https://iconnect007.com/article/150972/will-your-vias-survive-the-heat-new-book-from-i-connect007-has-the-answers/150969/flex",
+      "ts": 1787030061
+    },
+    {
+      "link": "https://iconnect007.com/article/151201/its-only-common-sense-the-golden-age-of-electronics-manufacturing-has-already-begun/151198/flex",
+      "ts": 1787030066
+    },
+    {
+      "link": "https://iconnect007.com/article/151198/iconnect007-editors-choice-five-mustreads-for-the-week/151195/flex",
+      "ts": 1787030079
+    },
+    {
+      "link": "https://iconnect007.com/article/151224/mobilicom-poised-to-capture-growing-us-market-demand-after-new-tariff-policy/151221/milaero",
+      "ts": 1787030100
+    },
+    {
+      "link": "https://iconnect007.com/article/151223/viasat-selects-rocket-lab-to-build-geo-satellite-for-us-space-force-program/151220/milaero",
+      "ts": 1787030111
+    },
+    {
+      "link": "https://iconnect007.com/article/151218/lockheed-martin-verizon-and-partners-demonstrate-airspace-protection-tech/151215/milaero",
+      "ts": 1787030116
+    },
+    {
+      "link": "https://iconnect007.com/article/151215/cambridge-aerospace-announces-300m-series-c-raise/151212/milaero",
+      "ts": 1787030126
+    },
+    {
+      "link": "https://iconnect007.com/article/151198/iconnect007-editors-choice-five-mustreads-for-the-week/151195/milaero",
+      "ts": 1787030142
+    },
+    {
+      "link": "https://iconnect007.com/article/151157/omega-ems-advances-toward-cmmc-level-2-certification/151154/milaero",
+      "ts": 1787030151
+    },
+    {
+      "link": "https://iconnect007.com/article/151210/nxp-semiconductors-breaks-ground-on-assembly-and-test-site-expansion-in-malaysia/151207/aep",
+      "ts": 1787030171
     }
   ],
   "sent_magazines": [
@@ -117,6 +169,9 @@
     "I-Connect007|July 2026",
     "PCB007|July 2026",
     "Design007|July 2026",
-    "SMT007|August 2026"
+    "SMT007|August 2026",
+    "I-Connect007|August 2026",
+    "PCB007|August 2026",
+    "Design007|August 2026"
   ]
 }
