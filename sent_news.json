@@ -1,86 +1,6 @@
 {
   "sent_news": [
     {
-      "link": "https://iconnect007.com/article/151219/ttm-technologies-to-acquire-epiq-solutions-to-expand-advanced-technology-offerings/151216/pcb",
-      "ts": 1787029589
-    },
-    {
-      "link": "https://iconnect007.com/article/151115/happys-tech-talk-49-stop-do-you-have-a-digital-strategy-for-the-future/151112/pcb",
-      "ts": 1787029609
-    },
-    {
-      "link": "https://iconnect007.com/article/151229/foxconn-acquires-land-in-tucheng-industrial-zone-as-a-future-operational-plan/151226/smt",
-      "ts": 1787029677
-    },
-    {
-      "link": "https://iconnect007.com/article/151222/bert-horner-to-present-flying-probe-testing-at-dallas-smta-failure-analysis-and-test-information-day/151219/smt",
-      "ts": 1787029682
-    },
-    {
-      "link": "https://iconnect007.com/article/151220/3-key-takeaways-factory-analytics-turns-data-into-action/151217/smt",
-      "ts": 1787029713
-    },
-    {
-      "link": "https://iconnect007.com/article/151020/knocking-down-the-bone-pile-xray-inspection-of-ball-grid-array-solder-joints/151017/smt",
-      "ts": 1787029728
-    },
-    {
-      "link": "https://iconnect007.com/article/151232/hitachi-energy-invests-300m-in-china-to-expand-global-manufacturing-capacity/151229/ein",
-      "ts": 1787029799
-    },
-    {
-      "link": "https://iconnect007.com/article/151227/indias-manufacturing-future-depends-on-engineers-who-understand-world-class-production/151224/ein",
-      "ts": 1787029827
-    },
-    {
-      "link": "https://iconnect007.com/article/151221/liquid-cooling-to-reach-53-of-high-end-ai-infrastructure-in-2026/151218/ein",
-      "ts": 1787029849
-    },
-    {
-      "link": "https://iconnect007.com/article/151126/american-standard-circuits-to-exhibit-at-the-2026-space-and-missile-defense-symposium-in-huntsville/151123/flex",
-      "ts": 1787029909
-    },
-    {
-      "link": "https://iconnect007.com/article/150972/will-your-vias-survive-the-heat-new-book-from-i-connect007-has-the-answers/150969/flex",
-      "ts": 1787030061
-    },
-    {
-      "link": "https://iconnect007.com/article/151201/its-only-common-sense-the-golden-age-of-electronics-manufacturing-has-already-begun/151198/flex",
-      "ts": 1787030066
-    },
-    {
-      "link": "https://iconnect007.com/article/151198/iconnect007-editors-choice-five-mustreads-for-the-week/151195/flex",
-      "ts": 1787030079
-    },
-    {
-      "link": "https://iconnect007.com/article/151224/mobilicom-poised-to-capture-growing-us-market-demand-after-new-tariff-policy/151221/milaero",
-      "ts": 1787030100
-    },
-    {
-      "link": "https://iconnect007.com/article/151223/viasat-selects-rocket-lab-to-build-geo-satellite-for-us-space-force-program/151220/milaero",
-      "ts": 1787030111
-    },
-    {
-      "link": "https://iconnect007.com/article/151218/lockheed-martin-verizon-and-partners-demonstrate-airspace-protection-tech/151215/milaero",
-      "ts": 1787030116
-    },
-    {
-      "link": "https://iconnect007.com/article/151215/cambridge-aerospace-announces-300m-series-c-raise/151212/milaero",
-      "ts": 1787030126
-    },
-    {
-      "link": "https://iconnect007.com/article/151198/iconnect007-editors-choice-five-mustreads-for-the-week/151195/milaero",
-      "ts": 1787030142
-    },
-    {
-      "link": "https://iconnect007.com/article/151157/omega-ems-advances-toward-cmmc-level-2-certification/151154/milaero",
-      "ts": 1787030151
-    },
-    {
-      "link": "https://iconnect007.com/article/151210/nxp-semiconductors-breaks-ground-on-assembly-and-test-site-expansion-in-malaysia/151207/aep",
-      "ts": 1787030171
-    },
-    {
       "link": "https://iconnect007.com/article/151234/mks-earns-zhen-ding-2026-awards-for-service-and-innovation/151231/pcb",
       "ts": 1787116023
     },
@@ -159,6 +79,86 @@
     {
       "link": "https://iconnect007.com/article/151238/war-department-launches-golden-dome-hub-to-accelerate-missile-defense-partnerships/151235/milaero",
       "ts": 1787116404
+    },
+    {
+      "link": "https://hackaday.com/2026/08/19/quick-share-implemented-on-a-kindle/",
+      "ts": 1787202498
+    },
+    {
+      "link": "https://hackaday.com/2026/08/19/nasa-tests-featherweight-radar-antenna-for-skyfall-mars-helicopters/",
+      "ts": 1787202515
+    },
+    {
+      "link": "https://hackaday.com/2026/08/19/hydr8-will-lead-you-to-water-but-will-you-drink/",
+      "ts": 1787202539
+    },
+    {
+      "link": "https://hackaday.com/2026/08/19/historical-hack-henri-griffards-steam-injectors/",
+      "ts": 1787202565
+    },
+    {
+      "link": "https://www.embedded.com/aetina-introduces-palm-sized-in-vehicle-edge-ai-platforms/",
+      "ts": 1787202706
+    },
+    {
+      "link": "https://www.embedded.com/humanoid-robots-simplifying-embedded-system-design-photonic-ic-development-embedded-week-insights/",
+      "ts": 1787202748
+    },
+    {
+      "link": "https://www.embedded.com/altera-expands-ddr5-and-lpddr5-support-across-agilex-fpgas/",
+      "ts": 1787202755
+    },
+    {
+      "link": "https://www.embedded.com/ti-unveils-can-xl-transceiver/",
+      "ts": 1787202805
+    },
+    {
+      "link": "https://www.embedded.com/microchip-upgrades-polarfire-fpga-ethernet-sensor-bridge/",
+      "ts": 1787202813
+    },
+    {
+      "link": "https://www.eejournal.com/industry_news/aitech-announces-new-u-c6850-sosa-aligned-rugged-high-speed-ethernet-switch-router/",
+      "ts": 1787202823
+    },
+    {
+      "link": "https://www.eejournal.com/industry_news/introducing-pcvue-17/",
+      "ts": 1787202833
+    },
+    {
+      "link": "https://www.eejournal.com/industry_news/less-heat-more-speed-delo-pushes-low-temperature-curing-further/",
+      "ts": 1787202856
+    },
+    {
+      "link": "https://www.eejournal.com/industry_news/stackpoles-rncq-thin-film-resistors-target-high-frequency-communications-infrastructure/",
+      "ts": 1787202889
+    },
+    {
+      "link": "https://www.eejournal.com/industry_news/rubicon-professional-services-surpasses-one-gigawatt-of-battery-energy-storage-capacity-as-ai-accelerates-data-center-demand/",
+      "ts": 1787202898
+    },
+    {
+      "link": "https://www.eejournal.com/industry_news/panasonic-thick-film-current-sense-resistors-enable-potential-cost-savings-up-to-50-as-an-alternative-to-metal-shunts/",
+      "ts": 1787202922
+    },
+    {
+      "link": "https://blog.adafruit.com/2026/08/19/arduino-spider-man-web-shooter-wearablewednesday/",
+      "ts": 1787203001
+    },
+    {
+      "link": "https://blog.adafruit.com/2026/08/19/live-tfl-bus-arrivals-weather-departure-board-on-a-pimoroni-badger-2350-e-ink-badge/",
+      "ts": 1787203039
+    },
+    {
+      "link": "https://blog.adafruit.com/2026/08/19/google-chrome-web-browser-for-64-bit-arm-linux-and-tested-on-pi-5/",
+      "ts": 1787203051
+    },
+    {
+      "link": "https://blog.adafruit.com/2026/08/19/a-true-telnet-bbs-hosted-on-a-casio-calculator/",
+      "ts": 1787203083
+    },
+    {
+      "link": "https://blog.adafruit.com/2026/08/19/risc-v-they-should-have-known-better/",
+      "ts": 1787203101
     }
   ],
   "sent_magazines": [
