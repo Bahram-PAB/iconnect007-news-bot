@@ -1,86 +1,6 @@
 {
   "sent_news": [
     {
-      "link": "https://iconnect007.com/article/151234/mks-earns-zhen-ding-2026-awards-for-service-and-innovation/151231/pcb",
-      "ts": 1787116023
-    },
-    {
-      "link": "https://iconnect007.com/article/151231/charles-wert-named-president-of-asc-sunstone-circuits/151228/pcb",
-      "ts": 1787116034
-    },
-    {
-      "link": "https://iconnect007.com/article/151226/zhen-ding-nthu-showcase-smart-manufacturing-rd-at-ieee-conference/151223/pcb",
-      "ts": 1787116047
-    },
-    {
-      "link": "https://iconnect007.com/article/151188/ventecs-glass-free-revolution-smarter-material-data-for-next-gen-pcb-designs/151185/pcb",
-      "ts": 1787116057
-    },
-    {
-      "link": "https://iconnect007.com/article/151233/august-iconnect007-magazine-the-electronics-ecosystem-from-design-to-development/151230/pcb",
-      "ts": 1787116072
-    },
-    {
-      "link": "https://iconnect007.com/article/151237/the-strategic-importance-of-hiring-efficiency/151234/pcb",
-      "ts": 1787116089
-    },
-    {
-      "link": "https://iconnect007.com/article/150928/punching-out-ma-deals-in-north-american-pcb-and-ems-sectors-for-the-first-half-of-2026/150925/pcb",
-      "ts": 1787116114
-    },
-    {
-      "link": "https://iconnect007.com/article/151242/sypris-q2-orders-rise-25-on-satellite-deep-space-programs/151239/smt",
-      "ts": 1787116161
-    },
-    {
-      "link": "https://iconnect007.com/article/151246/kaga-electronics-establishes-new-ems-company-in-us/151243/smt",
-      "ts": 1787116173
-    },
-    {
-      "link": "https://iconnect007.com/article/151237/the-strategic-importance-of-hiring-efficiency/151234/smt",
-      "ts": 1787116207
-    },
-    {
-      "link": "https://iconnect007.com/article/151022/learning-with-leo-where-reliability-actually-hides/151019/smt",
-      "ts": 1787116215
-    },
-    {
-      "link": "https://iconnect007.com/article/150929/standard-of-excellence-building-intelligent-supply-chain-ecosystems-before-your-competitors-do/150926/smt",
-      "ts": 1787116228
-    },
-    {
-      "link": "https://iconnect007.com/article/150843/smt-perspectives-prospects-the-architecture-of-winston-churchills-leadership/150840/smt",
-      "ts": 1787116284
-    },
-    {
-      "link": "https://iconnect007.com/article/151248/lg-electronics-expands-latin-american-manufacturing-with-new-smart-factory-in-brazil/151245/ein",
-      "ts": 1787116292
-    },
-    {
-      "link": "https://iconnect007.com/article/151244/lam-research-to-invest-3b-to-expand-global-labs-for-ai-era/151241/ein",
-      "ts": 1787116310
-    },
-    {
-      "link": "https://iconnect007.com/article/151228/xen-project-launches-shared-functional-initiative-for-safety-critical-systems/151225/ein",
-      "ts": 1787116318
-    },
-    {
-      "link": "https://iconnect007.com/article/151082/flexible-circuit-technologies-fct-welcomes-mark-duarte-as-director-of-global-business-development/151079/flex",
-      "ts": 1787116351
-    },
-    {
-      "link": "https://iconnect007.com/article/151247/rtxs-collins-aerospace-to-support-us-army-chinook-modernization/151244/milaero",
-      "ts": 1787116371
-    },
-    {
-      "link": "https://iconnect007.com/article/151239/usmc-valkyrie-demonstrates-blos-command-and-control-in-flight/151236/milaero",
-      "ts": 1787116382
-    },
-    {
-      "link": "https://iconnect007.com/article/151238/war-department-launches-golden-dome-hub-to-accelerate-missile-defense-partnerships/151235/milaero",
-      "ts": 1787116404
-    },
-    {
       "link": "https://hackaday.com/2026/08/19/quick-share-implemented-on-a-kindle/",
       "ts": 1787202498
     },
@@ -159,6 +79,86 @@
     {
       "link": "https://blog.adafruit.com/2026/08/19/risc-v-they-should-have-known-better/",
       "ts": 1787203101
+    },
+    {
+      "link": "https://iconnect007.com/article/151273/qnity-advances-node-materials-innovation-with-kla-inspection-technology/151270/pcb",
+      "ts": 1787288954
+    },
+    {
+      "link": "https://iconnect007.com/article/151264/eltek-reports-q2-2026-results/151261/pcb",
+      "ts": 1787288986
+    },
+    {
+      "link": "https://iconnect007.com/article/151234/mks-earns-zhen-ding-2026-awards-for-service-and-innovation/151231/pcb",
+      "ts": 1787289033
+    },
+    {
+      "link": "https://iconnect007.com/article/151231/charles-wert-named-president-of-asc-sunstone-circuits/151228/pcb",
+      "ts": 1787289052
+    },
+    {
+      "link": "https://iconnect007.com/article/151226/zhen-ding-nthu-showcase-smart-manufacturing-rd-at-ieee-conference/151223/pcb",
+      "ts": 1787289060
+    },
+    {
+      "link": "https://iconnect007.com/article/151212/dans-biz-bookshelf-revisitingthe-popcorn-report/151209/pcb",
+      "ts": 1787289126
+    },
+    {
+      "link": "https://iconnect007.com/article/151116/the-marketing-minute-why-i-wrotemarketing-in-17-minutes/151113/pcb",
+      "ts": 1787289180
+    },
+    {
+      "link": "https://iconnect007.com/article/151019/the-chemical-connection-when-history-repeats-itself-on-diversification/151016/pcb",
+      "ts": 1787289291
+    },
+    {
+      "link": "https://iconnect007.com/article/151281/indium-to-showcase-high-reliability-power-device-packaging-solutions-at-pcim-asia-2026/151278/smt",
+      "ts": 1787289300
+    },
+    {
+      "link": "https://iconnect007.com/article/151272/sypris-wins-award-for-high-volume-leo-satellite-program/151269/smt",
+      "ts": 1787289333
+    },
+    {
+      "link": "https://iconnect007.com/article/151269/p-kay-metals-ms2-dross-eliminator-delivers-measurable-results-for-electronics-manufacturers-across-latin-america/151266/smt",
+      "ts": 1787289350
+    },
+    {
+      "link": "https://iconnect007.com/article/151270/hirose-electric-americas-president-mark-kojak-named-to-ecia-manufacturer-council/151267/smt",
+      "ts": 1787289355
+    },
+    {
+      "link": "https://iconnect007.com/article/151261/pharmaceutical-ems-market-to-reach-519b-by-2031-growing-81-cagr/151258/smt",
+      "ts": 1787289363
+    },
+    {
+      "link": "https://iconnect007.com/article/151020/knocking-down-the-bone-pile-xray-inspection-of-ball-grid-array-solder-joints/151017/smt",
+      "ts": 1787289406
+    },
+    {
+      "link": "https://iconnect007.com/article/150929/standard-of-excellence-building-intelligent-supply-chain-ecosystems-before-your-competitors-do/150926/smt",
+      "ts": 1787289436
+    },
+    {
+      "link": "https://iconnect007.com/article/151280/starlab-global-venture-management-announce-strategic-investment/151277/ein",
+      "ts": 1787289595
+    },
+    {
+      "link": "https://iconnect007.com/article/151279/panasonic-industry-to-transfer-germany-slovakia-manufacturing-subsidiaries/151276/ein",
+      "ts": 1787289614
+    },
+    {
+      "link": "https://iconnect007.com/article/151278/sila-earns-iso-90012015-certification-for-silicon-battery-manufacturing/151275/ein",
+      "ts": 1787289618
+    },
+    {
+      "link": "https://iconnect007.com/article/151273/qnity-advances-node-materials-innovation-with-kla-inspection-technology/151270/ein",
+      "ts": 1787289648
+    },
+    {
+      "link": "https://iconnect007.com/article/151264/eltek-reports-q2-2026-results/151261/flex",
+      "ts": 1787289652
     }
   ],
   "sent_magazines": [
