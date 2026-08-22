@@ -1,86 +1,6 @@
 {
   "sent_news": [
     {
-      "link": "https://hackaday.com/2026/08/19/quick-share-implemented-on-a-kindle/",
-      "ts": 1787202498
-    },
-    {
-      "link": "https://hackaday.com/2026/08/19/nasa-tests-featherweight-radar-antenna-for-skyfall-mars-helicopters/",
-      "ts": 1787202515
-    },
-    {
-      "link": "https://hackaday.com/2026/08/19/hydr8-will-lead-you-to-water-but-will-you-drink/",
-      "ts": 1787202539
-    },
-    {
-      "link": "https://hackaday.com/2026/08/19/historical-hack-henri-griffards-steam-injectors/",
-      "ts": 1787202565
-    },
-    {
-      "link": "https://www.embedded.com/aetina-introduces-palm-sized-in-vehicle-edge-ai-platforms/",
-      "ts": 1787202706
-    },
-    {
-      "link": "https://www.embedded.com/humanoid-robots-simplifying-embedded-system-design-photonic-ic-development-embedded-week-insights/",
-      "ts": 1787202748
-    },
-    {
-      "link": "https://www.embedded.com/altera-expands-ddr5-and-lpddr5-support-across-agilex-fpgas/",
-      "ts": 1787202755
-    },
-    {
-      "link": "https://www.embedded.com/ti-unveils-can-xl-transceiver/",
-      "ts": 1787202805
-    },
-    {
-      "link": "https://www.embedded.com/microchip-upgrades-polarfire-fpga-ethernet-sensor-bridge/",
-      "ts": 1787202813
-    },
-    {
-      "link": "https://www.eejournal.com/industry_news/aitech-announces-new-u-c6850-sosa-aligned-rugged-high-speed-ethernet-switch-router/",
-      "ts": 1787202823
-    },
-    {
-      "link": "https://www.eejournal.com/industry_news/introducing-pcvue-17/",
-      "ts": 1787202833
-    },
-    {
-      "link": "https://www.eejournal.com/industry_news/less-heat-more-speed-delo-pushes-low-temperature-curing-further/",
-      "ts": 1787202856
-    },
-    {
-      "link": "https://www.eejournal.com/industry_news/stackpoles-rncq-thin-film-resistors-target-high-frequency-communications-infrastructure/",
-      "ts": 1787202889
-    },
-    {
-      "link": "https://www.eejournal.com/industry_news/rubicon-professional-services-surpasses-one-gigawatt-of-battery-energy-storage-capacity-as-ai-accelerates-data-center-demand/",
-      "ts": 1787202898
-    },
-    {
-      "link": "https://www.eejournal.com/industry_news/panasonic-thick-film-current-sense-resistors-enable-potential-cost-savings-up-to-50-as-an-alternative-to-metal-shunts/",
-      "ts": 1787202922
-    },
-    {
-      "link": "https://blog.adafruit.com/2026/08/19/arduino-spider-man-web-shooter-wearablewednesday/",
-      "ts": 1787203001
-    },
-    {
-      "link": "https://blog.adafruit.com/2026/08/19/live-tfl-bus-arrivals-weather-departure-board-on-a-pimoroni-badger-2350-e-ink-badge/",
-      "ts": 1787203039
-    },
-    {
-      "link": "https://blog.adafruit.com/2026/08/19/google-chrome-web-browser-for-64-bit-arm-linux-and-tested-on-pi-5/",
-      "ts": 1787203051
-    },
-    {
-      "link": "https://blog.adafruit.com/2026/08/19/a-true-telnet-bbs-hosted-on-a-casio-calculator/",
-      "ts": 1787203083
-    },
-    {
-      "link": "https://blog.adafruit.com/2026/08/19/risc-v-they-should-have-known-better/",
-      "ts": 1787203101
-    },
-    {
       "link": "https://iconnect007.com/article/151273/qnity-advances-node-materials-innovation-with-kla-inspection-technology/151270/pcb",
       "ts": 1787288954
     },
@@ -159,6 +79,86 @@
     {
       "link": "https://iconnect007.com/article/151264/eltek-reports-q2-2026-results/151261/flex",
       "ts": 1787289652
+    },
+    {
+      "link": "https://iconnect007.com/article/151282/iconnect007-editors-choice-five-mustreads-for-the-week/151279/pcb",
+      "ts": 1787375022
+    },
+    {
+      "link": "https://iconnect007.com/article/151268/the-relevance-of-vecs-as-an-hdi-process-option/151265/pcb",
+      "ts": 1787375046
+    },
+    {
+      "link": "https://iconnect007.com/article/151115/happys-tech-talk-49-stop-do-you-have-a-digital-strategy-for-the-future/151112/pcb",
+      "ts": 1787375061
+    },
+    {
+      "link": "https://iconnect007.com/article/151292/kyzen-building-for-the-future-one-milestone-at-a-time/151289/smt",
+      "ts": 1787375097
+    },
+    {
+      "link": "https://iconnect007.com/article/151287/delta-thailand-ranks-9th-among-thailands-most-valuable-brands-in-2026/151284/smt",
+      "ts": 1787375189
+    },
+    {
+      "link": "https://iconnect007.com/article/151207/global-sourcing-spotlightglobal-sourcing-in-the-age-of-constant-uncertainty/151204/smt",
+      "ts": 1787375197
+    },
+    {
+      "link": "https://iconnect007.com/article/151022/learning-with-leo-where-reliability-actually-hides/151019/smt",
+      "ts": 1787375204
+    },
+    {
+      "link": "https://iconnect007.com/article/151291/chandigarh-university-engineers-develop-solar-powered-waste-management-robot/151288/ein",
+      "ts": 1787375254
+    },
+    {
+      "link": "https://iconnect007.com/article/151285/usi-agile-robots-sign-mou-for-humanoid-robotics-partnership/151282/ein",
+      "ts": 1787375278
+    },
+    {
+      "link": "https://iconnect007.com/article/151231/charles-wert-named-president-of-asc-sunstone-circuits/151228/flex",
+      "ts": 1787375315
+    },
+    {
+      "link": "https://iconnect007.com/article/151126/american-standard-circuits-to-exhibit-at-the-2026-space-and-missile-defense-symposium-in-huntsville/151123/flex",
+      "ts": 1787375324
+    },
+    {
+      "link": "https://iconnect007.com/article/151082/flexible-circuit-technologies-fct-welcomes-mark-duarte-as-director-of-global-business-development/151079/flex",
+      "ts": 1787375342
+    },
+    {
+      "link": "https://iconnect007.com/article/151294/honeywell-unveils-satellite-antenna-for-reliable-bvlos-drone-operations/151291/milaero",
+      "ts": 1787375387
+    },
+    {
+      "link": "https://iconnect007.com/article/151289/13m-boost-for-next-gen-satellite-communications-for-trains-and-farmers/151286/milaero",
+      "ts": 1787375398
+    },
+    {
+      "link": "https://iconnect007.com/article/151280/starlab-global-venture-management-announce-strategic-investment/151277/milaero",
+      "ts": 1787375403
+    },
+    {
+      "link": "https://iconnect007.com/article/151276/fractal-unveils-mesh-to-gateway-d2d-satellite-system/151273/milaero",
+      "ts": 1787375416
+    },
+    {
+      "link": "https://iconnect007.com/article/151282/iconnect007-editors-choice-five-mustreads-for-the-week/151279/milaero",
+      "ts": 1787375424
+    },
+    {
+      "link": "https://iconnect007.com/article/151206/american-made-advocacy-american-pcbs-in-big-demand-and-short-supply/151203/milaero",
+      "ts": 1787375433
+    },
+    {
+      "link": "https://iconnect007.com/article/151257/michael-robbins-named-president-and-ceo-of-semiconductor-industry-association/151254/aep",
+      "ts": 1787375439
+    },
+    {
+      "link": "https://iconnect007.com/article/151245/sk-hynix-invests-54-trillion-won-in-yongin-cheongju-for-ai-memory-demand/151242/aep",
+      "ts": 1787375457
     }
   ],
   "sent_magazines": [
