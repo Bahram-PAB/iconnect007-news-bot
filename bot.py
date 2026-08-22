@@ -14,22 +14,7 @@ MODEL_NAME = 'openrouter/free'
 
 HEADERS = {'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36'}
 
-LANDING_URLS = [
-    ('https://iconnect007.com/landing/pcb', 'PCB007'),
-    ('https://iconnect007.com/landing/smt', 'SMT007'),
-    ('https://iconnect007.com/landing/ein', 'EIN007'),
-    ('https://iconnect007.com/landing/flex', 'FLEX007'),
-    ('https://iconnect007.com/landing/milaero', 'MilAero007'),
-    ('https://iconnect007.com/landing/aep', 'AEP007'),
-]
 
-NEWSLETTER_URLS = [
-    'https://www.iconnect007mail.com/nview.php?ide=1',
-    'https://www.iconnect007mail.com/nview.php?ide=37',
-    'https://www.iconnect007mail.com/nview.php?ide=31',
-    'https://www.iconnect007mail.com/nview.php?ide=126',
-    'https://www.iconnect007mail.com/nview.php?ide=149',
-]
 
 MAGAZINE_URLS = [
     'https://iconnect007.com/magazines/i-connect007-magazine',
@@ -236,70 +221,6 @@ def send_telegram(text, photo_url=None):
     return False
 
 
-def scrape_landing_pages():
-    items = []
-    seen = set()
-    for url, category in LANDING_URLS:
-        try:
-            r = requests.get(url, headers=HEADERS, timeout=20)
-            if r.status_code != 200:
-                continue
-            soup = BeautifulSoup(r.text, 'lxml')
-            for h1 in soup.find_all('h1'):
-                a_tag = h1.find_parent('a') or h1.find('a')
-                if not a_tag:
-                    continue
-                href = a_tag.get('href', '')
-                if '/article/' not in href:
-                    continue
-                title = h1.get_text(strip=True)
-                if len(title) < 15:
-                    continue
-                full_url = urllib.parse.urljoin(url, href)
-                if full_url in seen:
-                    continue
-                seen.add(full_url)
-                img_url = None
-                next_a = a_tag.find_next_sibling('a')
-                if next_a:
-                    img = next_a.find('img')
-                    if img:
-                        img_url = urllib.parse.urljoin(url, img.get('src', ''))
-                summary = ''
-                next_h4 = h1.find_next('h4')
-                if next_h4:
-                    summary = next_h4.get_text(strip=True)
-                items.append({'title': title, 'link': full_url, 'category': category, 'summary_en': summary, 'image_url': img_url})
-        except Exception as e:
-            logger.error('Scrape error %s: %s', category, e)
-    return items
-
-
-def scrape_newsletters():
-    items = []
-    seen = set()
-    for url in NEWSLETTER_URLS:
-        try:
-            r = requests.get(url, headers=HEADERS, timeout=20)
-            if r.status_code != 200:
-                continue
-            soup = BeautifulSoup(r.text, 'lxml')
-            for li in soup.find_all('li'):
-                a = li.find('a', href=True)
-                if not a:
-                    continue
-                title = a.get_text(strip=True)
-                if len(title) < 15:
-                    continue
-                full_url = urllib.parse.urljoin(url, a['href'])
-                if full_url in seen:
-                    continue
-                seen.add(full_url)
-                items.append({'title': title, 'link': full_url, 'category': 'Newsletter', 'summary_en': '', 'image_url': None})
-        except Exception as e:
-            logger.error('Newsletter error: %s', e)
-    return items
-
 
 
 def scrape_rss(sources):
@@ -445,8 +366,7 @@ def main():
     logger.info('Starting I-Connect007 News Bot')
     db = load_db()
 
-    all_news = scrape_landing_pages() + scrape_newsletters()
-    all_news.extend(scrape_rss(RSS_SOURCES))
+    all_news = scrape_rss(RSS_SOURCES)
     all_news.extend(scrape_html_new(HTML_SOURCES))
     logger.info('Found %d items', len(all_news))
 
