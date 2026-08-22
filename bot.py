@@ -101,7 +101,7 @@ IMPORTANT RULES:
    DO NOT shorten or summarize - include ALL important information.
 5. ONLY return the JSON object. No extra text, no markdown code blocks."""
 
-CHANNEL_FOOTER = "──────────────\n🌐 اخبار الکترونیک | PCB، SMT، Embedded\n📢 @iconnect007_bot"
+CHANNEL_FOOTER = "──────────────\n🌐 اخبار الکترونیک | PCB، SMT، Embedded\n📢 "
 
 
 def load_db():
