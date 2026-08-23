@@ -10,7 +10,7 @@ TELEGRAM_TOKEN = os.environ.get('TELEGRAM_TOKEN', '')
 TELEGRAM_CHAT_ID = os.environ.get('TELEGRAM_CHAT_ID', '')
 OPENROUTER_API_KEYS = [k.strip() for k in os.environ.get('OPENROUTER_API_KEY', '').split(',') if k.strip()]
 _api_key_idx = 0
-MODEL_NAME = 'openrouter/free'
+MODEL_NAME = 'google/gemma-3-1b-it:free'
 
 HEADERS = {'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36'}
 
@@ -228,7 +228,15 @@ def scrape_rss(sources):
     seen = set()
     for src in sources:
         try:
-            feed = feedparser.parse(src['url'], request_headers=HEADERS)
+            # Fetch with requests (has timeout) then parse with feedparser
+            # feedparser.parse() alone can hang indefinitely on slow feeds
+            try:
+                r = requests.get(src['url'], headers=HEADERS, timeout=15)
+                r.raise_for_status()
+                feed = feedparser.parse(r.content)
+            except Exception as e:
+                logger.warning('RSS fetch error %s: %s', src['name'], e)
+                continue
             for entry in feed.entries[:10]:
                 link = entry.get('link', '')
                 if not link or link in seen:
@@ -384,6 +392,7 @@ def main():
             content = item['title']
 
         translation = translate_article('TITLE: ' + item['title'] + '\n\n' + content[:800], item.get('category', 'news'))
+        time.sleep(3)  # Rate limit: avoid OpenRouter flood
         if not translation:
             logger.warning('Skipping article (translation failed): %s', item['title'][:50])
             continue
@@ -396,6 +405,7 @@ def main():
         if send_telegram(msg, photo_url=img_url):
             db['sent_news'].append({'link': item['link'], 'ts': int(time.time())})
             sent_count += 1
+        time.sleep(2)  # Rate limit: avoid Telegram flood
         if sent_count >= MAX_NEWS_PER_RUN:
             break
 
