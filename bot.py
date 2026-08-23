@@ -10,7 +10,7 @@ TELEGRAM_TOKEN = os.environ.get('TELEGRAM_TOKEN', '')
 TELEGRAM_CHAT_ID = os.environ.get('TELEGRAM_CHAT_ID', '')
 OPENROUTER_API_KEYS = [k.strip() for k in os.environ.get('OPENROUTER_API_KEY', '').split(',') if k.strip()]
 _api_key_idx = 0
-MODEL_NAME = 'google/gemma-3-1b-it:free'
+MODEL_NAME = 'nvidia/nemotron-3-ultra-550b-a55b:free'
 
 HEADERS = {'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36'}
 
