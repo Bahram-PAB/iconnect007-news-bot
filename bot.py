@@ -443,10 +443,10 @@ def main():
     all_news.extend(scrape_html_new(HTML_SOURCES))
     logger.info('Found %d items', len(all_news))
 
-    # Filter unsent items
+    # Filter unsent items, cap at MAX_NEWS_PER_RUN to save API calls
     unsent = [item for item in all_news
-              if not any(e.get('link') == item['link'] if isinstance(e, dict) else e == item['link'] for e in db['sent_news'])]
-    logger.info('Unsent items: %d', len(unsent))
+              if not any(e.get('link') == item['link'] if isinstance(e, dict) else e == item['link'] for e in db['sent_news'])][:MAX_NEWS_PER_RUN]
+    logger.info('Unsent items to process: %d', len(unsent))
 
     # Fetch content for short summaries
     for item in unsent:
@@ -481,8 +481,6 @@ def main():
                 db['sent_news'].append({'link': item['link'], 'ts': int(time.time())})
                 sent_count += 1
             time.sleep(2)  # Rate limit: avoid Telegram flood
-            if sent_count >= MAX_NEWS_PER_RUN:
-                break
         if sent_count >= MAX_NEWS_PER_RUN:
             break
 
