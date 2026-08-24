@@ -70,7 +70,6 @@ HTML_SOURCES = [
 
 
 MAX_NEWS_PER_RUN = 20
-BATCH_SIZE = 10  # Translate N articles per API call to save rate limit
 
 SYSTEM_PROMPT = """You are a professional Farsi (Persian) translator specializing in electronics, 
 PCB design, SMT manufacturing, embedded systems, STM32, Arduino, IoT, SDR/RF, 
@@ -125,70 +124,6 @@ def save_db(db):
     with open(DB_FILE, 'w', encoding='utf-8') as f:
         json.dump(db, f, ensure_ascii=False, indent=2)
     logger.info('DB saved')
-
-
-def translate_batch(articles):
-    """Translate multiple articles in one API call. Returns list of dicts."""
-    global _api_key_idx
-    if not OPENROUTER_API_KEYS or not articles:
-        return []
-    
-    # Build numbered list for the API
-    numbered = ""
-    for i, a in enumerate(articles):
-        numbered += f"---ARTICLE {i+1}---\nTITLE: {a['title']}\nCONTENT: {a.get('summary_en','')[:400]}\n\n"
-    
-    batch_prompt = f"""Translate each article below to Farsi. Return a JSON array with exactly {len(articles)} objects.
-Each object must have: title_fa, summary_fa, category_fa.
-Keep technical terms (PCB, SMT, IoT, STM32, Arduino, FPGA, etc.) in English.
-
-{numbered}Return ONLY the JSON array. No extra text."""
-    
-    tried = 0
-    while tried < len(OPENROUTER_API_KEYS):
-        key = OPENROUTER_API_KEYS[_api_key_idx % len(OPENROUTER_API_KEYS)]
-        try:
-            resp = requests.post(
-                'https://openrouter.ai/api/v1/chat/completions',
-                headers={'Authorization': f'Bearer {key}', 'Content-Type': 'application/json'},
-                json={
-                    'model': MODEL_NAME,
-                    'messages': [
-                        {'role': 'system', 'content': SYSTEM_PROMPT},
-                        {'role': 'user', 'content': batch_prompt},
-                    ],
-                    'temperature': 0.3,
-                    'max_tokens': 4000,
-                },
-                timeout=120,
-            )
-            if resp.status_code == 429:
-                _api_key_idx = (_api_key_idx + 1) % len(OPENROUTER_API_KEYS)
-                tried += 1
-                continue
-            resp.raise_for_status()
-            content = resp.json()['choices'][0]['message']['content'].strip()
-            if content.startswith('```'):
-                content = re.sub(r'^```(?:json)?\s*', '', content)
-                content = re.sub(r'\s*```$', '', content)
-            results = json.loads(content)
-            if isinstance(results, list) and len(results) == len(articles):
-                return results
-            logger.warning('Batch returned %d results for %d articles', len(results) if isinstance(results, list) else 0, len(articles))
-            return []
-        except json.JSONDecodeError as e:
-            logger.error('Batch JSON parse error: %s', e)
-            return []
-        except Exception as e:
-            err_str = str(e)
-            if '429' in err_str or 'rate' in err_str.lower():
-                _api_key_idx = (_api_key_idx + 1) % len(OPENROUTER_API_KEYS)
-                tried += 1
-                continue
-            logger.error('Batch translation error: %s', e)
-            return []
-    logger.error('All API keys exhausted for batch')
-    return []
 
 
 def translate_article(text, context='news'):
@@ -459,28 +394,24 @@ def main():
         if not item.get('summary_en'):
             item['summary_en'] = item['title']
 
-    # Batch translate + send
+    # Translate + send individually
     sent_count = 0
-    for batch_start in range(0, len(unsent), BATCH_SIZE):
-        batch = unsent[batch_start:batch_start + BATCH_SIZE]
-        logger.info('Translating batch %d-%d of %d', batch_start+1, batch_start+len(batch), len(unsent))
-        translations = translate_batch(batch)
-        time.sleep(3)  # Rate limit between batches
-
-        for item, translation in zip(batch, translations):
-            if not translation or 'title_fa' not in translation:
-                logger.warning('Skipping article (no translation): %s', item['title'][:50])
-                continue
-            source_name = item.get('source_name', item.get('category', 'I-Connect007'))
-            msg = format_message(
-                translation['title_fa'], translation.get('summary_fa', ''),
-                translation.get('category_fa', item.get('category', 'news')), item['link'], source_name,
-            )
-            img_url = item.get('image_url')
-            if send_telegram(msg, photo_url=img_url):
-                db['sent_news'].append({'link': item['link'], 'ts': int(time.time())})
-                sent_count += 1
-            time.sleep(2)  # Rate limit: avoid Telegram flood
+    for item in unsent:
+        translation = translate_article('TITLE: ' + item['title'] + chr(10) + chr(10) + item.get('summary_en', '')[:800], item.get('category', 'news'))
+        time.sleep(3)  # Rate limit between API calls
+        if not translation:
+            logger.warning('Skipping article (no translation): %s', item['title'][:50])
+            continue
+        source_name = item.get('source_name', item.get('category', 'I-Connect007'))
+        msg = format_message(
+            translation['title_fa'], translation.get('summary_fa', ''),
+            translation.get('category_fa', item.get('category', 'news')), item['link'], source_name,
+        )
+        img_url = item.get('image_url')
+        if send_telegram(msg, photo_url=img_url):
+            db['sent_news'].append({'link': item['link'], 'ts': int(time.time())})
+            sent_count += 1
+        time.sleep(2)  # Rate limit: avoid Telegram flood
         if sent_count >= MAX_NEWS_PER_RUN:
             break
 
