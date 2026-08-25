@@ -1,5 +1,70 @@
 {
-  "sent_news": [],
+  "sent_news": [
+    {
+      "link": "https://hackaday.com/2026/08/24/3d-printed-skin-gives-robots-the-sensation-of-touch/",
+      "ts": 1787634475
+    },
+    {
+      "link": "https://hackaday.com/2026/08/24/a-1990s-homebrew-os-with-gui-and-web-browser-in-am29000-machine-code/",
+      "ts": 1787634491
+    },
+    {
+      "link": "https://hackaday.com/2026/08/24/an-electronic-explanation-of-1960s-fuzz-boxes/",
+      "ts": 1787634507
+    },
+    {
+      "link": "https://hackaday.com/2026/08/24/at-last-a-gameboy-advance-with-decent-audio/",
+      "ts": 1787634519
+    },
+    {
+      "link": "https://hackaday.com/2026/08/24/tech-in-plain-sight-vacuum-blood-collection/",
+      "ts": 1787634537
+    },
+    {
+      "link": "https://hackaday.com/2026/08/24/combining-photogrammetry-utilities-into-a-simple-gui-tool/",
+      "ts": 1787634555
+    },
+    {
+      "link": "https://www.embedded.com/completing-the-audit-trail-why-embedded-teams-need-runtime-observability/",
+      "ts": 1787634577
+    },
+    {
+      "link": "https://www.embedded.com/mikroe-releases-rtls-uwb-click-board/",
+      "ts": 1787634590
+    },
+    {
+      "link": "https://www.embedded.com/advanced-rf-systems-agilex-fpgas-a-neuromorphic-chip-for-ai-optical-inspection-embedded-week-insights/",
+      "ts": 1787634610
+    },
+    {
+      "link": "https://www.embedded.com/aetina-introduces-palm-sized-in-vehicle-edge-ai-platforms/",
+      "ts": 1787634649
+    },
+    {
+      "link": "https://www.embedded.com/brainchip-orama-aoi-target-ai-based-industrial-defect-detection/",
+      "ts": 1787634661
+    },
+    {
+      "link": "https://www.embedded.com/sensibel-and-aizip-combine-optical-mems-and-edge-ai-beamforming/",
+      "ts": 1787634682
+    },
+    {
+      "link": "https://www.embedded.com/humanoid-robots-simplifying-embedded-system-design-photonic-ic-development-embedded-week-insights/",
+      "ts": 1787634704
+    },
+    {
+      "link": "https://www.eejournal.com/chalk_talks/ecav-electric-commercial-agricultural-vehicles-onsemi-and-mouser-electronics/",
+      "ts": 1787634721
+    },
+    {
+      "link": "https://www.eejournal.com/industry_news/tdk-acquires-assets-from-oqmented-to-advance-ar-display-technologies/",
+      "ts": 1787634737
+    },
+    {
+      "link": "https://www.eejournal.com/industry_news/new-xteink-x3-ereader-launch-offers-a-distraction-free-solution-for-all-book-lovers/",
+      "ts": 1787634751
+    }
+  ],
   "sent_magazines": [
     "I-Connect007|June 2026",
     "SMT007|July 2026",
