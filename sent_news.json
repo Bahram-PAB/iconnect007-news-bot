@@ -1,64 +1,60 @@
 {
   "sent_news": [
     {
-      "link": "https://hackaday.com/2026/08/27/australias-nationwide-phone-outage-was-an-embarrassing-failure/",
-      "ts": 1787844380
+      "link": "https://hackaday.com/2026/08/28/building-a-headless-game-boy-emulator/",
+      "ts": 1787935956
     },
     {
-      "link": "https://hackaday.com/2026/08/27/analog-optical-feedback-generates-4k-fractals-with-no-computer/",
-      "ts": 1787844411
+      "link": "https://hackaday.com/2026/08/28/panoramic-photography-with-a-linear-scanner/",
+      "ts": 1787936013
     },
     {
-      "link": "https://hackaday.com/2026/08/27/eeink-provides-eink-esp32-powered-text-adventures/",
-      "ts": 1787844422
+      "link": "https://hackaday.com/2026/08/27/running-multiple-linux-kernels-without-hypervisor/",
+      "ts": 1787936049
     },
     {
-      "link": "https://hackaday.com/2026/08/26/encoding-mod-files-optically-on-paper-because-amigas-legacy-will-outlast-m-disks/",
-      "ts": 1787844445
+      "link": "https://www.embedded.com/seco-introduces-smarc-module-for-industrial-edge-ai/",
+      "ts": 1787936066
     },
     {
-      "link": "https://hackaday.com/2026/08/26/making-an-lcd-ui-look-more-like-classic-indicator-lamps/",
-      "ts": 1787844475
-    },
-    {
-      "link": "https://hackaday.com/2026/08/26/emulating-the-ipod/",
-      "ts": 1787844491
+      "link": "https://www.embedded.com/engineering-embedded-systems-for-aerospace-and-defense/",
+      "ts": 1787936078
     },
     {
       "link": "https://www.embedded.com/rain-alliance-launches-rfid-sensor-working-group/",
-      "ts": 1787844499
+      "ts": 1787936106
     },
     {
-      "link": "https://www.embedded.com/altera-expands-agilex-9-direct-rf-fpga-ecosystem-for-defense/",
-      "ts": 1787844517
+      "link": "https://www.embedded.com/nvidia-unveils-jetson-orin-nano-2-for-robotics-and-edge-ai/",
+      "ts": 1787936150
     },
     {
       "link": "https://www.embedded.com/why-sensor-fusion-matters-for-drone-navigation-and-detection/",
-      "ts": 1787844550
+      "ts": 1787936181
     },
     {
       "link": "https://www.embedded.com/viavi-vertex-6-0-targets-6g-and-wi-fi-7-8-rf-testing/",
-      "ts": 1787844586
+      "ts": 1787936233
+    },
+    {
+      "link": "https://www.embedded.com/completing-the-audit-trail-why-embedded-teams-need-runtime-observability/",
+      "ts": 1787936267
     },
     {
       "link": "https://www.embedded.com/mikroe-releases-rtls-uwb-click-board/",
-      "ts": 1787844629
+      "ts": 1787936303
     },
     {
-      "link": "https://www.embedded.com/advanced-rf-systems-agilex-fpgas-a-neuromorphic-chip-for-ai-optical-inspection-embedded-week-insights/",
-      "ts": 1787844672
+      "link": "https://www.eejournal.com/industry_news/fsp-launches-next-gen-3200w-crps-power-solutions-to-fully-power-ai-edge-and-next-generation-data-centers/",
+      "ts": 1787936319
     },
     {
-      "link": "https://www.embedded.com/basler-syslogic-deliver-industrial-machine-vision-solutions/",
-      "ts": 1787844700
+      "link": "https://www.eejournal.com/industry_news/omc-introduces-new-high-performance-laboratory-grade-polish-finish-for-its-industrial-fibre-optic-cables/",
+      "ts": 1787936339
     },
     {
-      "link": "https://www.eejournal.com/article/is-it-better-to-live-with-ai-running-amok-or-without-ai-at-all-part-1/",
-      "ts": 1787844719
-    },
-    {
-      "link": "https://www.eejournal.com/industry_news/kyocera-avx-releases-vibration-proof-aluminum-electrolytic-capacitors/",
-      "ts": 1787844774
+      "link": "https://www.eejournal.com/industry_news/stl-takes-a-major-leap-towards-decarbonisation-enabling-eco-friendly-product-portfolio-by-transitioning-to-100-green-power/",
+      "ts": 1787936372
     }
   ],
   "sent_magazines": [
