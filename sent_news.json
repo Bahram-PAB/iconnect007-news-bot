@@ -1,62 +1,6 @@
 {
   "sent_news": [
     {
-      "link": "https://hackaday.com/2026/08/28/building-a-headless-game-boy-emulator/",
-      "ts": 1787935956
-    },
-    {
-      "link": "https://hackaday.com/2026/08/28/panoramic-photography-with-a-linear-scanner/",
-      "ts": 1787936013
-    },
-    {
-      "link": "https://hackaday.com/2026/08/27/running-multiple-linux-kernels-without-hypervisor/",
-      "ts": 1787936049
-    },
-    {
-      "link": "https://www.embedded.com/seco-introduces-smarc-module-for-industrial-edge-ai/",
-      "ts": 1787936066
-    },
-    {
-      "link": "https://www.embedded.com/engineering-embedded-systems-for-aerospace-and-defense/",
-      "ts": 1787936078
-    },
-    {
-      "link": "https://www.embedded.com/rain-alliance-launches-rfid-sensor-working-group/",
-      "ts": 1787936106
-    },
-    {
-      "link": "https://www.embedded.com/nvidia-unveils-jetson-orin-nano-2-for-robotics-and-edge-ai/",
-      "ts": 1787936150
-    },
-    {
-      "link": "https://www.embedded.com/why-sensor-fusion-matters-for-drone-navigation-and-detection/",
-      "ts": 1787936181
-    },
-    {
-      "link": "https://www.embedded.com/viavi-vertex-6-0-targets-6g-and-wi-fi-7-8-rf-testing/",
-      "ts": 1787936233
-    },
-    {
-      "link": "https://www.embedded.com/completing-the-audit-trail-why-embedded-teams-need-runtime-observability/",
-      "ts": 1787936267
-    },
-    {
-      "link": "https://www.embedded.com/mikroe-releases-rtls-uwb-click-board/",
-      "ts": 1787936303
-    },
-    {
-      "link": "https://www.eejournal.com/industry_news/fsp-launches-next-gen-3200w-crps-power-solutions-to-fully-power-ai-edge-and-next-generation-data-centers/",
-      "ts": 1787936319
-    },
-    {
-      "link": "https://www.eejournal.com/industry_news/omc-introduces-new-high-performance-laboratory-grade-polish-finish-for-its-industrial-fibre-optic-cables/",
-      "ts": 1787936339
-    },
-    {
-      "link": "https://www.eejournal.com/industry_news/stl-takes-a-major-leap-towards-decarbonisation-enabling-eco-friendly-product-portfolio-by-transitioning-to-100-green-power/",
-      "ts": 1787936372
-    },
-    {
       "link": "https://hackaday.com/2026/08/29/wear-your-way-out-of-ai-surveilance/",
       "ts": 1788002382
     },
@@ -115,6 +59,74 @@
     {
       "link": "https://blog.adafruit.com/2026/08/28/observe-the-moon-with-nasa-september-19-2026/",
       "ts": 1788002711
+    },
+    {
+      "link": "https://hackaday.com/2026/08/30/woodstove-assistant-keeps-the-heat-on-safely/",
+      "ts": 1788084325
+    },
+    {
+      "link": "https://hackaday.com/2026/08/29/laser-your-way-to-smoother-fdm-3d-prints/",
+      "ts": 1788084350
+    },
+    {
+      "link": "https://hackaday.com/2026/08/29/fat-tire-brakes-get-wireless-upgrade/",
+      "ts": 1788084359
+    },
+    {
+      "link": "https://hackaday.com/2026/08/29/compact-pcb-vise-uses-up-that-leftover-filament/",
+      "ts": 1788084391
+    },
+    {
+      "link": "https://hackaday.com/2026/08/29/motorized-planer-height-adjustment-dials-in/",
+      "ts": 1788084412
+    },
+    {
+      "link": "https://hackaday.com/2026/08/29/same-as-it-ever-was/",
+      "ts": 1788084445
+    },
+    {
+      "link": "https://www.eevblog.com/2026/08/28/eevblog-1768-mailbag/",
+      "ts": 1788084455
+    },
+    {
+      "link": "https://www.eevblog.com/2026/08/20/eevblog-1767-harogic-pxn-90-9ghz-spectrum-analyser-teardown/",
+      "ts": 1788084481
+    },
+    {
+      "link": "https://www.eevblog.com/2026/08/20/eevblog-now-available-on-spotify/",
+      "ts": 1788084595
+    },
+    {
+      "link": "https://www.eevblog.com/2026/08/20/eevblog-1766-failed-rode-podmic-usb-teardown/",
+      "ts": 1788084604
+    },
+    {
+      "link": "https://www.eevblog.com/2026/08/20/eevblog-1765-this-19-esp32-makes-home-automation-easy/",
+      "ts": 1788084620
+    },
+    {
+      "link": "https://www.eevblog.com/2026/08/03/eevblog-1763-meet-dylan/",
+      "ts": 1788084732
+    },
+    {
+      "link": "https://www.eevblog.com/2026/08/03/eevblog-1762-biohazard-teardown-logitech-keyboard/",
+      "ts": 1788084750
+    },
+    {
+      "link": "https://www.eevblog.com/2026/07/24/eevblog-1761-micsig-mho14-tablet-oscilloscope-teardown/",
+      "ts": 1788084772
+    },
+    {
+      "link": "https://www.embedded.com/seco-introduces-smarc-module-for-industrial-edge-ai/",
+      "ts": 1788084790
+    },
+    {
+      "link": "https://www.embedded.com/engineering-embedded-systems-for-aerospace-and-defense/",
+      "ts": 1788084814
+    },
+    {
+      "link": "https://www.embedded.com/rain-alliance-launches-rfid-sensor-working-group/",
+      "ts": 1788084823
     }
   ],
   "sent_magazines": [
