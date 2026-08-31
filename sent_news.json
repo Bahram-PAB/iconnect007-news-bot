@@ -1,132 +1,72 @@
 {
   "sent_news": [
     {
-      "link": "https://hackaday.com/2026/08/29/wear-your-way-out-of-ai-surveilance/",
-      "ts": 1788002382
+      "link": "https://hackaday.com/2026/08/31/digital-film-for-your-pi-camera/",
+      "ts": 1788174343
     },
     {
-      "link": "https://hackaday.com/2026/08/29/3d-printed-piano-action-faithful-to-the-original/",
-      "ts": 1788002391
+      "link": "https://hackaday.com/2026/08/31/a-flip-disc-display-that-does-it-slow-and-steady/",
+      "ts": 1788174353
     },
     {
-      "link": "https://hackaday.com/2026/08/28/playing-snake-with-a-pneumatic-display/",
-      "ts": 1788002409
+      "link": "https://hackaday.com/2026/08/30/making-a-robot-to-serve-some-mean-badminton-shuttlecocks/",
+      "ts": 1788174364
     },
     {
-      "link": "https://hackaday.com/2026/08/28/this-library-needs-to-be-at-least-three-times-bigger/",
-      "ts": 1788002424
+      "link": "https://hackaday.com/2026/08/30/get-your-monitor-transmitting-vhf-with-a-browser-tool/",
+      "ts": 1788174385
     },
     {
-      "link": "https://hackaday.com/2026/08/28/reviving-an-sd-card-with-shorted-capacitors/",
-      "ts": 1788002435
+      "link": "https://hackaday.com/2026/08/30/hackaday-links-august-30-2026/",
+      "ts": 1788174399
     },
     {
-      "link": "https://hackaday.com/2026/08/28/doom-played-on-series-of-555-timers/",
-      "ts": 1788002458
+      "link": "https://hackaday.com/2026/08/30/dissecting-a-lethal-universal-travel-adapter/",
+      "ts": 1788174413
+    },
+    {
+      "link": "https://hackaday.com/2026/08/30/llm-moats-quickly-evaporating/",
+      "ts": 1788174460
     },
     {
       "link": "https://www.embedded.com/embedded-systems-runtime-observability-sensor-fusion-for-drones-embedded-design-for-mil-aero-embedded-week-insights/",
-      "ts": 1788002482
-    },
-    {
-      "link": "https://www.eejournal.com/fish_fry/from-lab-to-battlefield-navigating-hardware-trls-and-the-edge-in-defense/",
-      "ts": 1788002543
-    },
-    {
-      "link": "https://www.eejournal.com/industry_news/compact-connector-series-from-lane-electronics-meet-rapidly-expanding-drone-market-requirements/",
-      "ts": 1788002576
-    },
-    {
-      "link": "https://www.eejournal.com/industry_news/chonnam-national-university-researchers-develop-new-composite-electrolyte-that-improves-safety-and-lifespan-of-lithium-metal-batteries/",
-      "ts": 1788002610
-    },
-    {
-      "link": "https://www.eejournal.com/industry_news/keysight-accelerates-attotude-ic-design-cycles-by-more-than-50/",
-      "ts": 1788002627
-    },
-    {
-      "link": "https://www.eejournal.com/industry_news/lam-research-breaks-ground-on-new-oregon-lab-to-accelerate-ai-era-semiconductor-research-development-locally-globally/",
-      "ts": 1788002640
-    },
-    {
-      "link": "https://www.eejournal.com/article/is-it-better-to-live-with-ai-running-amok-or-without-ai-at-all-part-1/",
-      "ts": 1788002651
-    },
-    {
-      "link": "https://blog.adafruit.com/2026/08/28/set-up-a-vpn-on-your-raspberry-pi/",
-      "ts": 1788002668
-    },
-    {
-      "link": "https://blog.adafruit.com/2026/08/28/observe-the-moon-with-nasa-september-19-2026/",
-      "ts": 1788002711
-    },
-    {
-      "link": "https://hackaday.com/2026/08/30/woodstove-assistant-keeps-the-heat-on-safely/",
-      "ts": 1788084325
-    },
-    {
-      "link": "https://hackaday.com/2026/08/29/laser-your-way-to-smoother-fdm-3d-prints/",
-      "ts": 1788084350
-    },
-    {
-      "link": "https://hackaday.com/2026/08/29/fat-tire-brakes-get-wireless-upgrade/",
-      "ts": 1788084359
-    },
-    {
-      "link": "https://hackaday.com/2026/08/29/compact-pcb-vise-uses-up-that-leftover-filament/",
-      "ts": 1788084391
-    },
-    {
-      "link": "https://hackaday.com/2026/08/29/motorized-planer-height-adjustment-dials-in/",
-      "ts": 1788084412
-    },
-    {
-      "link": "https://hackaday.com/2026/08/29/same-as-it-ever-was/",
-      "ts": 1788084445
-    },
-    {
-      "link": "https://www.eevblog.com/2026/08/28/eevblog-1768-mailbag/",
-      "ts": 1788084455
-    },
-    {
-      "link": "https://www.eevblog.com/2026/08/20/eevblog-1767-harogic-pxn-90-9ghz-spectrum-analyser-teardown/",
-      "ts": 1788084481
-    },
-    {
-      "link": "https://www.eevblog.com/2026/08/20/eevblog-now-available-on-spotify/",
-      "ts": 1788084595
-    },
-    {
-      "link": "https://www.eevblog.com/2026/08/20/eevblog-1766-failed-rode-podmic-usb-teardown/",
-      "ts": 1788084604
-    },
-    {
-      "link": "https://www.eevblog.com/2026/08/20/eevblog-1765-this-19-esp32-makes-home-automation-easy/",
-      "ts": 1788084620
-    },
-    {
-      "link": "https://www.eevblog.com/2026/08/03/eevblog-1763-meet-dylan/",
-      "ts": 1788084732
-    },
-    {
-      "link": "https://www.eevblog.com/2026/08/03/eevblog-1762-biohazard-teardown-logitech-keyboard/",
-      "ts": 1788084750
-    },
-    {
-      "link": "https://www.eevblog.com/2026/07/24/eevblog-1761-micsig-mho14-tablet-oscilloscope-teardown/",
-      "ts": 1788084772
+      "ts": 1788174481
     },
     {
       "link": "https://www.embedded.com/seco-introduces-smarc-module-for-industrial-edge-ai/",
-      "ts": 1788084790
+      "ts": 1788174507
     },
     {
       "link": "https://www.embedded.com/engineering-embedded-systems-for-aerospace-and-defense/",
-      "ts": 1788084814
+      "ts": 1788174532
     },
     {
       "link": "https://www.embedded.com/rain-alliance-launches-rfid-sensor-working-group/",
-      "ts": 1788084823
+      "ts": 1788174556
+    },
+    {
+      "link": "https://www.embedded.com/altera-expands-agilex-9-direct-rf-fpga-ecosystem-for-defense/",
+      "ts": 1788174603
+    },
+    {
+      "link": "https://www.embedded.com/nvidia-unveils-jetson-orin-nano-2-for-robotics-and-edge-ai/",
+      "ts": 1788174636
+    },
+    {
+      "link": "https://www.embedded.com/why-sensor-fusion-matters-for-drone-navigation-and-detection/",
+      "ts": 1788174649
+    },
+    {
+      "link": "https://www.embedded.com/completing-the-audit-trail-why-embedded-teams-need-runtime-observability/",
+      "ts": 1788174836
+    },
+    {
+      "link": "https://www.eejournal.com/industry_news/omc-introduces-new-high-performance-laboratory-grade-polish-finish-for-its-industrial-fibre-optic-cables/",
+      "ts": 1788174984
+    },
+    {
+      "link": "https://www.eejournal.com/industry_news/stl-takes-a-major-leap-towards-decarbonisation-enabling-eco-friendly-product-portfolio-by-transitioning-to-100-green-power/",
+      "ts": 1788175000
     }
   ],
   "sent_magazines": [
