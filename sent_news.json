@@ -67,6 +67,66 @@
     {
       "link": "https://www.eejournal.com/industry_news/stl-takes-a-major-leap-towards-decarbonisation-enabling-eco-friendly-product-portfolio-by-transitioning-to-100-green-power/",
       "ts": 1788175000
+    },
+    {
+      "link": "https://hackaday.com/2026/09/01/sliding-into-perfection-the-open-task-light/",
+      "ts": 1788255272
+    },
+    {
+      "link": "https://hackaday.com/2026/08/31/tricking-an-air-conditioner-into-cooling/",
+      "ts": 1788255298
+    },
+    {
+      "link": "https://hackaday.com/2026/08/31/fixing-an-expensive-amprobe-cable-tracer-with-mystery-fault/",
+      "ts": 1788255354
+    },
+    {
+      "link": "https://hackaday.com/2026/08/31/building-an-energy-harvesting-business-card/",
+      "ts": 1788255408
+    },
+    {
+      "link": "https://hackaday.com/2026/08/31/defeating-bacteria-in-hot-water-systems-with-a-heat-exchanger/",
+      "ts": 1788255465
+    },
+    {
+      "link": "https://www.embedded.com/sensibel-launches-84-dba-snr-optical-mems-microphone/",
+      "ts": 1788255483
+    },
+    {
+      "link": "https://www.embedded.com/building-an-upgrade-path-for-safety-critical-aerospace-computing/",
+      "ts": 1788255505
+    },
+    {
+      "link": "https://www.embedded.com/viavi-vertex-6-0-targets-6g-and-wi-fi-7-8-rf-testing/",
+      "ts": 1788255531
+    },
+    {
+      "link": "https://www.eejournal.com/industry_news/fujitsu-establishes-cyber-defense-lifecycle-strategy-for-ai-era/",
+      "ts": 1788255542
+    },
+    {
+      "link": "https://www.eejournal.com/industry_news/aetina-launches-megaedge-aip-rq87-2u-edge-ai-system-for-private-llms-ai-agents-and-intelligent-automation/",
+      "ts": 1788255646
+    },
+    {
+      "link": "https://www.eejournal.com/industry_news/renesas-establishes-physical-ai-robotics-lab-in-beijing-to-accelerate-next-generation-robotics-innovation/",
+      "ts": 1788255670
+    },
+    {
+      "link": "https://www.eejournal.com/industry_news/air-partners-with-elmo-motion-control-to-enhance-uncrewed-cargo-aircraft-platform/",
+      "ts": 1788255683
+    },
+    {
+      "link": "https://www.eejournal.com/industry_news/fsp-launches-next-gen-3200w-crps-power-solutions-to-fully-power-ai-edge-and-next-generation-data-centers/",
+      "ts": 1788255695
+    },
+    {
+      "link": "https://www.eejournal.com/fish_fry/from-lab-to-battlefield-navigating-hardware-trls-and-the-edge-in-defense/",
+      "ts": 1788255707
+    },
+    {
+      "link": "https://blog.adafruit.com/2026/08/31/an-nfc-energy-harvesting-pcb-business-card-with-a-microcontroller/",
+      "ts": 1788255737
     }
   ],
   "sent_magazines": [
@@ -80,6 +140,7 @@
     "SMT007|August 2026",
     "I-Connect007|August 2026",
     "PCB007|August 2026",
-    "Design007|August 2026"
+    "Design007|August 2026",
+    "SMT007|September 2026"
   ]
 }
