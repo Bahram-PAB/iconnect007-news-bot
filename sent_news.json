@@ -1,74 +1,6 @@
 {
   "sent_news": [
     {
-      "link": "https://hackaday.com/2026/08/31/digital-film-for-your-pi-camera/",
-      "ts": 1788174343
-    },
-    {
-      "link": "https://hackaday.com/2026/08/31/a-flip-disc-display-that-does-it-slow-and-steady/",
-      "ts": 1788174353
-    },
-    {
-      "link": "https://hackaday.com/2026/08/30/making-a-robot-to-serve-some-mean-badminton-shuttlecocks/",
-      "ts": 1788174364
-    },
-    {
-      "link": "https://hackaday.com/2026/08/30/get-your-monitor-transmitting-vhf-with-a-browser-tool/",
-      "ts": 1788174385
-    },
-    {
-      "link": "https://hackaday.com/2026/08/30/hackaday-links-august-30-2026/",
-      "ts": 1788174399
-    },
-    {
-      "link": "https://hackaday.com/2026/08/30/dissecting-a-lethal-universal-travel-adapter/",
-      "ts": 1788174413
-    },
-    {
-      "link": "https://hackaday.com/2026/08/30/llm-moats-quickly-evaporating/",
-      "ts": 1788174460
-    },
-    {
-      "link": "https://www.embedded.com/embedded-systems-runtime-observability-sensor-fusion-for-drones-embedded-design-for-mil-aero-embedded-week-insights/",
-      "ts": 1788174481
-    },
-    {
-      "link": "https://www.embedded.com/seco-introduces-smarc-module-for-industrial-edge-ai/",
-      "ts": 1788174507
-    },
-    {
-      "link": "https://www.embedded.com/engineering-embedded-systems-for-aerospace-and-defense/",
-      "ts": 1788174532
-    },
-    {
-      "link": "https://www.embedded.com/rain-alliance-launches-rfid-sensor-working-group/",
-      "ts": 1788174556
-    },
-    {
-      "link": "https://www.embedded.com/altera-expands-agilex-9-direct-rf-fpga-ecosystem-for-defense/",
-      "ts": 1788174603
-    },
-    {
-      "link": "https://www.embedded.com/nvidia-unveils-jetson-orin-nano-2-for-robotics-and-edge-ai/",
-      "ts": 1788174636
-    },
-    {
-      "link": "https://www.embedded.com/why-sensor-fusion-matters-for-drone-navigation-and-detection/",
-      "ts": 1788174649
-    },
-    {
-      "link": "https://www.embedded.com/completing-the-audit-trail-why-embedded-teams-need-runtime-observability/",
-      "ts": 1788174836
-    },
-    {
-      "link": "https://www.eejournal.com/industry_news/omc-introduces-new-high-performance-laboratory-grade-polish-finish-for-its-industrial-fibre-optic-cables/",
-      "ts": 1788174984
-    },
-    {
-      "link": "https://www.eejournal.com/industry_news/stl-takes-a-major-leap-towards-decarbonisation-enabling-eco-friendly-product-portfolio-by-transitioning-to-100-green-power/",
-      "ts": 1788175000
-    },
-    {
       "link": "https://hackaday.com/2026/09/01/sliding-into-perfection-the-open-task-light/",
       "ts": 1788255272
     },
@@ -127,6 +59,70 @@
     {
       "link": "https://blog.adafruit.com/2026/08/31/an-nfc-energy-harvesting-pcb-business-card-with-a-microcontroller/",
       "ts": 1788255737
+    },
+    {
+      "link": "https://hackaday.com/2026/09/02/creating-the-greenest-possible-clothing-with-living-fungi/",
+      "ts": 1788339549
+    },
+    {
+      "link": "https://hackaday.com/2026/09/01/a-defrag-simulator-in-your-browser/",
+      "ts": 1788339569
+    },
+    {
+      "link": "https://hackaday.com/2026/09/01/haiku-os-releases-beta-6/",
+      "ts": 1788339600
+    },
+    {
+      "link": "https://hackaday.com/2026/09/01/how-gold-plastic-syndrome-is-killing-toys-and-game-consoles/",
+      "ts": 1788339646
+    },
+    {
+      "link": "https://hackaday.com/2026/09/01/reactive-heat-and-wind-come-to-vr-thanks-to-smart-plugs/",
+      "ts": 1788339664
+    },
+    {
+      "link": "https://hackaday.com/2026/09/01/hackaday-europe-2026-playstation-4-to-psychometer/",
+      "ts": 1788339680
+    },
+    {
+      "link": "https://www.embedded.com/iar-adds-native-linux-support-to-cross-platform-embedded-ide/",
+      "ts": 1788339692
+    },
+    {
+      "link": "https://www.embedded.com/achronix-adds-jesd204c-ip-core-for-speedster7t-fpgas/",
+      "ts": 1788339704
+    },
+    {
+      "link": "https://www.embedded.com/embedded-systems-runtime-observability-sensor-fusion-for-drones-embedded-design-for-mil-aero-embedded-week-insights/",
+      "ts": 1788339728
+    },
+    {
+      "link": "https://www.embedded.com/seco-introduces-smarc-module-for-industrial-edge-ai/",
+      "ts": 1788339741
+    },
+    {
+      "link": "https://www.embedded.com/engineering-embedded-systems-for-aerospace-and-defense/",
+      "ts": 1788339766
+    },
+    {
+      "link": "https://www.embedded.com/rain-alliance-launches-rfid-sensor-working-group/",
+      "ts": 1788339799
+    },
+    {
+      "link": "https://www.embedded.com/altera-expands-agilex-9-direct-rf-fpga-ecosystem-for-defense/",
+      "ts": 1788339820
+    },
+    {
+      "link": "https://www.eejournal.com/industry_news/syslogic-announces-new-ai-enabled-embedded-computers/",
+      "ts": 1788339874
+    },
+    {
+      "link": "https://www.eejournal.com/industry_news/omc-introduces-new-high-performance-laboratory-grade-polish-finish-for-its-industrial-fibre-optic-cables/",
+      "ts": 1788339890
+    },
+    {
+      "link": "https://www.eejournal.com/industry_news/infineon-supplies-silicon-carbide-technology-to-fox-ess-enhancing-efficiency-of-residential-energy-storage-systems/",
+      "ts": 1788339940
     }
   ],
   "sent_magazines": [
