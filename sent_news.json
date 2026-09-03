@@ -1,128 +1,56 @@
 {
   "sent_news": [
     {
-      "link": "https://hackaday.com/2026/09/01/sliding-into-perfection-the-open-task-light/",
-      "ts": 1788255272
+      "link": "https://hackaday.com/2026/09/03/miniaturized-working-replica-of-vintage-leslie-speaker/",
+      "ts": 1788426474
     },
     {
-      "link": "https://hackaday.com/2026/08/31/tricking-an-air-conditioner-into-cooling/",
-      "ts": 1788255298
+      "link": "https://hackaday.com/2026/09/02/__trashed-8/",
+      "ts": 1788426492
     },
     {
-      "link": "https://hackaday.com/2026/08/31/fixing-an-expensive-amprobe-cable-tracer-with-mystery-fault/",
-      "ts": 1788255354
+      "link": "https://hackaday.com/2026/09/02/harvesting-namib-desert-fog-with-high-voltage/",
+      "ts": 1788426527
     },
     {
-      "link": "https://hackaday.com/2026/08/31/building-an-energy-harvesting-business-card/",
-      "ts": 1788255408
+      "link": "https://hackaday.com/2026/09/02/floss-weekly-episode-880-the-two-wolves/",
+      "ts": 1788426566
     },
     {
-      "link": "https://hackaday.com/2026/08/31/defeating-bacteria-in-hot-water-systems-with-a-heat-exchanger/",
-      "ts": 1788255465
+      "link": "https://www.embedded.com/nxp-mcx-a5-mcus-bring-10base-t1s-ethernet-to-industrial-edge-nodes/",
+      "ts": 1788426588
     },
     {
-      "link": "https://www.embedded.com/sensibel-launches-84-dba-snr-optical-mems-microphone/",
-      "ts": 1788255483
-    },
-    {
-      "link": "https://www.embedded.com/building-an-upgrade-path-for-safety-critical-aerospace-computing/",
-      "ts": 1788255505
-    },
-    {
-      "link": "https://www.embedded.com/viavi-vertex-6-0-targets-6g-and-wi-fi-7-8-rf-testing/",
-      "ts": 1788255531
-    },
-    {
-      "link": "https://www.eejournal.com/industry_news/fujitsu-establishes-cyber-defense-lifecycle-strategy-for-ai-era/",
-      "ts": 1788255542
-    },
-    {
-      "link": "https://www.eejournal.com/industry_news/aetina-launches-megaedge-aip-rq87-2u-edge-ai-system-for-private-llms-ai-agents-and-intelligent-automation/",
-      "ts": 1788255646
-    },
-    {
-      "link": "https://www.eejournal.com/industry_news/renesas-establishes-physical-ai-robotics-lab-in-beijing-to-accelerate-next-generation-robotics-innovation/",
-      "ts": 1788255670
-    },
-    {
-      "link": "https://www.eejournal.com/industry_news/air-partners-with-elmo-motion-control-to-enhance-uncrewed-cargo-aircraft-platform/",
-      "ts": 1788255683
-    },
-    {
-      "link": "https://www.eejournal.com/industry_news/fsp-launches-next-gen-3200w-crps-power-solutions-to-fully-power-ai-edge-and-next-generation-data-centers/",
-      "ts": 1788255695
-    },
-    {
-      "link": "https://www.eejournal.com/fish_fry/from-lab-to-battlefield-navigating-hardware-trls-and-the-edge-in-defense/",
-      "ts": 1788255707
-    },
-    {
-      "link": "https://blog.adafruit.com/2026/08/31/an-nfc-energy-harvesting-pcb-business-card-with-a-microcontroller/",
-      "ts": 1788255737
-    },
-    {
-      "link": "https://hackaday.com/2026/09/02/creating-the-greenest-possible-clothing-with-living-fungi/",
-      "ts": 1788339549
-    },
-    {
-      "link": "https://hackaday.com/2026/09/01/a-defrag-simulator-in-your-browser/",
-      "ts": 1788339569
-    },
-    {
-      "link": "https://hackaday.com/2026/09/01/haiku-os-releases-beta-6/",
-      "ts": 1788339600
-    },
-    {
-      "link": "https://hackaday.com/2026/09/01/how-gold-plastic-syndrome-is-killing-toys-and-game-consoles/",
-      "ts": 1788339646
-    },
-    {
-      "link": "https://hackaday.com/2026/09/01/reactive-heat-and-wind-come-to-vr-thanks-to-smart-plugs/",
-      "ts": 1788339664
-    },
-    {
-      "link": "https://hackaday.com/2026/09/01/hackaday-europe-2026-playstation-4-to-psychometer/",
-      "ts": 1788339680
+      "link": "https://www.embedded.com/unlocking-autonomy-in-military-drones-goes-beyond-swap-c/",
+      "ts": 1788426613
     },
     {
       "link": "https://www.embedded.com/iar-adds-native-linux-support-to-cross-platform-embedded-ide/",
-      "ts": 1788339692
+      "ts": 1788426629
     },
     {
-      "link": "https://www.embedded.com/achronix-adds-jesd204c-ip-core-for-speedster7t-fpgas/",
-      "ts": 1788339704
-    },
-    {
-      "link": "https://www.embedded.com/embedded-systems-runtime-observability-sensor-fusion-for-drones-embedded-design-for-mil-aero-embedded-week-insights/",
-      "ts": 1788339728
+      "link": "https://www.embedded.com/building-an-upgrade-path-for-safety-critical-aerospace-computing/",
+      "ts": 1788426677
     },
     {
       "link": "https://www.embedded.com/seco-introduces-smarc-module-for-industrial-edge-ai/",
-      "ts": 1788339741
+      "ts": 1788426753
     },
     {
       "link": "https://www.embedded.com/engineering-embedded-systems-for-aerospace-and-defense/",
-      "ts": 1788339766
+      "ts": 1788426767
     },
     {
-      "link": "https://www.embedded.com/rain-alliance-launches-rfid-sensor-working-group/",
-      "ts": 1788339799
-    },
-    {
-      "link": "https://www.embedded.com/altera-expands-agilex-9-direct-rf-fpga-ecosystem-for-defense/",
-      "ts": 1788339820
+      "link": "https://www.eejournal.com/industry_news/fujitsu-establishes-cyber-defense-lifecycle-strategy-for-ai-era/",
+      "ts": 1788426819
     },
     {
       "link": "https://www.eejournal.com/industry_news/syslogic-announces-new-ai-enabled-embedded-computers/",
-      "ts": 1788339874
+      "ts": 1788426887
     },
     {
-      "link": "https://www.eejournal.com/industry_news/omc-introduces-new-high-performance-laboratory-grade-polish-finish-for-its-industrial-fibre-optic-cables/",
-      "ts": 1788339890
-    },
-    {
-      "link": "https://www.eejournal.com/industry_news/infineon-supplies-silicon-carbide-technology-to-fox-ess-enhancing-efficiency-of-residential-energy-storage-systems/",
-      "ts": 1788339940
+      "link": "https://www.eejournal.com/industry_news/aetina-launches-megaedge-aip-rq87-2u-edge-ai-system-for-private-llms-ai-agents-and-intelligent-automation/",
+      "ts": 1788426906
     }
   ],
   "sent_magazines": [
