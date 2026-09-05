@@ -1,58 +1,6 @@
 {
   "sent_news": [
     {
-      "link": "https://hackaday.com/2026/09/03/miniaturized-working-replica-of-vintage-leslie-speaker/",
-      "ts": 1788426474
-    },
-    {
-      "link": "https://hackaday.com/2026/09/02/__trashed-8/",
-      "ts": 1788426492
-    },
-    {
-      "link": "https://hackaday.com/2026/09/02/harvesting-namib-desert-fog-with-high-voltage/",
-      "ts": 1788426527
-    },
-    {
-      "link": "https://hackaday.com/2026/09/02/floss-weekly-episode-880-the-two-wolves/",
-      "ts": 1788426566
-    },
-    {
-      "link": "https://www.embedded.com/nxp-mcx-a5-mcus-bring-10base-t1s-ethernet-to-industrial-edge-nodes/",
-      "ts": 1788426588
-    },
-    {
-      "link": "https://www.embedded.com/unlocking-autonomy-in-military-drones-goes-beyond-swap-c/",
-      "ts": 1788426613
-    },
-    {
-      "link": "https://www.embedded.com/iar-adds-native-linux-support-to-cross-platform-embedded-ide/",
-      "ts": 1788426629
-    },
-    {
-      "link": "https://www.embedded.com/building-an-upgrade-path-for-safety-critical-aerospace-computing/",
-      "ts": 1788426677
-    },
-    {
-      "link": "https://www.embedded.com/seco-introduces-smarc-module-for-industrial-edge-ai/",
-      "ts": 1788426753
-    },
-    {
-      "link": "https://www.embedded.com/engineering-embedded-systems-for-aerospace-and-defense/",
-      "ts": 1788426767
-    },
-    {
-      "link": "https://www.eejournal.com/industry_news/fujitsu-establishes-cyber-defense-lifecycle-strategy-for-ai-era/",
-      "ts": 1788426819
-    },
-    {
-      "link": "https://www.eejournal.com/industry_news/syslogic-announces-new-ai-enabled-embedded-computers/",
-      "ts": 1788426887
-    },
-    {
-      "link": "https://www.eejournal.com/industry_news/aetina-launches-megaedge-aip-rq87-2u-edge-ai-system-for-private-llms-ai-agents-and-intelligent-automation/",
-      "ts": 1788426906
-    },
-    {
       "link": "https://hackaday.com/2026/09/04/the-birds-outside-drawn-for-you-automatically/",
       "ts": 1788512440
     },
@@ -119,6 +67,74 @@
     {
       "link": "https://www.eejournal.com/industry_news/kyocera-avx-releases-new-ultraminiature-0201-kgu-series-rf-mlccs/",
       "ts": 1788512804
+    },
+    {
+      "link": "https://hackaday.com/2026/09/05/free-your-rotary-telephone-from-its-wire/",
+      "ts": 1788597119
+    },
+    {
+      "link": "https://hackaday.com/2026/09/04/cosmac-elf-turns-50/",
+      "ts": 1788597136
+    },
+    {
+      "link": "https://hackaday.com/2026/09/04/parchment-paper-paired-with-3d-printed-grid-gives-a-nice-glow/",
+      "ts": 1788597148
+    },
+    {
+      "link": "https://hackaday.com/2026/09/04/fixing-an-expensive-seagate-lacie-hard-drive-array/",
+      "ts": 1788597161
+    },
+    {
+      "link": "https://hackaday.com/2026/09/04/making-a-pole-balance-itself-with-propellers/",
+      "ts": 1788597169
+    },
+    {
+      "link": "https://hackaday.com/2026/09/04/repairing-traces-on-a-delidded-pentium-iii-cpu-gone-wrong/",
+      "ts": 1788597177
+    },
+    {
+      "link": "https://hackaday.com/2026/09/04/hackaday-podcast-ep-385-3d-printers-with-lasers-wicked-ram-prices-and-reverse-polish-notation/",
+      "ts": 1788597190
+    },
+    {
+      "link": "https://www.embedded.com/nxp-mcx-a5-mcus-edge-ai-for-military-drone-autonomy-modular-computing-for-long-lifecycle-aerospace-platforms-embedded-week-insights/",
+      "ts": 1788597245
+    },
+    {
+      "link": "https://www.embedded.com/everspin-teledyne-hirel-partner-on-mission-critical-mram/",
+      "ts": 1788597256
+    },
+    {
+      "link": "https://www.embedded.com/unlocking-autonomy-in-military-drones-goes-beyond-swap-c/",
+      "ts": 1788597275
+    },
+    {
+      "link": "https://www.embedded.com/achronix-adds-jesd204c-ip-core-for-speedster7t-fpgas/",
+      "ts": 1788597295
+    },
+    {
+      "link": "https://www.eejournal.com/fish_fry/bio-inspired-ai-how-the-biological-computing-co-is-using-living-neurons-to-supercharge-generative-models/",
+      "ts": 1788597355
+    },
+    {
+      "link": "https://www.eejournal.com/industry_news/fully-integrated-baseplate-cooled-320w-full-brick-ac-dc-power-supplies-for-sealed-space-constrained-systems/",
+      "ts": 1788597374
+    },
+    {
+      "link": "https://www.eejournal.com/industry_news/chronova-corp-comes-out-of-stealth-announces-acquisition-of-intel-precision-timing-project-2/",
+      "ts": 1788597382
+    },
+    {
+      "link": "https://blog.adafruit.com/2026/09/04/halloween-costume-detector-raspberry-pi/",
+      "ts": 1788597426
+    },
+    {
+      "link": "https://blog.adafruit.com/2026/09/04/shipping-alert-rosh-hashanah-friday-september-11-2026/",
+      "ts": 1788597454
+    },
+    {
+      "link": "https://blog.adafruit.com/2026/09/04/semi-permanent-e-paper-camera-with-digital-film-piday-raspberrypi/",
+      "ts": 1788597472
     }
   ],
   "sent_magazines": [
