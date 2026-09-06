@@ -1,140 +1,72 @@
 {
   "sent_news": [
     {
-      "link": "https://hackaday.com/2026/09/04/the-birds-outside-drawn-for-you-automatically/",
-      "ts": 1788512440
+      "link": "https://hackaday.com/2026/09/06/wordstar-lives-again-and-again/",
+      "ts": 1788684563
     },
     {
-      "link": "https://hackaday.com/2026/09/03/tube-launch-boosts-rockets-performance/",
-      "ts": 1788512461
+      "link": "https://hackaday.com/2026/09/05/theres-whole-computer-inside-this-mouse/",
+      "ts": 1788684571
     },
     {
-      "link": "https://hackaday.com/2026/09/03/corners-lifting-on-3d-prints-guide-gives-prevention-tips/",
-      "ts": 1788512479
+      "link": "https://hackaday.com/2026/09/05/can-ai-now-design-pcbs-that-just-work/",
+      "ts": 1788684578
     },
     {
-      "link": "https://hackaday.com/2026/09/03/how-to-avoid-getting-arc-flashed/",
-      "ts": 1788512540
+      "link": "https://hackaday.com/2026/09/05/running-apple-software-on-a-commodore-64-silently/",
+      "ts": 1788684592
     },
     {
-      "link": "https://hackaday.com/2026/09/03/a-split-keyboard-designed-for-human-hands/",
-      "ts": 1788512552
+      "link": "https://hackaday.com/2026/09/05/pixel-watch-5-demonstrates-good-repairability/",
+      "ts": 1788684614
     },
     {
-      "link": "https://hackaday.com/2026/09/03/exploring-the-downsides-of-cooling-roof-paint/",
-      "ts": 1788512580
+      "link": "https://hackaday.com/2026/09/05/voicebox-fx-is-a-blueprint-for-circuitpython-i2s-audio/",
+      "ts": 1788684625
     },
     {
-      "link": "https://hackaday.com/2026/09/03/hackaday-europe-2026-fluid-kernels-and-optimizing-c-for-mcus/",
-      "ts": 1788512591
+      "link": "https://hackaday.com/2026/09/05/if-at-first-you-dont-succeed/",
+      "ts": 1788684637
     },
     {
-      "link": "https://www.embedded.com/somdevices-celus-bring-%ce%bcsmarc-modules-to-design-platform/",
-      "ts": 1788512607
-    },
-    {
-      "link": "https://www.embedded.com/sensibel-launches-84-dba-snr-optical-mems-microphone/",
-      "ts": 1788512651
-    },
-    {
-      "link": "https://www.embedded.com/embedded-systems-runtime-observability-sensor-fusion-for-drones-embedded-design-for-mil-aero-embedded-week-insights/",
-      "ts": 1788512659
-    },
-    {
-      "link": "https://www.eejournal.com/industry_news/push-long-haul-network-reach-to-2400km-with-new-prolabs-coherent-transceivers/",
-      "ts": 1788512678
-    },
-    {
-      "link": "https://www.eejournal.com/industry_news/sensata-technologies-launches-r290-pressure-temperature-sensor-to-enable-adoption-of-low-gwp-and-pfas-free-refrigerants-in-ev-thermal-management-systems/",
-      "ts": 1788512729
-    },
-    {
-      "link": "https://www.eejournal.com/industry_news/seco-launches-industrial-hmi-and-sbc-powered-by-qualcomm-dragonwing-iq-2390/",
-      "ts": 1788512750
-    },
-    {
-      "link": "https://www.eejournal.com/industry_news/hirose-develops-high-speed-automotive-ethernet-connector-for-compact-applications/",
-      "ts": 1788512777
-    },
-    {
-      "link": "https://www.eejournal.com/industry_news/mouser-releases-new-qorvo-ebook-on-rf-solutions-for-drones-satcom-and-iiot-next-generation-markets/",
-      "ts": 1788512786
-    },
-    {
-      "link": "https://www.eejournal.com/article/are-you-conversing-with-a-human-or-an-ai/",
-      "ts": 1788512793
-    },
-    {
-      "link": "https://www.eejournal.com/industry_news/kyocera-avx-releases-new-ultraminiature-0201-kgu-series-rf-mlccs/",
-      "ts": 1788512804
-    },
-    {
-      "link": "https://hackaday.com/2026/09/05/free-your-rotary-telephone-from-its-wire/",
-      "ts": 1788597119
-    },
-    {
-      "link": "https://hackaday.com/2026/09/04/cosmac-elf-turns-50/",
-      "ts": 1788597136
-    },
-    {
-      "link": "https://hackaday.com/2026/09/04/parchment-paper-paired-with-3d-printed-grid-gives-a-nice-glow/",
-      "ts": 1788597148
-    },
-    {
-      "link": "https://hackaday.com/2026/09/04/fixing-an-expensive-seagate-lacie-hard-drive-array/",
-      "ts": 1788597161
-    },
-    {
-      "link": "https://hackaday.com/2026/09/04/making-a-pole-balance-itself-with-propellers/",
-      "ts": 1788597169
-    },
-    {
-      "link": "https://hackaday.com/2026/09/04/repairing-traces-on-a-delidded-pentium-iii-cpu-gone-wrong/",
-      "ts": 1788597177
-    },
-    {
-      "link": "https://hackaday.com/2026/09/04/hackaday-podcast-ep-385-3d-printers-with-lasers-wicked-ram-prices-and-reverse-polish-notation/",
-      "ts": 1788597190
+      "link": "https://www.embedded.com/microchip-marelli-target-software-defined-vehicle-display-systems/",
+      "ts": 1788684652
     },
     {
       "link": "https://www.embedded.com/nxp-mcx-a5-mcus-edge-ai-for-military-drone-autonomy-modular-computing-for-long-lifecycle-aerospace-platforms-embedded-week-insights/",
-      "ts": 1788597245
+      "ts": 1788684661
     },
     {
       "link": "https://www.embedded.com/everspin-teledyne-hirel-partner-on-mission-critical-mram/",
-      "ts": 1788597256
+      "ts": 1788684676
     },
     {
-      "link": "https://www.embedded.com/unlocking-autonomy-in-military-drones-goes-beyond-swap-c/",
-      "ts": 1788597275
+      "link": "https://www.embedded.com/somdevices-celus-bring-%ce%bcsmarc-modules-to-design-platform/",
+      "ts": 1788684684
+    },
+    {
+      "link": "https://www.embedded.com/nxp-mcx-a5-mcus-bring-10base-t1s-ethernet-to-industrial-edge-nodes/",
+      "ts": 1788684696
+    },
+    {
+      "link": "https://www.embedded.com/iar-adds-native-linux-support-to-cross-platform-embedded-ide/",
+      "ts": 1788684738
     },
     {
       "link": "https://www.embedded.com/achronix-adds-jesd204c-ip-core-for-speedster7t-fpgas/",
-      "ts": 1788597295
+      "ts": 1788684758
+    },
+    {
+      "link": "https://www.embedded.com/building-an-upgrade-path-for-safety-critical-aerospace-computing/",
+      "ts": 1788684793
     },
     {
       "link": "https://www.eejournal.com/fish_fry/bio-inspired-ai-how-the-biological-computing-co-is-using-living-neurons-to-supercharge-generative-models/",
-      "ts": 1788597355
-    },
-    {
-      "link": "https://www.eejournal.com/industry_news/fully-integrated-baseplate-cooled-320w-full-brick-ac-dc-power-supplies-for-sealed-space-constrained-systems/",
-      "ts": 1788597374
+      "ts": 1788684815
     },
     {
       "link": "https://www.eejournal.com/industry_news/chronova-corp-comes-out-of-stealth-announces-acquisition-of-intel-precision-timing-project-2/",
-      "ts": 1788597382
-    },
-    {
-      "link": "https://blog.adafruit.com/2026/09/04/halloween-costume-detector-raspberry-pi/",
-      "ts": 1788597426
-    },
-    {
-      "link": "https://blog.adafruit.com/2026/09/04/shipping-alert-rosh-hashanah-friday-september-11-2026/",
-      "ts": 1788597454
-    },
-    {
-      "link": "https://blog.adafruit.com/2026/09/04/semi-permanent-e-paper-camera-with-digital-film-piday-raspberrypi/",
-      "ts": 1788597472
+      "ts": 1788684853
     }
   ],
   "sent_magazines": [
