@@ -1,72 +1,68 @@
 {
   "sent_news": [
     {
-      "link": "https://hackaday.com/2026/09/06/wordstar-lives-again-and-again/",
-      "ts": 1788684563
+      "link": "https://hackaday.com/2026/09/07/comparing-petg-and-pctg-filaments/",
+      "ts": 1788773871
     },
     {
-      "link": "https://hackaday.com/2026/09/05/theres-whole-computer-inside-this-mouse/",
-      "ts": 1788684571
+      "link": "https://hackaday.com/2026/09/06/nes-radar-tracks-flights-at-9600-baud/",
+      "ts": 1788773932
     },
     {
-      "link": "https://hackaday.com/2026/09/05/can-ai-now-design-pcbs-that-just-work/",
-      "ts": 1788684578
+      "link": "https://hackaday.com/2026/09/06/how-charged-water-drops-induce-corrosion/",
+      "ts": 1788773939
     },
     {
-      "link": "https://hackaday.com/2026/09/05/running-apple-software-on-a-commodore-64-silently/",
-      "ts": 1788684592
+      "link": "https://hackaday.com/2026/09/06/hackaday-links-september-6-2026/",
+      "ts": 1788773951
     },
     {
-      "link": "https://hackaday.com/2026/09/05/pixel-watch-5-demonstrates-good-repairability/",
-      "ts": 1788684614
+      "link": "https://hackaday.com/2026/09/06/saturns-south-pole-is-apparently-decagon-shaped/",
+      "ts": 1788773969
     },
     {
-      "link": "https://hackaday.com/2026/09/05/voicebox-fx-is-a-blueprint-for-circuitpython-i2s-audio/",
-      "ts": 1788684625
+      "link": "https://hackaday.com/2026/09/06/is-this-the-year-of-the-linux-television/",
+      "ts": 1788773977
     },
     {
-      "link": "https://hackaday.com/2026/09/05/if-at-first-you-dont-succeed/",
-      "ts": 1788684637
-    },
-    {
-      "link": "https://www.embedded.com/microchip-marelli-target-software-defined-vehicle-display-systems/",
-      "ts": 1788684652
+      "link": "https://hackaday.com/2026/09/06/this-clavichord-is-a-well-tempered-project/",
+      "ts": 1788773991
     },
     {
       "link": "https://www.embedded.com/nxp-mcx-a5-mcus-edge-ai-for-military-drone-autonomy-modular-computing-for-long-lifecycle-aerospace-platforms-embedded-week-insights/",
-      "ts": 1788684661
+      "ts": 1788774065
     },
     {
       "link": "https://www.embedded.com/everspin-teledyne-hirel-partner-on-mission-critical-mram/",
-      "ts": 1788684676
+      "ts": 1788774073
     },
     {
       "link": "https://www.embedded.com/somdevices-celus-bring-%ce%bcsmarc-modules-to-design-platform/",
-      "ts": 1788684684
+      "ts": 1788774095
     },
     {
       "link": "https://www.embedded.com/nxp-mcx-a5-mcus-bring-10base-t1s-ethernet-to-industrial-edge-nodes/",
-      "ts": 1788684696
+      "ts": 1788774109
     },
     {
-      "link": "https://www.embedded.com/iar-adds-native-linux-support-to-cross-platform-embedded-ide/",
-      "ts": 1788684738
+      "link": "https://www.embedded.com/unlocking-autonomy-in-military-drones-goes-beyond-swap-c/",
+      "ts": 1788774140
     },
     {
       "link": "https://www.embedded.com/achronix-adds-jesd204c-ip-core-for-speedster7t-fpgas/",
-      "ts": 1788684758
+      "ts": 1788774198
+    },
+    {
+      "link": "https://www.embedded.com/sensibel-launches-84-dba-snr-optical-mems-microphone/",
+      "ts": 1788774217
     },
     {
       "link": "https://www.embedded.com/building-an-upgrade-path-for-safety-critical-aerospace-computing/",
-      "ts": 1788684793
-    },
-    {
-      "link": "https://www.eejournal.com/fish_fry/bio-inspired-ai-how-the-biological-computing-co-is-using-living-neurons-to-supercharge-generative-models/",
-      "ts": 1788684815
+      "ts": 1788774237
     },
     {
       "link": "https://www.eejournal.com/industry_news/chronova-corp-comes-out-of-stealth-announces-acquisition-of-intel-precision-timing-project-2/",
-      "ts": 1788684853
+      "ts": 1788774350
     }
   ],
   "sent_magazines": [
