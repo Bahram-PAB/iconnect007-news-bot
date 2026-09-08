@@ -63,6 +63,58 @@
     {
       "link": "https://www.eejournal.com/industry_news/chronova-corp-comes-out-of-stealth-announces-acquisition-of-intel-precision-timing-project-2/",
       "ts": 1788774350
+    },
+    {
+      "link": "https://hackaday.com/2026/09/08/old-ipad-keyboard-makes-for-a-modern-netbook/",
+      "ts": 1788858126
+    },
+    {
+      "link": "https://hackaday.com/2026/09/07/esp32-p4-powers-video-alarm-clock/",
+      "ts": 1788858179
+    },
+    {
+      "link": "https://hackaday.com/2026/09/07/a-vacuum-tube-computer-for-the-home/",
+      "ts": 1788858193
+    },
+    {
+      "link": "https://hackaday.com/2026/09/07/the-helicopter-with-radioactive-blades/",
+      "ts": 1788858238
+    },
+    {
+      "link": "https://www.eevblog.com/2026/09/08/eevblog-1770-rigol-rsa800-real-time-spectrum-analyser-teardown-reverse-engineering/",
+      "ts": 1788858354
+    },
+    {
+      "link": "https://www.eevblog.com/2026/08/28/eevblog-1768-mailbag/",
+      "ts": 1788858371
+    },
+    {
+      "link": "https://www.eevblog.com/2026/08/20/eevblog-1767-harogic-pxn-90-9ghz-spectrum-analyser-teardown/",
+      "ts": 1788858393
+    },
+    {
+      "link": "https://www.eevblog.com/2026/08/20/eevblab-143-huge-youtube-change-on-view-count/",
+      "ts": 1788858409
+    },
+    {
+      "link": "https://www.eevblog.com/2026/08/20/eevblog-now-available-on-spotify/",
+      "ts": 1788858432
+    },
+    {
+      "link": "https://www.eevblog.com/2026/08/20/eevblog-1766-failed-rode-podmic-usb-teardown/",
+      "ts": 1788858440
+    },
+    {
+      "link": "https://www.eevblog.com/2026/08/06/eevblog-1764-can-i-retire-now/",
+      "ts": 1788858515
+    },
+    {
+      "link": "https://www.eevblog.com/2026/08/03/eevblog-1763-meet-dylan/",
+      "ts": 1788858527
+    },
+    {
+      "link": "https://www.embedded.com/microchip-marelli-target-software-defined-vehicle-display-systems/",
+      "ts": 1788858551
     }
   ],
   "sent_magazines": [
