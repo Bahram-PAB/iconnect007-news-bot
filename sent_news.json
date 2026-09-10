@@ -1,38 +1,6 @@
 {
   "sent_news": [
     {
-      "link": "https://www.eevblog.com/2026/08/28/eevblog-1768-mailbag/",
-      "ts": 1788858371
-    },
-    {
-      "link": "https://www.eevblog.com/2026/08/20/eevblog-1767-harogic-pxn-90-9ghz-spectrum-analyser-teardown/",
-      "ts": 1788858393
-    },
-    {
-      "link": "https://www.eevblog.com/2026/08/20/eevblab-143-huge-youtube-change-on-view-count/",
-      "ts": 1788858409
-    },
-    {
-      "link": "https://www.eevblog.com/2026/08/20/eevblog-now-available-on-spotify/",
-      "ts": 1788858432
-    },
-    {
-      "link": "https://www.eevblog.com/2026/08/20/eevblog-1766-failed-rode-podmic-usb-teardown/",
-      "ts": 1788858440
-    },
-    {
-      "link": "https://www.eevblog.com/2026/08/06/eevblog-1764-can-i-retire-now/",
-      "ts": 1788858515
-    },
-    {
-      "link": "https://www.eevblog.com/2026/08/03/eevblog-1763-meet-dylan/",
-      "ts": 1788858527
-    },
-    {
-      "link": "https://www.embedded.com/microchip-marelli-target-software-defined-vehicle-display-systems/",
-      "ts": 1788858551
-    },
-    {
       "link": "https://hackaday.com/2026/09/09/sick-of-wayland-vs-xorg-how-about-gem/",
       "ts": 1788944915
     },
@@ -83,6 +51,54 @@
     {
       "link": "https://www.eejournal.com/article/welcome-to-the-materials-age-we-hope-youll-enjoy-your-stay/",
       "ts": 1788945390
+    },
+    {
+      "link": "https://hackaday.com/2026/09/10/if-its-electronic-paper-why-not-print-to-it/",
+      "ts": 1789031147
+    },
+    {
+      "link": "https://hackaday.com/2026/09/09/origami-sensors-that-you-can-wear/",
+      "ts": 1789031161
+    },
+    {
+      "link": "https://hackaday.com/2026/09/09/3d-printable-lenticular-indicators/",
+      "ts": 1789031179
+    },
+    {
+      "link": "https://hackaday.com/2026/09/09/local-llms-can-work-better-than-claude-at-least-for-some/",
+      "ts": 1789031188
+    },
+    {
+      "link": "https://hackaday.com/2026/09/09/reverse-engineering-the-philips-pm5139/",
+      "ts": 1789031196
+    },
+    {
+      "link": "https://hackaday.com/2026/09/09/floss-weekly-episode-881-eating-its-own-tail/",
+      "ts": 1789031207
+    },
+    {
+      "link": "https://hackaday.com/2026/09/09/its-gnu-radio-companion-but-in-the-browser/",
+      "ts": 1789031225
+    },
+    {
+      "link": "https://www.embedded.com/neura-robotics-and-seco-partner-to-scale-physical-ai/",
+      "ts": 1789031244
+    },
+    {
+      "link": "https://www.embedded.com/unlocking-autonomy-in-military-drones-goes-beyond-swap-c/",
+      "ts": 1789031300
+    },
+    {
+      "link": "https://www.eejournal.com/industry_news/fujitsu-develops-diamond-spin-quantum-computer-prototype/",
+      "ts": 1789031344
+    },
+    {
+      "link": "https://www.eejournal.com/industry_news/ik-multimedia-launches-tonex-board/",
+      "ts": 1789031361
+    },
+    {
+      "link": "https://www.eejournal.com/industry_news/ambarella-engages-capgemini-to-help-accelerate-enterprise-adoption-of-edge-and-physical-ai/",
+      "ts": 1789031526
     }
   ],
   "sent_magazines": [
