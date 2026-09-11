@@ -1,58 +1,6 @@
 {
   "sent_news": [
     {
-      "link": "https://hackaday.com/2026/09/09/sick-of-wayland-vs-xorg-how-about-gem/",
-      "ts": 1788944915
-    },
-    {
-      "link": "https://hackaday.com/2026/09/08/the-different-ways-to-look-at-negative-resistance/",
-      "ts": 1788944952
-    },
-    {
-      "link": "https://hackaday.com/2026/09/08/are-desktop-pc-abs-prints-outperformed-by-industrial-fdm-not-really/",
-      "ts": 1788944987
-    },
-    {
-      "link": "https://hackaday.com/2026/09/08/hackaday-europe-2026-outdoors-with-robots/",
-      "ts": 1788945085
-    },
-    {
-      "link": "https://www.eevblog.com/2026/09/08/eevblog-1770-rigol-rsa800-real-time-spectrum-analyser-teardown-reverse-engineering/",
-      "ts": 1788945124
-    },
-    {
-      "link": "https://www.eevblog.com/2026/09/08/eevblog-1769-who-needs-three-phases-repair/",
-      "ts": 1788945178
-    },
-    {
-      "link": "https://www.embedded.com/mission-critical-systems-mcus-vs-fpgas-vs-socs/",
-      "ts": 1788945191
-    },
-    {
-      "link": "https://www.embedded.com/everspin-teledyne-hirel-partner-on-mission-critical-mram/",
-      "ts": 1788945232
-    },
-    {
-      "link": "https://www.embedded.com/somdevices-celus-bring-%ce%bcsmarc-modules-to-design-platform/",
-      "ts": 1788945239
-    },
-    {
-      "link": "https://www.embedded.com/nxp-mcx-a5-mcus-bring-10base-t1s-ethernet-to-industrial-edge-nodes/",
-      "ts": 1788945261
-    },
-    {
-      "link": "https://www.embedded.com/iar-adds-native-linux-support-to-cross-platform-embedded-ide/",
-      "ts": 1788945332
-    },
-    {
-      "link": "https://www.embedded.com/sensibel-launches-84-dba-snr-optical-mems-microphone/",
-      "ts": 1788945376
-    },
-    {
-      "link": "https://www.eejournal.com/article/welcome-to-the-materials-age-we-hope-youll-enjoy-your-stay/",
-      "ts": 1788945390
-    },
-    {
       "link": "https://hackaday.com/2026/09/10/if-its-electronic-paper-why-not-print-to-it/",
       "ts": 1789031147
     },
@@ -99,6 +47,66 @@
     {
       "link": "https://www.eejournal.com/industry_news/ambarella-engages-capgemini-to-help-accelerate-enterprise-adoption-of-edge-and-physical-ai/",
       "ts": 1789031526
+    },
+    {
+      "link": "https://hackaday.com/2026/09/10/lara-croft-on-a-microcontroller/",
+      "ts": 1789117464
+    },
+    {
+      "link": "https://hackaday.com/2026/09/10/changing-nozzle-internal-geometry-to-increase-fdm-flowrate/",
+      "ts": 1789117479
+    },
+    {
+      "link": "https://hackaday.com/2026/09/10/little-droid-has-party-mode/",
+      "ts": 1789117505
+    },
+    {
+      "link": "https://hackaday.com/2026/09/10/3d-imaging-without-a-lens/",
+      "ts": 1789117529
+    },
+    {
+      "link": "https://hackaday.com/2026/09/10/custom-amoled-wearable-makes-great-icebreaker/",
+      "ts": 1789117541
+    },
+    {
+      "link": "https://www.embedded.com/alif-semiconductor-launches-49-startkits-for-edge-ai-mcus/",
+      "ts": 1789117577
+    },
+    {
+      "link": "https://www.embedded.com/chiplet-based-fpgas-optimize-performance-for-space-applications/",
+      "ts": 1789117603
+    },
+    {
+      "link": "https://www.embedded.com/mission-critical-systems-mcus-vs-fpgas-vs-socs/",
+      "ts": 1789117619
+    },
+    {
+      "link": "https://www.embedded.com/microchip-marelli-target-software-defined-vehicle-display-systems/",
+      "ts": 1789117630
+    },
+    {
+      "link": "https://www.embedded.com/everspin-teledyne-hirel-partner-on-mission-critical-mram/",
+      "ts": 1789117653
+    },
+    {
+      "link": "https://www.embedded.com/somdevices-celus-bring-%ce%bcsmarc-modules-to-design-platform/",
+      "ts": 1789117688
+    },
+    {
+      "link": "https://www.embedded.com/nxp-mcx-a5-mcus-bring-10base-t1s-ethernet-to-industrial-edge-nodes/",
+      "ts": 1789117706
+    },
+    {
+      "link": "https://www.eejournal.com/industry_news/tdk-launches-industry-leading-low-resistance-soft-termination-x7r-mlccs-with-10-%ce%bcf-100-v-in-the-3225-format-for-ai-servers-humanoids-and-xevs/",
+      "ts": 1789117735
+    },
+    {
+      "link": "https://www.eejournal.com/industry_news/stmicroelectronics-highly-integrated-power-factor-correction-controller-simplifies-continuous-conduction-mode-designs/",
+      "ts": 1789117743
+    },
+    {
+      "link": "https://www.eejournal.com/industry_news/segger-j-link-debug-probe-fully-validated-for-stmicroelectronics-stellarstudio/",
+      "ts": 1789117788
     }
   ],
   "sent_magazines": [
