@@ -8,9 +8,8 @@ logger = logging.getLogger(__name__)
 DB_FILE = 'sent_news.json'
 TELEGRAM_TOKEN = os.environ.get('TELEGRAM_TOKEN', '')
 TELEGRAM_CHAT_ID = os.environ.get('TELEGRAM_CHAT_ID', '')
-OPENROUTER_API_KEYS = [k.strip() for k in os.environ.get('OPENROUTER_API_KEY', '').split(',') if k.strip()]
-_api_key_idx = 0
-MODEL_NAME = 'openrouter/free'
+CUSTOM_API_KEY = os.environ.get('CUSTOM_API_KEY', '')
+MODEL_NAME = 'My-gemini'
 
 HEADERS = {'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36'}
 
@@ -128,57 +127,44 @@ def save_db(db):
 
 def translate_article(text, context='news'):
     """Translate news to Farsi using structured JSON output. Returns dict or {} on failure."""
-    global _api_key_idx
-    if not OPENROUTER_API_KEYS:
-        logger.warning('No API keys configured')
+    if not CUSTOM_API_KEY:
+        logger.warning('No API key configured')
         return {}
-    tried = 0
-    while tried < len(OPENROUTER_API_KEYS):
-        key = OPENROUTER_API_KEYS[_api_key_idx % len(OPENROUTER_API_KEYS)]
-        try:
-            resp = requests.post(
-                'https://openrouter.ai/api/v1/chat/completions',
-                headers={'Authorization': f'Bearer {key}', 'Content-Type': 'application/json'},
-                json={
-                    'model': MODEL_NAME,
-                    'messages': [
-                        {'role': 'system', 'content': SYSTEM_PROMPT},
-                        {'role': 'user', 'content': context + '\n\n' + text},
-                    ],
-                    'temperature': 0.3,
-                    'max_tokens': 2000,
-                },
-                timeout=60,
-            )
-            if resp.status_code == 429:
-                logger.warning('Key %d rate limited, rotating...', _api_key_idx)
-                _api_key_idx = (_api_key_idx + 1) % len(OPENROUTER_API_KEYS)
-                tried += 1
-                continue
-            resp.raise_for_status()
-            content = resp.json()['choices'][0]['message']['content'].strip()
-            if content.startswith('```'):
-                content = re.sub(r'^```(?:json)?\s*', '', content)
-                content = re.sub(r'\s*```$', '', content)
-            result = json.loads(content)
-            if 'title_fa' in result and 'summary_fa' in result:
-                result.setdefault('category_fa', context)
-                return result
-            logger.warning('Translation missing required fields')
+    try:
+        resp = requests.post(
+            'https://bahram.alwaysdata.net/v1/chat/completions',
+            headers={'Authorization': f'Bearer {CUSTOM_API_KEY}', 'Content-Type': 'application/json'},
+            json={
+                'model': MODEL_NAME,
+                'messages': [
+                    {'role': 'system', 'content': SYSTEM_PROMPT},
+                    {'role': 'user', 'content': context + '\n\n' + text},
+                ],
+                'temperature': 0.3,
+                'max_tokens': 2000,
+            },
+            timeout=60,
+        )
+        if resp.status_code == 429:
+            logger.warning('Rate limited')
             return {}
-        except json.JSONDecodeError as e:
-            logger.error('JSON parse error: %s', e)
-            return {}
-        except Exception as e:
-            err_str = str(e)
-            if '429' in err_str or 'rate' in err_str.lower():
-                logger.warning('Key %d rate limited, rotating...', _api_key_idx)
-                _api_key_idx = (_api_key_idx + 1) % len(OPENROUTER_API_KEYS)
-                tried += 1
-                continue
-            logger.error('Translation error: %s', e)
-            return {}
-    logger.error('All %d API keys exhausted', len(OPENROUTER_API_KEYS))
+        resp.raise_for_status()
+        content = resp.json()['choices'][0]['message']['content'].strip()
+        if content.startswith('```'):
+            content = re.sub(r'^```(?:json)?\s*', '', content)
+            content = re.sub(r'\s*```$', '', content)
+        result = json.loads(content)
+        if 'title_fa' in result and 'summary_fa' in result:
+            result.setdefault('category_fa', context)
+            return result
+        logger.warning('Translation missing required fields')
+        return {}
+    except json.JSONDecodeError as e:
+        logger.error('JSON parse error: %s', e)
+        return {}
+    except Exception as e:
+        logger.error('Translation error: %s', e)
+        return {}
     return {}
 
 
