@@ -142,7 +142,8 @@ def translate_article(text, context='news'):
                 ],
                 'temperature': 0.3,
                 'max_tokens': 2000,
-            },
+                'stream': False,
+                },
             timeout=60,
         )
         if resp.status_code == 429:
