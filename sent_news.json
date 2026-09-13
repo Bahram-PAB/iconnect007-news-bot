@@ -1,112 +1,84 @@
 {
   "sent_news": [
     {
-      "link": "https://hackaday.com/2026/09/10/if-its-electronic-paper-why-not-print-to-it/",
-      "ts": 1789031147
+      "link": "https://hackaday.com/2026/09/13/whip-cracking-machine-reliably-breaks-the-sound-barrier/",
+      "ts": 1789292519
     },
     {
-      "link": "https://hackaday.com/2026/09/09/origami-sensors-that-you-can-wear/",
-      "ts": 1789031161
+      "link": "https://hackaday.com/2026/09/12/spin-fv-1-emulator-simplifies-sound-pedal-development/",
+      "ts": 1789292533
     },
     {
-      "link": "https://hackaday.com/2026/09/09/3d-printable-lenticular-indicators/",
-      "ts": 1789031179
+      "link": "https://hackaday.com/2026/09/12/2026-retrocomputing-challenge-16-bit-homebrew-relay-computer/",
+      "ts": 1789292547
     },
     {
-      "link": "https://hackaday.com/2026/09/09/local-llms-can-work-better-than-claude-at-least-for-some/",
-      "ts": 1789031188
+      "link": "https://hackaday.com/2026/09/12/making-an-air-powered-circular-saw-with-lego/",
+      "ts": 1789292561
     },
     {
-      "link": "https://hackaday.com/2026/09/09/reverse-engineering-the-philips-pm5139/",
-      "ts": 1789031196
+      "link": "https://hackaday.com/2026/09/12/big-infinity-mirror-clock-invites-you-to-gaze-deeply/",
+      "ts": 1789292575
     },
     {
-      "link": "https://hackaday.com/2026/09/09/floss-weekly-episode-881-eating-its-own-tail/",
-      "ts": 1789031207
+      "link": "https://hackaday.com/2026/09/12/this-mac-is-open-source-hardware/",
+      "ts": 1789292587
     },
     {
-      "link": "https://hackaday.com/2026/09/09/its-gnu-radio-companion-but-in-the-browser/",
-      "ts": 1789031225
+      "link": "https://hackaday.com/2026/09/12/supercon-is-nigh/",
+      "ts": 1789292598
     },
     {
-      "link": "https://www.embedded.com/neura-robotics-and-seco-partner-to-scale-physical-ai/",
-      "ts": 1789031244
+      "link": "https://www.embedded.com/processors-and-chiplet-based-fpgas-for-mission-critical-systems-scalable-physical-ai-solutions-embedded-week-insights/",
+      "ts": 1789292611
     },
     {
-      "link": "https://www.embedded.com/unlocking-autonomy-in-military-drones-goes-beyond-swap-c/",
-      "ts": 1789031300
-    },
-    {
-      "link": "https://www.eejournal.com/industry_news/fujitsu-develops-diamond-spin-quantum-computer-prototype/",
-      "ts": 1789031344
-    },
-    {
-      "link": "https://www.eejournal.com/industry_news/ik-multimedia-launches-tonex-board/",
-      "ts": 1789031361
-    },
-    {
-      "link": "https://www.eejournal.com/industry_news/ambarella-engages-capgemini-to-help-accelerate-enterprise-adoption-of-edge-and-physical-ai/",
-      "ts": 1789031526
-    },
-    {
-      "link": "https://hackaday.com/2026/09/10/lara-croft-on-a-microcontroller/",
-      "ts": 1789117464
-    },
-    {
-      "link": "https://hackaday.com/2026/09/10/changing-nozzle-internal-geometry-to-increase-fdm-flowrate/",
-      "ts": 1789117479
-    },
-    {
-      "link": "https://hackaday.com/2026/09/10/little-droid-has-party-mode/",
-      "ts": 1789117505
-    },
-    {
-      "link": "https://hackaday.com/2026/09/10/3d-imaging-without-a-lens/",
-      "ts": 1789117529
-    },
-    {
-      "link": "https://hackaday.com/2026/09/10/custom-amoled-wearable-makes-great-icebreaker/",
-      "ts": 1789117541
+      "link": "https://www.embedded.com/renesas-launches-64-bit-mpus-for-hmi-and-iot-edge/",
+      "ts": 1789292626
     },
     {
       "link": "https://www.embedded.com/alif-semiconductor-launches-49-startkits-for-edge-ai-mcus/",
-      "ts": 1789117577
+      "ts": 1789292642
     },
     {
       "link": "https://www.embedded.com/chiplet-based-fpgas-optimize-performance-for-space-applications/",
-      "ts": 1789117603
+      "ts": 1789292657
+    },
+    {
+      "link": "https://www.embedded.com/morse-micro-introduces-wi-fi-halow-usb-network-adapters/",
+      "ts": 1789292671
+    },
+    {
+      "link": "https://www.embedded.com/neura-robotics-and-seco-partner-to-scale-physical-ai/",
+      "ts": 1789292685
     },
     {
       "link": "https://www.embedded.com/mission-critical-systems-mcus-vs-fpgas-vs-socs/",
-      "ts": 1789117619
+      "ts": 1789292698
     },
     {
       "link": "https://www.embedded.com/microchip-marelli-target-software-defined-vehicle-display-systems/",
-      "ts": 1789117630
+      "ts": 1789292711
+    },
+    {
+      "link": "https://www.embedded.com/nxp-mcx-a5-mcus-edge-ai-for-military-drone-autonomy-modular-computing-for-long-lifecycle-aerospace-platforms-embedded-week-insights/",
+      "ts": 1789292728
     },
     {
       "link": "https://www.embedded.com/everspin-teledyne-hirel-partner-on-mission-critical-mram/",
-      "ts": 1789117653
+      "ts": 1789292742
     },
     {
-      "link": "https://www.embedded.com/somdevices-celus-bring-%ce%bcsmarc-modules-to-design-platform/",
-      "ts": 1789117688
+      "link": "https://www.eejournal.com/industry_news/imec-demonstrates-the-extension-of-chemically-amplified-resists-for-high-na-euv-lithography/",
+      "ts": 1789292756
     },
     {
-      "link": "https://www.embedded.com/nxp-mcx-a5-mcus-bring-10base-t1s-ethernet-to-industrial-edge-nodes/",
-      "ts": 1789117706
+      "link": "https://www.eejournal.com/industry_news/new-infineon-optireg-tle9744qk-power-management-ic-integrates-power-and-safety-for-hybrid-and-electric-vehicle-traction-inverters/",
+      "ts": 1789292772
     },
     {
-      "link": "https://www.eejournal.com/industry_news/tdk-launches-industry-leading-low-resistance-soft-termination-x7r-mlccs-with-10-%ce%bcf-100-v-in-the-3225-format-for-ai-servers-humanoids-and-xevs/",
-      "ts": 1789117735
-    },
-    {
-      "link": "https://www.eejournal.com/industry_news/stmicroelectronics-highly-integrated-power-factor-correction-controller-simplifies-continuous-conduction-mode-designs/",
-      "ts": 1789117743
-    },
-    {
-      "link": "https://www.eejournal.com/industry_news/segger-j-link-debug-probe-fully-validated-for-stmicroelectronics-stellarstudio/",
-      "ts": 1789117788
+      "link": "https://www.eejournal.com/industry_news/zuken-launches-e3-series-2027-with-expanded-engineering-and-manufacturing-capabilities/",
+      "ts": 1789292789
     }
   ],
   "sent_magazines": [
