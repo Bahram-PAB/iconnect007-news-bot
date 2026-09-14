@@ -1,84 +1,84 @@
 {
   "sent_news": [
     {
-      "link": "https://hackaday.com/2026/09/13/whip-cracking-machine-reliably-breaks-the-sound-barrier/",
-      "ts": 1789292519
+      "link": "https://hackaday.com/2026/09/14/circuitpython-goes-turbo-with-precompiled-functions/",
+      "ts": 1789380360
     },
     {
-      "link": "https://hackaday.com/2026/09/12/spin-fv-1-emulator-simplifies-sound-pedal-development/",
-      "ts": 1789292533
+      "link": "https://hackaday.com/2026/09/13/dramatically-increasing-usable-closet-space/",
+      "ts": 1789380372
     },
     {
-      "link": "https://hackaday.com/2026/09/12/2026-retrocomputing-challenge-16-bit-homebrew-relay-computer/",
-      "ts": 1789292547
+      "link": "https://hackaday.com/2026/09/13/re-creating-nasas-heat-shield-problem/",
+      "ts": 1789380386
     },
     {
-      "link": "https://hackaday.com/2026/09/12/making-an-air-powered-circular-saw-with-lego/",
-      "ts": 1789292561
+      "link": "https://hackaday.com/2026/09/13/hackaday-links-september-13-2026/",
+      "ts": 1789380398
     },
     {
-      "link": "https://hackaday.com/2026/09/12/big-infinity-mirror-clock-invites-you-to-gaze-deeply/",
-      "ts": 1789292575
+      "link": "https://hackaday.com/2026/09/13/rusting-an-e-scooter-in-a-good-way/",
+      "ts": 1789380410
     },
     {
-      "link": "https://hackaday.com/2026/09/12/this-mac-is-open-source-hardware/",
-      "ts": 1789292587
+      "link": "https://hackaday.com/2026/09/13/a-386-pc-for-your-rp2350/",
+      "ts": 1789380423
     },
     {
-      "link": "https://hackaday.com/2026/09/12/supercon-is-nigh/",
-      "ts": 1789292598
+      "link": "https://hackaday.com/2026/09/13/analyzing-the-fscale-instruction-in-intels-8087-fpu/",
+      "ts": 1789380436
     },
     {
       "link": "https://www.embedded.com/processors-and-chiplet-based-fpgas-for-mission-critical-systems-scalable-physical-ai-solutions-embedded-week-insights/",
-      "ts": 1789292611
+      "ts": 1789380448
     },
     {
       "link": "https://www.embedded.com/renesas-launches-64-bit-mpus-for-hmi-and-iot-edge/",
-      "ts": 1789292626
+      "ts": 1789380461
     },
     {
       "link": "https://www.embedded.com/alif-semiconductor-launches-49-startkits-for-edge-ai-mcus/",
-      "ts": 1789292642
+      "ts": 1789380471
     },
     {
       "link": "https://www.embedded.com/chiplet-based-fpgas-optimize-performance-for-space-applications/",
-      "ts": 1789292657
+      "ts": 1789380486
     },
     {
       "link": "https://www.embedded.com/morse-micro-introduces-wi-fi-halow-usb-network-adapters/",
-      "ts": 1789292671
+      "ts": 1789380499
     },
     {
       "link": "https://www.embedded.com/neura-robotics-and-seco-partner-to-scale-physical-ai/",
-      "ts": 1789292685
+      "ts": 1789380513
     },
     {
       "link": "https://www.embedded.com/mission-critical-systems-mcus-vs-fpgas-vs-socs/",
-      "ts": 1789292698
+      "ts": 1789380525
     },
     {
       "link": "https://www.embedded.com/microchip-marelli-target-software-defined-vehicle-display-systems/",
-      "ts": 1789292711
+      "ts": 1789380538
     },
     {
       "link": "https://www.embedded.com/nxp-mcx-a5-mcus-edge-ai-for-military-drone-autonomy-modular-computing-for-long-lifecycle-aerospace-platforms-embedded-week-insights/",
-      "ts": 1789292728
+      "ts": 1789380550
     },
     {
       "link": "https://www.embedded.com/everspin-teledyne-hirel-partner-on-mission-critical-mram/",
-      "ts": 1789292742
+      "ts": 1789380563
     },
     {
       "link": "https://www.eejournal.com/industry_news/imec-demonstrates-the-extension-of-chemically-amplified-resists-for-high-na-euv-lithography/",
-      "ts": 1789292756
+      "ts": 1789380575
     },
     {
       "link": "https://www.eejournal.com/industry_news/new-infineon-optireg-tle9744qk-power-management-ic-integrates-power-and-safety-for-hybrid-and-electric-vehicle-traction-inverters/",
-      "ts": 1789292772
+      "ts": 1789380588
     },
     {
       "link": "https://www.eejournal.com/industry_news/zuken-launches-e3-series-2027-with-expanded-engineering-and-manufacturing-capabilities/",
-      "ts": 1789292789
+      "ts": 1789380602
     }
   ],
   "sent_magazines": [
