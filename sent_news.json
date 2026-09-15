@@ -79,6 +79,86 @@
     {
       "link": "https://www.eejournal.com/industry_news/zuken-launches-e3-series-2027-with-expanded-engineering-and-manufacturing-capabilities/",
       "ts": 1789380602
+    },
+    {
+      "link": "https://hackaday.com/2026/09/15/fixing-a-ubiquiti-16-port-poe-switch-with-an-extra-hole/",
+      "ts": 1789464905
+    },
+    {
+      "link": "https://hackaday.com/2026/09/14/an-open-heart-rate-monitor/",
+      "ts": 1789464939
+    },
+    {
+      "link": "https://hackaday.com/2026/09/14/writing-an-esp32-bluetooth-printer-driver-in-two-acts/",
+      "ts": 1789464956
+    },
+    {
+      "link": "https://hackaday.com/2026/09/14/how-high-voltage-current-transformers-monitor-the-grid/",
+      "ts": 1789464969
+    },
+    {
+      "link": "https://hackaday.com/2026/09/14/a-ups-for-your-pi-thats-a-little-different/",
+      "ts": 1789464981
+    },
+    {
+      "link": "https://hackaday.com/2026/09/14/pulse-a-new-vhdl-simulator/",
+      "ts": 1789464994
+    },
+    {
+      "link": "https://hackaday.com/2026/09/14/hackaday-europe-2026-space-oddities/",
+      "ts": 1789465008
+    },
+    {
+      "link": "https://www.eevblog.com/2026/09/15/eevblog-1772-opamp-exam-question-2-complex-electric-boogaloo/",
+      "ts": 1789465034
+    },
+    {
+      "link": "https://www.eevblog.com/2026/09/15/eevblog-1771-a-tricky-opamp-exam-question/",
+      "ts": 1789465069
+    },
+    {
+      "link": "https://www.eevblog.com/2026/09/08/eevblog-1770-rigol-rsa800-real-time-spectrum-analyser-teardown-reverse-engineering/",
+      "ts": 1789465085
+    },
+    {
+      "link": "https://www.eevblog.com/2026/09/08/eevblog-1769-who-needs-three-phases-repair/",
+      "ts": 1789465099
+    },
+    {
+      "link": "https://www.eevblog.com/2026/08/28/eevblog-1768-mailbag/",
+      "ts": 1789465113
+    },
+    {
+      "link": "https://www.eevblog.com/2026/08/20/eevblog-1767-harogic-pxn-90-9ghz-spectrum-analyser-teardown/",
+      "ts": 1789465124
+    },
+    {
+      "link": "https://www.eevblog.com/2026/08/20/eevblab-143-huge-youtube-change-on-view-count/",
+      "ts": 1789465137
+    },
+    {
+      "link": "https://www.eevblog.com/2026/08/20/eevblog-now-available-on-spotify/",
+      "ts": 1789465149
+    },
+    {
+      "link": "https://www.eevblog.com/2026/08/20/eevblog-1766-failed-rode-podmic-usb-teardown/",
+      "ts": 1789465162
+    },
+    {
+      "link": "https://www.eevblog.com/2026/08/20/eevblog-1765-this-19-esp32-makes-home-automation-easy/",
+      "ts": 1789465174
+    },
+    {
+      "link": "https://www.embedded.com/eggtronic-renesas-target-140-w-usb-c-chargers-with-gan/",
+      "ts": 1789465188
+    },
+    {
+      "link": "https://www.embedded.com/designing-swap-optimized-compute-for-uavs/",
+      "ts": 1789465235
+    },
+    {
+      "link": "https://www.eejournal.com/industry_news/fujitsu-and-yaqumo-begin-testing-quantum-computing-architecture-and-basic-software-on-neutral-atom-quantum-computer-hardware/",
+      "ts": 1789465248
     }
   ],
   "sent_magazines": [
