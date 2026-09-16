@@ -1,86 +1,6 @@
 {
   "sent_news": [
     {
-      "link": "https://hackaday.com/2026/09/14/circuitpython-goes-turbo-with-precompiled-functions/",
-      "ts": 1789380360
-    },
-    {
-      "link": "https://hackaday.com/2026/09/13/dramatically-increasing-usable-closet-space/",
-      "ts": 1789380372
-    },
-    {
-      "link": "https://hackaday.com/2026/09/13/re-creating-nasas-heat-shield-problem/",
-      "ts": 1789380386
-    },
-    {
-      "link": "https://hackaday.com/2026/09/13/hackaday-links-september-13-2026/",
-      "ts": 1789380398
-    },
-    {
-      "link": "https://hackaday.com/2026/09/13/rusting-an-e-scooter-in-a-good-way/",
-      "ts": 1789380410
-    },
-    {
-      "link": "https://hackaday.com/2026/09/13/a-386-pc-for-your-rp2350/",
-      "ts": 1789380423
-    },
-    {
-      "link": "https://hackaday.com/2026/09/13/analyzing-the-fscale-instruction-in-intels-8087-fpu/",
-      "ts": 1789380436
-    },
-    {
-      "link": "https://www.embedded.com/processors-and-chiplet-based-fpgas-for-mission-critical-systems-scalable-physical-ai-solutions-embedded-week-insights/",
-      "ts": 1789380448
-    },
-    {
-      "link": "https://www.embedded.com/renesas-launches-64-bit-mpus-for-hmi-and-iot-edge/",
-      "ts": 1789380461
-    },
-    {
-      "link": "https://www.embedded.com/alif-semiconductor-launches-49-startkits-for-edge-ai-mcus/",
-      "ts": 1789380471
-    },
-    {
-      "link": "https://www.embedded.com/chiplet-based-fpgas-optimize-performance-for-space-applications/",
-      "ts": 1789380486
-    },
-    {
-      "link": "https://www.embedded.com/morse-micro-introduces-wi-fi-halow-usb-network-adapters/",
-      "ts": 1789380499
-    },
-    {
-      "link": "https://www.embedded.com/neura-robotics-and-seco-partner-to-scale-physical-ai/",
-      "ts": 1789380513
-    },
-    {
-      "link": "https://www.embedded.com/mission-critical-systems-mcus-vs-fpgas-vs-socs/",
-      "ts": 1789380525
-    },
-    {
-      "link": "https://www.embedded.com/microchip-marelli-target-software-defined-vehicle-display-systems/",
-      "ts": 1789380538
-    },
-    {
-      "link": "https://www.embedded.com/nxp-mcx-a5-mcus-edge-ai-for-military-drone-autonomy-modular-computing-for-long-lifecycle-aerospace-platforms-embedded-week-insights/",
-      "ts": 1789380550
-    },
-    {
-      "link": "https://www.embedded.com/everspin-teledyne-hirel-partner-on-mission-critical-mram/",
-      "ts": 1789380563
-    },
-    {
-      "link": "https://www.eejournal.com/industry_news/imec-demonstrates-the-extension-of-chemically-amplified-resists-for-high-na-euv-lithography/",
-      "ts": 1789380575
-    },
-    {
-      "link": "https://www.eejournal.com/industry_news/new-infineon-optireg-tle9744qk-power-management-ic-integrates-power-and-safety-for-hybrid-and-electric-vehicle-traction-inverters/",
-      "ts": 1789380588
-    },
-    {
-      "link": "https://www.eejournal.com/industry_news/zuken-launches-e3-series-2027-with-expanded-engineering-and-manufacturing-capabilities/",
-      "ts": 1789380602
-    },
-    {
       "link": "https://hackaday.com/2026/09/15/fixing-a-ubiquiti-16-port-poe-switch-with-an-extra-hole/",
       "ts": 1789464905
     },
@@ -159,6 +79,82 @@
     {
       "link": "https://www.eejournal.com/industry_news/fujitsu-and-yaqumo-begin-testing-quantum-computing-architecture-and-basic-software-on-neutral-atom-quantum-computer-hardware/",
       "ts": 1789465248
+    },
+    {
+      "link": "https://hackaday.com/2026/09/16/round-amoled-badge-does-all-kinds-of-cool-stuff/",
+      "ts": 1789550904
+    },
+    {
+      "link": "https://hackaday.com/2026/09/15/a-super-accurate-clock-using-a-tiny-microcontroller/",
+      "ts": 1789550917
+    },
+    {
+      "link": "https://hackaday.com/2026/09/15/tips-to-model-your-next-cnc-cabinet-in-cad-before-buying-anything/",
+      "ts": 1789550928
+    },
+    {
+      "link": "https://hackaday.com/2026/09/15/coffee-maker-steam-wand-gets-a-safe-outlet/",
+      "ts": 1789550945
+    },
+    {
+      "link": "https://hackaday.com/2026/09/15/after-6-years-as-road-ornament-a-widescreen-sony-trinitron-lives-again/",
+      "ts": 1789550961
+    },
+    {
+      "link": "https://hackaday.com/2026/09/15/hackaday-europe-2026-bare-metal-made-easy/",
+      "ts": 1789551036
+    },
+    {
+      "link": "https://www.embedded.com/tektronix-launches-dynamic-test-system-for-800-v-ai-data-centers/",
+      "ts": 1789551075
+    },
+    {
+      "link": "https://www.embedded.com/mediatek-unveils-new-flagship-smartphone-chip/",
+      "ts": 1789551092
+    },
+    {
+      "link": "https://www.embedded.com/esd-ebook-september-october-2026-rethinking-mil-aero-system-design/",
+      "ts": 1789551105
+    },
+    {
+      "link": "https://www.embedded.com/processors-and-chiplet-based-fpgas-for-mission-critical-systems-scalable-physical-ai-solutions-embedded-week-insights/",
+      "ts": 1789551118
+    },
+    {
+      "link": "https://www.embedded.com/renesas-launches-64-bit-mpus-for-hmi-and-iot-edge/",
+      "ts": 1789551133
+    },
+    {
+      "link": "https://www.embedded.com/alif-semiconductor-launches-49-startkits-for-edge-ai-mcus/",
+      "ts": 1789551150
+    },
+    {
+      "link": "https://www.embedded.com/chiplet-based-fpgas-optimize-performance-for-space-applications/",
+      "ts": 1789551164
+    },
+    {
+      "link": "https://www.embedded.com/morse-micro-introduces-wi-fi-halow-usb-network-adapters/",
+      "ts": 1789551177
+    },
+    {
+      "link": "https://www.eejournal.com/article/ais-missing-link/",
+      "ts": 1789551188
+    },
+    {
+      "link": "https://www.eejournal.com/industry_news/stmicroelectronics-introduces-automotive-image-sensor-to-help-scale-affordable-in-cabin-sensing/",
+      "ts": 1789551200
+    },
+    {
+      "link": "https://www.eejournal.com/industry_news/eggtronic-introduces-high-efficiency-140w-usb-c-power-delivery-reference-design-powered-by-renesas-gan-transistors/",
+      "ts": 1789551216
+    },
+    {
+      "link": "https://www.eejournal.com/industry_news/aitech-introduces-new-c165-rugged-single-board-computer-to-help-defense-programs-build-and-modernize-fielded-vme-systems/",
+      "ts": 1789551236
+    },
+    {
+      "link": "https://www.eejournal.com/industry_news/zeiss-versaxrm-5-insight-accelerates-hybrid-3d-x-ray-imaging/",
+      "ts": 1789551251
     }
   ],
   "sent_magazines": [
@@ -173,6 +169,9 @@
     "I-Connect007|August 2026",
     "PCB007|August 2026",
     "Design007|August 2026",
-    "SMT007|September 2026"
+    "SMT007|September 2026",
+    "I-Connect007|September 2026",
+    "PCB007|September 2026",
+    "Design007|September 2026"
   ]
 }
