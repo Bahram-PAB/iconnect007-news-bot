@@ -1,160 +1,84 @@
 {
   "sent_news": [
     {
-      "link": "https://hackaday.com/2026/09/15/fixing-a-ubiquiti-16-port-poe-switch-with-an-extra-hole/",
-      "ts": 1789464905
+      "link": "https://hackaday.com/2026/09/17/printing-a-clock-fit-for-a-pope/",
+      "ts": 1789637870
     },
     {
-      "link": "https://hackaday.com/2026/09/14/an-open-heart-rate-monitor/",
-      "ts": 1789464939
+      "link": "https://hackaday.com/2026/09/16/recreating-unobtainable-diagnostic-tools-for-the-jaguar-xj220/",
+      "ts": 1789637888
     },
     {
-      "link": "https://hackaday.com/2026/09/14/writing-an-esp32-bluetooth-printer-driver-in-two-acts/",
-      "ts": 1789464956
+      "link": "https://hackaday.com/2026/09/16/introducing-the-periodic-table-of-us-electrical-receptacles/",
+      "ts": 1789637903
     },
     {
-      "link": "https://hackaday.com/2026/09/14/how-high-voltage-current-transformers-monitor-the-grid/",
-      "ts": 1789464969
+      "link": "https://hackaday.com/2026/09/16/ride-the-rails-on-a-onewheel/",
+      "ts": 1789637951
     },
     {
-      "link": "https://hackaday.com/2026/09/14/a-ups-for-your-pi-thats-a-little-different/",
-      "ts": 1789464981
+      "link": "https://hackaday.com/2026/09/16/a-3d-rasterizer-for-embedded-devices/",
+      "ts": 1789637982
     },
     {
-      "link": "https://hackaday.com/2026/09/14/pulse-a-new-vhdl-simulator/",
-      "ts": 1789464994
+      "link": "https://hackaday.com/2026/09/16/floss-weekly-episode-882-with-osadl-better-together/",
+      "ts": 1789638036
     },
     {
-      "link": "https://hackaday.com/2026/09/14/hackaday-europe-2026-space-oddities/",
-      "ts": 1789465008
+      "link": "https://hackaday.com/2026/09/16/a-cheap-and-easy-control-screen-for-home-assistant/",
+      "ts": 1789638049
     },
     {
       "link": "https://www.eevblog.com/2026/09/15/eevblog-1772-opamp-exam-question-2-complex-electric-boogaloo/",
-      "ts": 1789465034
+      "ts": 1789638068
     },
     {
       "link": "https://www.eevblog.com/2026/09/15/eevblog-1771-a-tricky-opamp-exam-question/",
-      "ts": 1789465069
+      "ts": 1789638081
     },
     {
       "link": "https://www.eevblog.com/2026/09/08/eevblog-1770-rigol-rsa800-real-time-spectrum-analyser-teardown-reverse-engineering/",
-      "ts": 1789465085
+      "ts": 1789638094
     },
     {
       "link": "https://www.eevblog.com/2026/09/08/eevblog-1769-who-needs-three-phases-repair/",
-      "ts": 1789465099
+      "ts": 1789638107
     },
     {
       "link": "https://www.eevblog.com/2026/08/28/eevblog-1768-mailbag/",
-      "ts": 1789465113
+      "ts": 1789638153
     },
     {
       "link": "https://www.eevblog.com/2026/08/20/eevblog-1767-harogic-pxn-90-9ghz-spectrum-analyser-teardown/",
-      "ts": 1789465124
+      "ts": 1789638166
     },
     {
       "link": "https://www.eevblog.com/2026/08/20/eevblab-143-huge-youtube-change-on-view-count/",
-      "ts": 1789465137
+      "ts": 1789638181
     },
     {
       "link": "https://www.eevblog.com/2026/08/20/eevblog-now-available-on-spotify/",
-      "ts": 1789465149
+      "ts": 1789638211
     },
     {
       "link": "https://www.eevblog.com/2026/08/20/eevblog-1766-failed-rode-podmic-usb-teardown/",
-      "ts": 1789465162
+      "ts": 1789638235
     },
     {
       "link": "https://www.eevblog.com/2026/08/20/eevblog-1765-this-19-esp32-makes-home-automation-easy/",
-      "ts": 1789465174
+      "ts": 1789638268
     },
     {
-      "link": "https://www.embedded.com/eggtronic-renesas-target-140-w-usb-c-chargers-with-gan/",
-      "ts": 1789465188
+      "link": "https://www.embedded.com/micron-develops-ultra-dense-512-gb-ddr5-memory-module/",
+      "ts": 1789638281
     },
     {
-      "link": "https://www.embedded.com/designing-swap-optimized-compute-for-uavs/",
-      "ts": 1789465235
-    },
-    {
-      "link": "https://www.eejournal.com/industry_news/fujitsu-and-yaqumo-begin-testing-quantum-computing-architecture-and-basic-software-on-neutral-atom-quantum-computer-hardware/",
-      "ts": 1789465248
-    },
-    {
-      "link": "https://hackaday.com/2026/09/16/round-amoled-badge-does-all-kinds-of-cool-stuff/",
-      "ts": 1789550904
-    },
-    {
-      "link": "https://hackaday.com/2026/09/15/a-super-accurate-clock-using-a-tiny-microcontroller/",
-      "ts": 1789550917
-    },
-    {
-      "link": "https://hackaday.com/2026/09/15/tips-to-model-your-next-cnc-cabinet-in-cad-before-buying-anything/",
-      "ts": 1789550928
-    },
-    {
-      "link": "https://hackaday.com/2026/09/15/coffee-maker-steam-wand-gets-a-safe-outlet/",
-      "ts": 1789550945
-    },
-    {
-      "link": "https://hackaday.com/2026/09/15/after-6-years-as-road-ornament-a-widescreen-sony-trinitron-lives-again/",
-      "ts": 1789550961
-    },
-    {
-      "link": "https://hackaday.com/2026/09/15/hackaday-europe-2026-bare-metal-made-easy/",
-      "ts": 1789551036
+      "link": "https://www.embedded.com/mipi-alliance-forms-kinematics-working-group/",
+      "ts": 1789638294
     },
     {
       "link": "https://www.embedded.com/tektronix-launches-dynamic-test-system-for-800-v-ai-data-centers/",
-      "ts": 1789551075
-    },
-    {
-      "link": "https://www.embedded.com/mediatek-unveils-new-flagship-smartphone-chip/",
-      "ts": 1789551092
-    },
-    {
-      "link": "https://www.embedded.com/esd-ebook-september-october-2026-rethinking-mil-aero-system-design/",
-      "ts": 1789551105
-    },
-    {
-      "link": "https://www.embedded.com/processors-and-chiplet-based-fpgas-for-mission-critical-systems-scalable-physical-ai-solutions-embedded-week-insights/",
-      "ts": 1789551118
-    },
-    {
-      "link": "https://www.embedded.com/renesas-launches-64-bit-mpus-for-hmi-and-iot-edge/",
-      "ts": 1789551133
-    },
-    {
-      "link": "https://www.embedded.com/alif-semiconductor-launches-49-startkits-for-edge-ai-mcus/",
-      "ts": 1789551150
-    },
-    {
-      "link": "https://www.embedded.com/chiplet-based-fpgas-optimize-performance-for-space-applications/",
-      "ts": 1789551164
-    },
-    {
-      "link": "https://www.embedded.com/morse-micro-introduces-wi-fi-halow-usb-network-adapters/",
-      "ts": 1789551177
-    },
-    {
-      "link": "https://www.eejournal.com/article/ais-missing-link/",
-      "ts": 1789551188
-    },
-    {
-      "link": "https://www.eejournal.com/industry_news/stmicroelectronics-introduces-automotive-image-sensor-to-help-scale-affordable-in-cabin-sensing/",
-      "ts": 1789551200
-    },
-    {
-      "link": "https://www.eejournal.com/industry_news/eggtronic-introduces-high-efficiency-140w-usb-c-power-delivery-reference-design-powered-by-renesas-gan-transistors/",
-      "ts": 1789551216
-    },
-    {
-      "link": "https://www.eejournal.com/industry_news/aitech-introduces-new-c165-rugged-single-board-computer-to-help-defense-programs-build-and-modernize-fielded-vme-systems/",
-      "ts": 1789551236
-    },
-    {
-      "link": "https://www.eejournal.com/industry_news/zeiss-versaxrm-5-insight-accelerates-hybrid-3d-x-ray-imaging/",
-      "ts": 1789551251
+      "ts": 1789638308
     }
   ],
   "sent_magazines": [
