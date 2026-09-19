@@ -1,86 +1,6 @@
 {
   "sent_news": [
     {
-      "link": "https://hackaday.com/2026/09/17/printing-a-clock-fit-for-a-pope/",
-      "ts": 1789637870
-    },
-    {
-      "link": "https://hackaday.com/2026/09/16/recreating-unobtainable-diagnostic-tools-for-the-jaguar-xj220/",
-      "ts": 1789637888
-    },
-    {
-      "link": "https://hackaday.com/2026/09/16/introducing-the-periodic-table-of-us-electrical-receptacles/",
-      "ts": 1789637903
-    },
-    {
-      "link": "https://hackaday.com/2026/09/16/ride-the-rails-on-a-onewheel/",
-      "ts": 1789637951
-    },
-    {
-      "link": "https://hackaday.com/2026/09/16/a-3d-rasterizer-for-embedded-devices/",
-      "ts": 1789637982
-    },
-    {
-      "link": "https://hackaday.com/2026/09/16/floss-weekly-episode-882-with-osadl-better-together/",
-      "ts": 1789638036
-    },
-    {
-      "link": "https://hackaday.com/2026/09/16/a-cheap-and-easy-control-screen-for-home-assistant/",
-      "ts": 1789638049
-    },
-    {
-      "link": "https://www.eevblog.com/2026/09/15/eevblog-1772-opamp-exam-question-2-complex-electric-boogaloo/",
-      "ts": 1789638068
-    },
-    {
-      "link": "https://www.eevblog.com/2026/09/15/eevblog-1771-a-tricky-opamp-exam-question/",
-      "ts": 1789638081
-    },
-    {
-      "link": "https://www.eevblog.com/2026/09/08/eevblog-1770-rigol-rsa800-real-time-spectrum-analyser-teardown-reverse-engineering/",
-      "ts": 1789638094
-    },
-    {
-      "link": "https://www.eevblog.com/2026/09/08/eevblog-1769-who-needs-three-phases-repair/",
-      "ts": 1789638107
-    },
-    {
-      "link": "https://www.eevblog.com/2026/08/28/eevblog-1768-mailbag/",
-      "ts": 1789638153
-    },
-    {
-      "link": "https://www.eevblog.com/2026/08/20/eevblog-1767-harogic-pxn-90-9ghz-spectrum-analyser-teardown/",
-      "ts": 1789638166
-    },
-    {
-      "link": "https://www.eevblog.com/2026/08/20/eevblab-143-huge-youtube-change-on-view-count/",
-      "ts": 1789638181
-    },
-    {
-      "link": "https://www.eevblog.com/2026/08/20/eevblog-now-available-on-spotify/",
-      "ts": 1789638211
-    },
-    {
-      "link": "https://www.eevblog.com/2026/08/20/eevblog-1766-failed-rode-podmic-usb-teardown/",
-      "ts": 1789638235
-    },
-    {
-      "link": "https://www.eevblog.com/2026/08/20/eevblog-1765-this-19-esp32-makes-home-automation-easy/",
-      "ts": 1789638268
-    },
-    {
-      "link": "https://www.embedded.com/micron-develops-ultra-dense-512-gb-ddr5-memory-module/",
-      "ts": 1789638281
-    },
-    {
-      "link": "https://www.embedded.com/mipi-alliance-forms-kinematics-working-group/",
-      "ts": 1789638294
-    },
-    {
-      "link": "https://www.embedded.com/tektronix-launches-dynamic-test-system-for-800-v-ai-data-centers/",
-      "ts": 1789638308
-    },
-    {
       "link": "https://hackaday.com/2026/09/18/tv-audio-tube-makes-a-transceiver/",
       "ts": 1789722575
     },
@@ -159,6 +79,86 @@
     {
       "link": "https://www.eejournal.com/industry_news/advantageous-smart-metering-solution-from-neocortec-and-semtech-demod-at-electronica-india/",
       "ts": 1789722928
+    },
+    {
+      "link": "https://hackaday.com/2026/09/19/emulating-memory-access-how-hard-can-it-be/",
+      "ts": 1789808200
+    },
+    {
+      "link": "https://hackaday.com/2026/09/18/the-concertina-goes-electronic/",
+      "ts": 1789808211
+    },
+    {
+      "link": "https://hackaday.com/2026/09/18/on-chip-debug-for-some-micropython/",
+      "ts": 1789808224
+    },
+    {
+      "link": "https://hackaday.com/2026/09/18/sonys-first-computer/",
+      "ts": 1789808236
+    },
+    {
+      "link": "https://hackaday.com/2026/09/18/making-a-digital-music-player-for-cassette-decks/",
+      "ts": 1789808250
+    },
+    {
+      "link": "https://hackaday.com/2026/09/18/reconstructing-a-pin-on-a-pin-grid-array-package/",
+      "ts": 1789808264
+    },
+    {
+      "link": "https://hackaday.com/2026/09/18/hackaday-podcast-episode-387-superhuman-clocks-can-in-usb-c-and-the-joys-of-bare-metal/",
+      "ts": 1789808277
+    },
+    {
+      "link": "https://www.eevblog.com/2026/09/15/eevblog-1772-opamp-exam-question-2-complex-electric-boogaloo/",
+      "ts": 1789808289
+    },
+    {
+      "link": "https://www.eevblog.com/2026/09/15/eevblog-1771-a-tricky-opamp-exam-question/",
+      "ts": 1789808301
+    },
+    {
+      "link": "https://www.eevblog.com/2026/09/08/eevblog-1770-rigol-rsa800-real-time-spectrum-analyser-teardown-reverse-engineering/",
+      "ts": 1789808312
+    },
+    {
+      "link": "https://www.eevblog.com/2026/09/08/eevblog-1769-who-needs-three-phases-repair/",
+      "ts": 1789808329
+    },
+    {
+      "link": "https://www.eevblog.com/2026/08/28/eevblog-1768-mailbag/",
+      "ts": 1789808340
+    },
+    {
+      "link": "https://www.eevblog.com/2026/08/20/eevblog-1767-harogic-pxn-90-9ghz-spectrum-analyser-teardown/",
+      "ts": 1789808352
+    },
+    {
+      "link": "https://www.eevblog.com/2026/08/20/eevblab-143-huge-youtube-change-on-view-count/",
+      "ts": 1789808365
+    },
+    {
+      "link": "https://www.eevblog.com/2026/08/20/eevblog-now-available-on-spotify/",
+      "ts": 1789808376
+    },
+    {
+      "link": "https://www.eevblog.com/2026/08/20/eevblog-1766-failed-rode-podmic-usb-teardown/",
+      "ts": 1789808389
+    },
+    {
+      "link": "https://www.eevblog.com/2026/08/20/eevblog-1765-this-19-esp32-makes-home-automation-easy/",
+      "ts": 1789808403
+    },
+    {
+      "link": "https://www.embedded.com/designing-swap-optimized-compute-for-uavs-mipi-alliance-kinematics-working-group-esd-ebook-embedded-week-insights/",
+      "ts": 1789808416
+    },
+    {
+      "link": "https://www.embedded.com/terasignal-launches-analog-wave-processor-for-ai-networks/",
+      "ts": 1789808429
+    },
+    {
+      "link": "https://www.embedded.com/micron-develops-ultra-dense-512-gb-ddr5-memory-module/",
+      "ts": 1789808444
     }
   ],
   "sent_magazines": [
