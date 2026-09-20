@@ -1,164 +1,84 @@
 {
   "sent_news": [
     {
-      "link": "https://hackaday.com/2026/09/18/tv-audio-tube-makes-a-transceiver/",
-      "ts": 1789722575
+      "link": "https://hackaday.com/2026/09/20/no-gpu-no-problem-flagship-llms-on-a-gpu-less-teenaged-server/",
+      "ts": 1789896400
     },
     {
-      "link": "https://hackaday.com/2026/09/17/building-a-diy-centrifuge-for-blood-processing/",
-      "ts": 1789722587
+      "link": "https://hackaday.com/2026/09/19/teardown-and-repair-of-a-insoma-water-timer/",
+      "ts": 1789896416
     },
     {
-      "link": "https://hackaday.com/2026/09/17/surveillance-camera-security-its-completely-flocked/",
-      "ts": 1789722600
+      "link": "https://hackaday.com/2026/09/19/laser-your-way-into-debug-mode-on-the-rp2350/",
+      "ts": 1789896431
     },
     {
-      "link": "https://hackaday.com/2026/09/17/your-cyd-is-now-a-telly/",
-      "ts": 1789722618
+      "link": "https://hackaday.com/2026/09/19/a-hotspot-becomes-a-handheld/",
+      "ts": 1789896445
     },
     {
-      "link": "https://hackaday.com/2026/09/17/keep-your-back-cool-while-others-melt/",
-      "ts": 1789722631
+      "link": "https://hackaday.com/2026/09/19/coreboot-hikes-the-bay-trail-to-dram-initialization/",
+      "ts": 1789896459
     },
     {
-      "link": "https://hackaday.com/2026/09/17/why-wave-energy-is-the-final-frontier-of-renewable-energy/",
-      "ts": 1789722647
+      "link": "https://hackaday.com/2026/09/19/teaching-a-robot-hand-to-walk/",
+      "ts": 1789896470
     },
     {
-      "link": "https://hackaday.com/2026/09/17/eye-d-badge-catches-your-attention/",
-      "ts": 1789722666
-    },
-    {
-      "link": "https://www.embedded.com/abaco-systems-introduces-vnx-sbc/",
-      "ts": 1789722680
-    },
-    {
-      "link": "https://www.embedded.com/mediatek-unveils-new-flagship-smartphone-chip/",
-      "ts": 1789722693
-    },
-    {
-      "link": "https://www.embedded.com/esd-ebook-september-october-2026-rethinking-mil-aero-system-design/",
-      "ts": 1789722710
-    },
-    {
-      "link": "https://www.embedded.com/eggtronic-renesas-target-140-w-usb-c-chargers-with-gan/",
-      "ts": 1789722723
-    },
-    {
-      "link": "https://www.embedded.com/designing-swap-optimized-compute-for-uavs/",
-      "ts": 1789722749
-    },
-    {
-      "link": "https://www.embedded.com/processors-and-chiplet-based-fpgas-for-mission-critical-systems-scalable-physical-ai-solutions-embedded-week-insights/",
-      "ts": 1789722763
-    },
-    {
-      "link": "https://www.embedded.com/renesas-launches-64-bit-mpus-for-hmi-and-iot-edge/",
-      "ts": 1789722779
-    },
-    {
-      "link": "https://www.eejournal.com/industry_news/stmicroelectronics-reveals-sizably-smaller-intelligent-power-modules-for-air-conditioners-heat-pumps-and-home-appliances/",
-      "ts": 1789722802
-    },
-    {
-      "link": "https://www.eejournal.com/industry_news/tdk-ventures-invests-in-r3-lithium-to-accelerate-us-domestic-supply-of-lithium-carbonate/",
-      "ts": 1789722822
-    },
-    {
-      "link": "https://www.eejournal.com/industry_news/vacuum-interrupters-introduces-lrts10-battery-powered-10-a-digital-micro-ohmmeter/",
-      "ts": 1789722859
-    },
-    {
-      "link": "https://www.eejournal.com/article/new-agentic-ai-engine-takes-the-reins-on-marketing-campaigns/",
-      "ts": 1789722900
-    },
-    {
-      "link": "https://www.eejournal.com/chalk_talks/automotive-mcus-for-next-gen-emobility-automotive-e-e-architectures-and-ai-infineon-and-mouser-electronics/",
-      "ts": 1789722916
-    },
-    {
-      "link": "https://www.eejournal.com/industry_news/advantageous-smart-metering-solution-from-neocortec-and-semtech-demod-at-electronica-india/",
-      "ts": 1789722928
-    },
-    {
-      "link": "https://hackaday.com/2026/09/19/emulating-memory-access-how-hard-can-it-be/",
-      "ts": 1789808200
-    },
-    {
-      "link": "https://hackaday.com/2026/09/18/the-concertina-goes-electronic/",
-      "ts": 1789808211
-    },
-    {
-      "link": "https://hackaday.com/2026/09/18/on-chip-debug-for-some-micropython/",
-      "ts": 1789808224
-    },
-    {
-      "link": "https://hackaday.com/2026/09/18/sonys-first-computer/",
-      "ts": 1789808236
-    },
-    {
-      "link": "https://hackaday.com/2026/09/18/making-a-digital-music-player-for-cassette-decks/",
-      "ts": 1789808250
-    },
-    {
-      "link": "https://hackaday.com/2026/09/18/reconstructing-a-pin-on-a-pin-grid-array-package/",
-      "ts": 1789808264
-    },
-    {
-      "link": "https://hackaday.com/2026/09/18/hackaday-podcast-episode-387-superhuman-clocks-can-in-usb-c-and-the-joys-of-bare-metal/",
-      "ts": 1789808277
-    },
-    {
-      "link": "https://www.eevblog.com/2026/09/15/eevblog-1772-opamp-exam-question-2-complex-electric-boogaloo/",
-      "ts": 1789808289
-    },
-    {
-      "link": "https://www.eevblog.com/2026/09/15/eevblog-1771-a-tricky-opamp-exam-question/",
-      "ts": 1789808301
-    },
-    {
-      "link": "https://www.eevblog.com/2026/09/08/eevblog-1770-rigol-rsa800-real-time-spectrum-analyser-teardown-reverse-engineering/",
-      "ts": 1789808312
-    },
-    {
-      "link": "https://www.eevblog.com/2026/09/08/eevblog-1769-who-needs-three-phases-repair/",
-      "ts": 1789808329
-    },
-    {
-      "link": "https://www.eevblog.com/2026/08/28/eevblog-1768-mailbag/",
-      "ts": 1789808340
-    },
-    {
-      "link": "https://www.eevblog.com/2026/08/20/eevblog-1767-harogic-pxn-90-9ghz-spectrum-analyser-teardown/",
-      "ts": 1789808352
-    },
-    {
-      "link": "https://www.eevblog.com/2026/08/20/eevblab-143-huge-youtube-change-on-view-count/",
-      "ts": 1789808365
-    },
-    {
-      "link": "https://www.eevblog.com/2026/08/20/eevblog-now-available-on-spotify/",
-      "ts": 1789808376
-    },
-    {
-      "link": "https://www.eevblog.com/2026/08/20/eevblog-1766-failed-rode-podmic-usb-teardown/",
-      "ts": 1789808389
-    },
-    {
-      "link": "https://www.eevblog.com/2026/08/20/eevblog-1765-this-19-esp32-makes-home-automation-easy/",
-      "ts": 1789808403
+      "link": "https://hackaday.com/2026/09/19/what-are-your-indispensable-software-skills/",
+      "ts": 1789896486
     },
     {
       "link": "https://www.embedded.com/designing-swap-optimized-compute-for-uavs-mipi-alliance-kinematics-working-group-esd-ebook-embedded-week-insights/",
-      "ts": 1789808416
+      "ts": 1789896501
     },
     {
       "link": "https://www.embedded.com/terasignal-launches-analog-wave-processor-for-ai-networks/",
-      "ts": 1789808429
+      "ts": 1789896536
+    },
+    {
+      "link": "https://www.embedded.com/abaco-systems-introduces-vnx-sbc/",
+      "ts": 1789896550
     },
     {
       "link": "https://www.embedded.com/micron-develops-ultra-dense-512-gb-ddr5-memory-module/",
-      "ts": 1789808444
+      "ts": 1789896563
+    },
+    {
+      "link": "https://www.embedded.com/mipi-alliance-forms-kinematics-working-group/",
+      "ts": 1789896588
+    },
+    {
+      "link": "https://www.embedded.com/tektronix-launches-dynamic-test-system-for-800-v-ai-data-centers/",
+      "ts": 1789896603
+    },
+    {
+      "link": "https://www.embedded.com/mediatek-unveils-new-flagship-smartphone-chip/",
+      "ts": 1789896615
+    },
+    {
+      "link": "https://www.embedded.com/esd-ebook-september-october-2026-rethinking-mil-aero-system-design/",
+      "ts": 1789896632
+    },
+    {
+      "link": "https://www.embedded.com/eggtronic-renesas-target-140-w-usb-c-chargers-with-gan/",
+      "ts": 1789896649
+    },
+    {
+      "link": "https://www.embedded.com/designing-swap-optimized-compute-for-uavs/",
+      "ts": 1789896665
+    },
+    {
+      "link": "https://www.eejournal.com/industry_news/aetina-introduces-aie-kt78-68-for-integrated-ai-perception-decision-making-and-control-in-robotics/",
+      "ts": 1789896680
+    },
+    {
+      "link": "https://www.eejournal.com/industry_news/semtech-surgeswitch-protects-cobots-from-surge-and-esd/",
+      "ts": 1789896696
+    },
+    {
+      "link": "https://www.eejournal.com/industry_news/esd-alliance-plans-day-long-semicon-west-bridging-design-and-manufacturing-with-ai-design-session/",
+      "ts": 1789896709
     }
   ],
   "sent_magazines": [
