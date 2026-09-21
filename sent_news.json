@@ -1,84 +1,84 @@
 {
   "sent_news": [
     {
-      "link": "https://hackaday.com/2026/09/20/no-gpu-no-problem-flagship-llms-on-a-gpu-less-teenaged-server/",
-      "ts": 1789896400
+      "link": "https://hackaday.com/2026/09/21/the-sinclair-spectrum-gets-a-desktop-gui/",
+      "ts": 1789985445
     },
     {
-      "link": "https://hackaday.com/2026/09/19/teardown-and-repair-of-a-insoma-water-timer/",
-      "ts": 1789896416
+      "link": "https://hackaday.com/2026/09/20/making-a-copper-oxide-photodetector-from-scratch/",
+      "ts": 1789985462
     },
     {
-      "link": "https://hackaday.com/2026/09/19/laser-your-way-into-debug-mode-on-the-rp2350/",
-      "ts": 1789896431
+      "link": "https://hackaday.com/2026/09/20/hackaday-links-september-20-2026/",
+      "ts": 1789985480
     },
     {
-      "link": "https://hackaday.com/2026/09/19/a-hotspot-becomes-a-handheld/",
-      "ts": 1789896445
+      "link": "https://hackaday.com/2026/09/20/reviving-tempest-attacks-with-an-injected-signal/",
+      "ts": 1789985510
     },
     {
-      "link": "https://hackaday.com/2026/09/19/coreboot-hikes-the-bay-trail-to-dram-initialization/",
-      "ts": 1789896459
+      "link": "https://hackaday.com/2026/09/20/ski-lift-removes-mice-from-chicken-coop/",
+      "ts": 1789985543
     },
     {
-      "link": "https://hackaday.com/2026/09/19/teaching-a-robot-hand-to-walk/",
-      "ts": 1789896470
+      "link": "https://hackaday.com/2026/09/20/world-war-i-coded-message-appears-cracked-finally/",
+      "ts": 1789985579
     },
     {
-      "link": "https://hackaday.com/2026/09/19/what-are-your-indispensable-software-skills/",
-      "ts": 1789896486
+      "link": "https://hackaday.com/2026/09/20/reverse-engineering-a-sony-car-stereo-lcd/",
+      "ts": 1789985596
+    },
+    {
+      "link": "https://www.eevblog.com/2026/09/15/eevblog-1772-opamp-exam-question-2-complex-electric-boogaloo/",
+      "ts": 1789985625
+    },
+    {
+      "link": "https://www.eevblog.com/2026/09/15/eevblog-1771-a-tricky-opamp-exam-question/",
+      "ts": 1789985644
+    },
+    {
+      "link": "https://www.eevblog.com/2026/09/08/eevblog-1770-rigol-rsa800-real-time-spectrum-analyser-teardown-reverse-engineering/",
+      "ts": 1789985674
+    },
+    {
+      "link": "https://www.eevblog.com/2026/09/08/eevblog-1769-who-needs-three-phases-repair/",
+      "ts": 1789985696
+    },
+    {
+      "link": "https://www.eevblog.com/2026/08/28/eevblog-1768-mailbag/",
+      "ts": 1789985729
+    },
+    {
+      "link": "https://www.eevblog.com/2026/08/20/eevblog-1767-harogic-pxn-90-9ghz-spectrum-analyser-teardown/",
+      "ts": 1789985759
+    },
+    {
+      "link": "https://www.eevblog.com/2026/08/20/eevblab-143-huge-youtube-change-on-view-count/",
+      "ts": 1789985772
+    },
+    {
+      "link": "https://www.eevblog.com/2026/08/20/eevblog-now-available-on-spotify/",
+      "ts": 1789985795
+    },
+    {
+      "link": "https://www.eevblog.com/2026/08/20/eevblog-1766-failed-rode-podmic-usb-teardown/",
+      "ts": 1789985822
+    },
+    {
+      "link": "https://www.eevblog.com/2026/08/20/eevblog-1765-this-19-esp32-makes-home-automation-easy/",
+      "ts": 1789985837
     },
     {
       "link": "https://www.embedded.com/designing-swap-optimized-compute-for-uavs-mipi-alliance-kinematics-working-group-esd-ebook-embedded-week-insights/",
-      "ts": 1789896501
+      "ts": 1789985894
     },
     {
       "link": "https://www.embedded.com/terasignal-launches-analog-wave-processor-for-ai-networks/",
-      "ts": 1789896536
+      "ts": 1789985910
     },
     {
       "link": "https://www.embedded.com/abaco-systems-introduces-vnx-sbc/",
-      "ts": 1789896550
-    },
-    {
-      "link": "https://www.embedded.com/micron-develops-ultra-dense-512-gb-ddr5-memory-module/",
-      "ts": 1789896563
-    },
-    {
-      "link": "https://www.embedded.com/mipi-alliance-forms-kinematics-working-group/",
-      "ts": 1789896588
-    },
-    {
-      "link": "https://www.embedded.com/tektronix-launches-dynamic-test-system-for-800-v-ai-data-centers/",
-      "ts": 1789896603
-    },
-    {
-      "link": "https://www.embedded.com/mediatek-unveils-new-flagship-smartphone-chip/",
-      "ts": 1789896615
-    },
-    {
-      "link": "https://www.embedded.com/esd-ebook-september-october-2026-rethinking-mil-aero-system-design/",
-      "ts": 1789896632
-    },
-    {
-      "link": "https://www.embedded.com/eggtronic-renesas-target-140-w-usb-c-chargers-with-gan/",
-      "ts": 1789896649
-    },
-    {
-      "link": "https://www.embedded.com/designing-swap-optimized-compute-for-uavs/",
-      "ts": 1789896665
-    },
-    {
-      "link": "https://www.eejournal.com/industry_news/aetina-introduces-aie-kt78-68-for-integrated-ai-perception-decision-making-and-control-in-robotics/",
-      "ts": 1789896680
-    },
-    {
-      "link": "https://www.eejournal.com/industry_news/semtech-surgeswitch-protects-cobots-from-surge-and-esd/",
-      "ts": 1789896696
-    },
-    {
-      "link": "https://www.eejournal.com/industry_news/esd-alliance-plans-day-long-semicon-west-bridging-design-and-manufacturing-with-ai-design-session/",
-      "ts": 1789896709
+      "ts": 1789985938
     }
   ],
   "sent_magazines": [
