@@ -1,76 +1,84 @@
 {
   "sent_news": [
     {
-      "link": "https://hackaday.com/2026/09/21/new-research-suggests-that-a-neutrino-laser-is-impossible/",
-      "ts": 1790069285
+      "link": "https://hackaday.com/2026/09/24/reconstructing-device-firmware-from-spi-reads/",
+      "ts": 1790242104
     },
     {
-      "link": "https://hackaday.com/2026/09/21/the-mazda-suitcase-car-rides-again/",
-      "ts": 1790069300
+      "link": "https://hackaday.com/2026/09/23/audio-spectrum-analyzer-on-an-esp32-display-board/",
+      "ts": 1790242147
     },
     {
-      "link": "https://hackaday.com/2026/09/21/trying-a-new-radial-impeller-design-for-quadcopters/",
-      "ts": 1790069331
+      "link": "https://hackaday.com/2026/09/23/a-tiny-toy-synth-for-smaller-computers/",
+      "ts": 1790242161
     },
     {
-      "link": "https://hackaday.com/2026/09/21/pedal-harder-for-affordability/",
-      "ts": 1790069346
+      "link": "https://hackaday.com/2026/09/23/modern-usb-controllers-on-win98-and-up/",
+      "ts": 1790242172
     },
     {
-      "link": "https://hackaday.com/2026/09/21/the-first-floating-nuclear-power-station/",
-      "ts": 1790069367
+      "link": "https://hackaday.com/2026/09/23/smelting-bog-ore-as-it-should-be-done/",
+      "ts": 1790242185
     },
     {
-      "link": "https://www.embedded.com/lynred-launches-capt640-automotive-thermal-imaging-sensor/",
-      "ts": 1790069381
+      "link": "https://hackaday.com/2026/09/23/a-minis-infotainment-system-and-the-joys-of-aftermarket-car-parts/",
+      "ts": 1790242207
     },
     {
-      "link": "https://www.embedded.com/the-hidden-cost-of-embedded-databases-on-nand-flash-memory/",
-      "ts": 1790069394
+      "link": "https://hackaday.com/2026/09/23/forget-trees-add-fins-to-your-3d-prints-instead/",
+      "ts": 1790242228
     },
     {
-      "link": "https://www.embedded.com/micron-develops-ultra-dense-512-gb-ddr5-memory-module/",
-      "ts": 1790069405
+      "link": "https://www.eevblog.com/2026/09/15/eevblog-1772-opamp-exam-question-2-complex-electric-boogaloo/",
+      "ts": 1790242243
     },
     {
-      "link": "https://www.embedded.com/mipi-alliance-forms-kinematics-working-group/",
-      "ts": 1790069420
+      "link": "https://www.eevblog.com/2026/09/15/eevblog-1771-a-tricky-opamp-exam-question/",
+      "ts": 1790242267
     },
     {
-      "link": "https://www.embedded.com/tektronix-launches-dynamic-test-system-for-800-v-ai-data-centers/",
-      "ts": 1790069442
+      "link": "https://www.eevblog.com/2026/09/08/eevblog-1770-rigol-rsa800-real-time-spectrum-analyser-teardown-reverse-engineering/",
+      "ts": 1790242281
     },
     {
-      "link": "https://www.embedded.com/mediatek-unveils-new-flagship-smartphone-chip/",
-      "ts": 1790069458
+      "link": "https://www.eevblog.com/2026/09/08/eevblog-1769-who-needs-three-phases-repair/",
+      "ts": 1790242302
     },
     {
-      "link": "https://www.embedded.com/esd-ebook-september-october-2026-rethinking-mil-aero-system-design/",
-      "ts": 1790069470
+      "link": "https://www.eevblog.com/2026/08/28/eevblog-1768-mailbag/",
+      "ts": 1790242330
     },
     {
-      "link": "https://www.eejournal.com/industry_news/elma-electronic-releases-industrys-first-vnx-vita-90-deployment-kit-to-accelerate-mission-application-development/",
-      "ts": 1790069485
+      "link": "https://www.eevblog.com/2026/08/20/eevblog-1767-harogic-pxn-90-9ghz-spectrum-analyser-teardown/",
+      "ts": 1790242344
     },
     {
-      "link": "https://www.eejournal.com/industry_news/neocortec-showcases-ultra-low-power-and-scalable-neomesh-wireless-network-technology-for-iot-applications-at-the-things-conference-2026/",
-      "ts": 1790069506
+      "link": "https://www.eevblog.com/2026/08/20/eevblab-143-huge-youtube-change-on-view-count/",
+      "ts": 1790242375
     },
     {
-      "link": "https://www.eejournal.com/industry_news/epb-launches-ionq-forte-enterprise-quantum-computer-in-chattanooga-milestone-makes-epb-quantum-center-americas-first-commercial-quantum-computing-and-networking-hub/",
-      "ts": 1790069520
+      "link": "https://www.eevblog.com/2026/08/20/eevblog-now-available-on-spotify/",
+      "ts": 1790242396
     },
     {
-      "link": "https://www.eejournal.com/article/an-hp-3478a-dmm-rescue-part-3-the-lcd-follies/",
-      "ts": 1790069534
+      "link": "https://www.eevblog.com/2026/08/20/eevblog-1766-failed-rode-podmic-usb-teardown/",
+      "ts": 1790242418
     },
     {
-      "link": "https://www.eejournal.com/industry_news/aetina-introduces-aie-kt78-68-for-integrated-ai-perception-decision-making-and-control-in-robotics/",
-      "ts": 1790069557
+      "link": "https://www.eevblog.com/2026/08/20/eevblog-1765-this-19-esp32-makes-home-automation-easy/",
+      "ts": 1790242434
     },
     {
-      "link": "https://www.eejournal.com/industry_news/semtech-surgeswitch-protects-cobots-from-surge-and-esd/",
-      "ts": 1790069572
+      "link": "https://www.embedded.com/synopsys-tsmc-advance-agentic-ai-for-chip-design/",
+      "ts": 1790242455
+    },
+    {
+      "link": "https://www.embedded.com/raiderchip-tests-voice-directed-robot-control-on-a-genai-npu/",
+      "ts": 1790242468
+    },
+    {
+      "link": "https://www.embedded.com/where-developer-choice-broke-down-in-embedded-software-development/",
+      "ts": 1790242483
     }
   ],
   "sent_magazines": [
