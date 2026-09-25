@@ -1,84 +1,84 @@
 {
   "sent_news": [
     {
-      "link": "https://hackaday.com/2026/09/24/reconstructing-device-firmware-from-spi-reads/",
-      "ts": 1790242104
+      "link": "https://hackaday.com/2026/09/25/commodore-128-becomes-marine-vessel-tracker/",
+      "ts": 1790329556
     },
     {
-      "link": "https://hackaday.com/2026/09/23/audio-spectrum-analyzer-on-an-esp32-display-board/",
-      "ts": 1790242147
+      "link": "https://hackaday.com/2026/09/24/gms-experimental-ev-from-1969/",
+      "ts": 1790329571
     },
     {
-      "link": "https://hackaday.com/2026/09/23/a-tiny-toy-synth-for-smaller-computers/",
-      "ts": 1790242161
+      "link": "https://hackaday.com/2026/09/24/fpga-for-all-cern-releases-colibri-vhdl-library/",
+      "ts": 1790329583
     },
     {
-      "link": "https://hackaday.com/2026/09/23/modern-usb-controllers-on-win98-and-up/",
-      "ts": 1790242172
+      "link": "https://hackaday.com/2026/09/24/robot-makes-literal-daisy-chains/",
+      "ts": 1790329595
     },
     {
-      "link": "https://hackaday.com/2026/09/23/smelting-bog-ore-as-it-should-be-done/",
-      "ts": 1790242185
+      "link": "https://hackaday.com/2026/09/24/a-7-segment-clock-built-with-no-digital-electronics/",
+      "ts": 1790329609
     },
     {
-      "link": "https://hackaday.com/2026/09/23/a-minis-infotainment-system-and-the-joys-of-aftermarket-car-parts/",
-      "ts": 1790242207
+      "link": "https://hackaday.com/2026/09/24/handheld-scanner-is-a-radio-multi-tool/",
+      "ts": 1790329622
     },
     {
-      "link": "https://hackaday.com/2026/09/23/forget-trees-add-fins-to-your-3d-prints-instead/",
-      "ts": 1790242228
+      "link": "https://hackaday.com/2026/09/24/udp-broadcasting-and-the-brave-new-world-of-ipv6/",
+      "ts": 1790329647
     },
     {
-      "link": "https://www.eevblog.com/2026/09/15/eevblog-1772-opamp-exam-question-2-complex-electric-boogaloo/",
-      "ts": 1790242243
+      "link": "https://www.embedded.com/edgecortix-launches-scalable-raiden-ai-chiplet-platform/",
+      "ts": 1790329660
     },
     {
-      "link": "https://www.eevblog.com/2026/09/15/eevblog-1771-a-tricky-opamp-exam-question/",
-      "ts": 1790242267
-    },
-    {
-      "link": "https://www.eevblog.com/2026/09/08/eevblog-1770-rigol-rsa800-real-time-spectrum-analyser-teardown-reverse-engineering/",
-      "ts": 1790242281
-    },
-    {
-      "link": "https://www.eevblog.com/2026/09/08/eevblog-1769-who-needs-three-phases-repair/",
-      "ts": 1790242302
-    },
-    {
-      "link": "https://www.eevblog.com/2026/08/28/eevblog-1768-mailbag/",
-      "ts": 1790242330
-    },
-    {
-      "link": "https://www.eevblog.com/2026/08/20/eevblog-1767-harogic-pxn-90-9ghz-spectrum-analyser-teardown/",
-      "ts": 1790242344
-    },
-    {
-      "link": "https://www.eevblog.com/2026/08/20/eevblab-143-huge-youtube-change-on-view-count/",
-      "ts": 1790242375
-    },
-    {
-      "link": "https://www.eevblog.com/2026/08/20/eevblog-now-available-on-spotify/",
-      "ts": 1790242396
-    },
-    {
-      "link": "https://www.eevblog.com/2026/08/20/eevblog-1766-failed-rode-podmic-usb-teardown/",
-      "ts": 1790242418
-    },
-    {
-      "link": "https://www.eevblog.com/2026/08/20/eevblog-1765-this-19-esp32-makes-home-automation-easy/",
-      "ts": 1790242434
+      "link": "https://www.embedded.com/why-software-defined-vehicles-need-a-new-security-foundation/",
+      "ts": 1790329676
     },
     {
       "link": "https://www.embedded.com/synopsys-tsmc-advance-agentic-ai-for-chip-design/",
-      "ts": 1790242455
+      "ts": 1790329690
     },
     {
       "link": "https://www.embedded.com/raiderchip-tests-voice-directed-robot-control-on-a-genai-npu/",
-      "ts": 1790242468
+      "ts": 1790329708
     },
     {
       "link": "https://www.embedded.com/where-developer-choice-broke-down-in-embedded-software-development/",
-      "ts": 1790242483
+      "ts": 1790329719
+    },
+    {
+      "link": "https://www.embedded.com/cadence-automates-rtl-creation-and-early-ppa-optimization/",
+      "ts": 1790329730
+    },
+    {
+      "link": "https://www.embedded.com/mediatek-debuts-cx-c10-soc-for-ai-first-googlebook-laptops/",
+      "ts": 1790329744
+    },
+    {
+      "link": "https://www.embedded.com/lynred-launches-capt640-automotive-thermal-imaging-sensor/",
+      "ts": 1790329767
+    },
+    {
+      "link": "https://www.embedded.com/the-hidden-cost-of-embedded-databases-on-nand-flash-memory/",
+      "ts": 1790329780
+    },
+    {
+      "link": "https://www.embedded.com/designing-swap-optimized-compute-for-uavs-mipi-alliance-kinematics-working-group-esd-ebook-embedded-week-insights/",
+      "ts": 1790329795
+    },
+    {
+      "link": "https://www.eejournal.com/industry_news/trilogic-systems-partners-with-tekdense-expanding-its-north-american-presence-in-high-performance-rugged-computing-for-aerospace-and-defense-markets/",
+      "ts": 1790329810
+    },
+    {
+      "link": "https://www.eejournal.com/industry_news/heilind-electronics-now-stocking-3m-shrunk-delta-ribbon-and-mini-delta-ribbon-connectors-series-121-and-123/",
+      "ts": 1790329826
+    },
+    {
+      "link": "https://www.eejournal.com/industry_news/synopsys-and-tsmc-partner-to-accelerate-ai-systems-innovation-with-agentic-ai-and-advanced-design/",
+      "ts": 1790329842
     }
   ],
   "sent_magazines": [
