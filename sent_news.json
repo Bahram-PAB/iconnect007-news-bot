@@ -1,160 +1,84 @@
 {
   "sent_news": [
     {
-      "link": "https://hackaday.com/2026/09/25/commodore-128-becomes-marine-vessel-tracker/",
-      "ts": 1790329556
+      "link": "https://hackaday.com/2026/09/27/when-the-debugger-lies-with-stale-cache-values/",
+      "ts": 1790503840
     },
     {
-      "link": "https://hackaday.com/2026/09/24/gms-experimental-ev-from-1969/",
-      "ts": 1790329571
+      "link": "https://hackaday.com/2026/09/26/basically-galvanizing-metal-without-acid/",
+      "ts": 1790503854
     },
     {
-      "link": "https://hackaday.com/2026/09/24/fpga-for-all-cern-releases-colibri-vhdl-library/",
-      "ts": 1790329583
+      "link": "https://hackaday.com/2026/09/26/a-modular-macro-keypad/",
+      "ts": 1790503864
     },
     {
-      "link": "https://hackaday.com/2026/09/24/robot-makes-literal-daisy-chains/",
-      "ts": 1790329595
+      "link": "https://hackaday.com/2026/09/26/cheap-yellow-display-dreams-of-pda/",
+      "ts": 1790503877
     },
     {
-      "link": "https://hackaday.com/2026/09/24/a-7-segment-clock-built-with-no-digital-electronics/",
-      "ts": 1790329609
+      "link": "https://hackaday.com/2026/09/26/self-repairing-conductive-material-from-liquid-metal/",
+      "ts": 1790503889
     },
     {
-      "link": "https://hackaday.com/2026/09/24/handheld-scanner-is-a-radio-multi-tool/",
-      "ts": 1790329622
+      "link": "https://hackaday.com/2026/09/26/a-pocket-sized-digital-fish-tank/",
+      "ts": 1790503903
     },
     {
-      "link": "https://hackaday.com/2026/09/24/udp-broadcasting-and-the-brave-new-world-of-ipv6/",
-      "ts": 1790329647
+      "link": "https://hackaday.com/2026/09/26/the-least-annoying-of-all-evils/",
+      "ts": 1790503923
     },
     {
-      "link": "https://www.embedded.com/edgecortix-launches-scalable-raiden-ai-chiplet-platform/",
-      "ts": 1790329660
+      "link": "https://www.eevblog.com/2026/09/15/eevblog-1772-opamp-exam-question-2-complex-electric-boogaloo/",
+      "ts": 1790503936
     },
     {
-      "link": "https://www.embedded.com/why-software-defined-vehicles-need-a-new-security-foundation/",
-      "ts": 1790329676
+      "link": "https://www.eevblog.com/2026/09/15/eevblog-1771-a-tricky-opamp-exam-question/",
+      "ts": 1790503951
     },
     {
-      "link": "https://www.embedded.com/synopsys-tsmc-advance-agentic-ai-for-chip-design/",
-      "ts": 1790329690
+      "link": "https://www.eevblog.com/2026/09/08/eevblog-1770-rigol-rsa800-real-time-spectrum-analyser-teardown-reverse-engineering/",
+      "ts": 1790503970
     },
     {
-      "link": "https://www.embedded.com/raiderchip-tests-voice-directed-robot-control-on-a-genai-npu/",
-      "ts": 1790329708
+      "link": "https://www.eevblog.com/2026/09/08/eevblog-1769-who-needs-three-phases-repair/",
+      "ts": 1790503982
     },
     {
-      "link": "https://www.embedded.com/where-developer-choice-broke-down-in-embedded-software-development/",
-      "ts": 1790329719
+      "link": "https://www.eevblog.com/2026/08/28/eevblog-1768-mailbag/",
+      "ts": 1790503993
     },
     {
-      "link": "https://www.embedded.com/cadence-automates-rtl-creation-and-early-ppa-optimization/",
-      "ts": 1790329730
+      "link": "https://www.eevblog.com/2026/08/20/eevblog-1767-harogic-pxn-90-9ghz-spectrum-analyser-teardown/",
+      "ts": 1790504023
     },
     {
-      "link": "https://www.embedded.com/mediatek-debuts-cx-c10-soc-for-ai-first-googlebook-laptops/",
-      "ts": 1790329744
+      "link": "https://www.eevblog.com/2026/08/20/eevblab-143-huge-youtube-change-on-view-count/",
+      "ts": 1790504036
     },
     {
-      "link": "https://www.embedded.com/lynred-launches-capt640-automotive-thermal-imaging-sensor/",
-      "ts": 1790329767
+      "link": "https://www.eevblog.com/2026/08/20/eevblog-now-available-on-spotify/",
+      "ts": 1790504047
     },
     {
-      "link": "https://www.embedded.com/the-hidden-cost-of-embedded-databases-on-nand-flash-memory/",
-      "ts": 1790329780
+      "link": "https://www.eevblog.com/2026/08/20/eevblog-1766-failed-rode-podmic-usb-teardown/",
+      "ts": 1790504063
     },
     {
-      "link": "https://www.embedded.com/designing-swap-optimized-compute-for-uavs-mipi-alliance-kinematics-working-group-esd-ebook-embedded-week-insights/",
-      "ts": 1790329795
-    },
-    {
-      "link": "https://www.eejournal.com/industry_news/trilogic-systems-partners-with-tekdense-expanding-its-north-american-presence-in-high-performance-rugged-computing-for-aerospace-and-defense-markets/",
-      "ts": 1790329810
-    },
-    {
-      "link": "https://www.eejournal.com/industry_news/heilind-electronics-now-stocking-3m-shrunk-delta-ribbon-and-mini-delta-ribbon-connectors-series-121-and-123/",
-      "ts": 1790329826
-    },
-    {
-      "link": "https://www.eejournal.com/industry_news/synopsys-and-tsmc-partner-to-accelerate-ai-systems-innovation-with-agentic-ai-and-advanced-design/",
-      "ts": 1790329842
-    },
-    {
-      "link": "https://hackaday.com/2026/09/26/easy-ways-sink-a-hardware-startup/",
-      "ts": 1790415049
-    },
-    {
-      "link": "https://hackaday.com/2026/09/25/abusing-sql-to-play-doom/",
-      "ts": 1790415080
-    },
-    {
-      "link": "https://hackaday.com/2026/09/25/the-low-level-waste-dumps-in-the-atlantic-have-become-ecosystems/",
-      "ts": 1790415092
-    },
-    {
-      "link": "https://hackaday.com/2026/09/25/reviving-the-poe-feature-on-a-ubiquiti-switch/",
-      "ts": 1790415103
-    },
-    {
-      "link": "https://hackaday.com/2026/09/25/pi-pico-recreates-the-heathkit-pocket-packet/",
-      "ts": 1790415117
-    },
-    {
-      "link": "https://hackaday.com/2026/09/25/investigating-a-rare-burnout-3-beta-disc/",
-      "ts": 1790415136
-    },
-    {
-      "link": "https://hackaday.com/2026/09/25/hackaday-podcast-episode-388-ram-swapping-on-raspberry-pi-raindrops-on-radar-and-a-fine-mesh/",
-      "ts": 1790415169
+      "link": "https://www.eevblog.com/2026/08/20/eevblog-1765-this-19-esp32-makes-home-automation-easy/",
+      "ts": 1790504081
     },
     {
       "link": "https://www.embedded.com/the-hidden-cost-of-embedded-databases-on-nand-flash-security-in-sdvs-embedded-sw-development-embedded-week-insights/",
-      "ts": 1790415186
+      "ts": 1790504097
     },
     {
       "link": "https://www.embedded.com/ezurio-unveils-bl54lm20-bluetooth-le-modules/",
-      "ts": 1790415201
+      "ts": 1790504118
     },
     {
-      "link": "https://www.eejournal.com/industry_news/syslogic-railway-computer-rml-83-maintenance-free-rugged-flexible/",
-      "ts": 1790415230
-    },
-    {
-      "link": "https://www.eejournal.com/industry_news/flux-gmbh-launches-ind-rot-g-encoder-for-harsh-space-constrained-environments/",
-      "ts": 1790415253
-    },
-    {
-      "link": "https://www.eejournal.com/industry_news/optificient-software-solution-by-industrial-analytics-helps-reduce-energy-consumption-and-operating-costs-of-heating-ventilation-and-air-conditioning-systems/",
-      "ts": 1790415266
-    },
-    {
-      "link": "https://www.eejournal.com/industry_news/darveen-mic-9x02glf-honored-with-edge-award-for-edge-ai-and-industrial-automation/",
-      "ts": 1790415278
-    },
-    {
-      "link": "https://www.eejournal.com/fish_fry/fish-fry-700-photon-powered-nanobots-synthetic-dna-memristors-and-minuscule-nanolasers/",
-      "ts": 1790415292
-    },
-    {
-      "link": "https://www.eejournal.com/industry_news/solid-sands-advances-c23-and-c23-compiler-verification-with-supertest-van-gogh-6-0/",
-      "ts": 1790415306
-    },
-    {
-      "link": "https://www.eejournal.com/article/move-over-hal-new-ai-thinks-like-a-chip-designer/",
-      "ts": 1790415320
-    },
-    {
-      "link": "https://blog.adafruit.com/2026/09/25/aibojam-sonys-desktop-dog-escapes-onto-a-40-fruit-jam/",
-      "ts": 1790415344
-    },
-    {
-      "link": "https://blog.adafruit.com/2026/09/25/john-parks-circuitpython-parsec-random-choice/",
-      "ts": 1790415357
-    },
-    {
-      "link": "https://blog.adafruit.com/2026/09/25/subscribe-to-the-adafruit-youtube-channel-youtube-adafruitlearnsystem-226-4-3-2/",
-      "ts": 1790415441
+      "link": "https://www.embedded.com/edgecortix-launches-scalable-raiden-ai-chiplet-platform/",
+      "ts": 1790504138
     }
   ],
   "sent_magazines": [
