@@ -1,84 +1,80 @@
 {
   "sent_news": [
     {
-      "link": "https://hackaday.com/2026/09/27/when-the-debugger-lies-with-stale-cache-values/",
-      "ts": 1790503840
+      "link": "https://hackaday.com/2026/09/28/using-the-snes-super-fx-chip-to-run-super-mario-64/",
+      "ts": 1790593871
     },
     {
-      "link": "https://hackaday.com/2026/09/26/basically-galvanizing-metal-without-acid/",
-      "ts": 1790503854
+      "link": "https://hackaday.com/2026/09/28/an-ir-blaster-project-in-a-nutshell/",
+      "ts": 1790593883
     },
     {
-      "link": "https://hackaday.com/2026/09/26/a-modular-macro-keypad/",
-      "ts": 1790503864
+      "link": "https://hackaday.com/2026/09/27/hackaday-links-september-27-2026/",
+      "ts": 1790593900
     },
     {
-      "link": "https://hackaday.com/2026/09/26/cheap-yellow-display-dreams-of-pda/",
-      "ts": 1790503877
+      "link": "https://hackaday.com/2026/09/27/center-pivot-system-modified-to-mow-lawn/",
+      "ts": 1790593918
     },
     {
-      "link": "https://hackaday.com/2026/09/26/self-repairing-conductive-material-from-liquid-metal/",
-      "ts": 1790503889
+      "link": "https://hackaday.com/2026/09/27/going-on-a-tangent-with-the-intel-8087s-hybrid-cordic-algorithm/",
+      "ts": 1790593933
     },
     {
-      "link": "https://hackaday.com/2026/09/26/a-pocket-sized-digital-fish-tank/",
-      "ts": 1790503903
+      "link": "https://hackaday.com/2026/09/27/defeating-satellite-spoofing-with-galileos-encryption/",
+      "ts": 1790593946
     },
     {
-      "link": "https://hackaday.com/2026/09/26/the-least-annoying-of-all-evils/",
-      "ts": 1790503923
-    },
-    {
-      "link": "https://www.eevblog.com/2026/09/15/eevblog-1772-opamp-exam-question-2-complex-electric-boogaloo/",
-      "ts": 1790503936
-    },
-    {
-      "link": "https://www.eevblog.com/2026/09/15/eevblog-1771-a-tricky-opamp-exam-question/",
-      "ts": 1790503951
-    },
-    {
-      "link": "https://www.eevblog.com/2026/09/08/eevblog-1770-rigol-rsa800-real-time-spectrum-analyser-teardown-reverse-engineering/",
-      "ts": 1790503970
-    },
-    {
-      "link": "https://www.eevblog.com/2026/09/08/eevblog-1769-who-needs-three-phases-repair/",
-      "ts": 1790503982
-    },
-    {
-      "link": "https://www.eevblog.com/2026/08/28/eevblog-1768-mailbag/",
-      "ts": 1790503993
-    },
-    {
-      "link": "https://www.eevblog.com/2026/08/20/eevblog-1767-harogic-pxn-90-9ghz-spectrum-analyser-teardown/",
-      "ts": 1790504023
-    },
-    {
-      "link": "https://www.eevblog.com/2026/08/20/eevblab-143-huge-youtube-change-on-view-count/",
-      "ts": 1790504036
-    },
-    {
-      "link": "https://www.eevblog.com/2026/08/20/eevblog-now-available-on-spotify/",
-      "ts": 1790504047
-    },
-    {
-      "link": "https://www.eevblog.com/2026/08/20/eevblog-1766-failed-rode-podmic-usb-teardown/",
-      "ts": 1790504063
-    },
-    {
-      "link": "https://www.eevblog.com/2026/08/20/eevblog-1765-this-19-esp32-makes-home-automation-easy/",
-      "ts": 1790504081
+      "link": "https://hackaday.com/2026/09/27/ways-to-empirically-identify-a-magnets-polarity/",
+      "ts": 1790593974
     },
     {
       "link": "https://www.embedded.com/the-hidden-cost-of-embedded-databases-on-nand-flash-security-in-sdvs-embedded-sw-development-embedded-week-insights/",
-      "ts": 1790504097
+      "ts": 1790593994
     },
     {
       "link": "https://www.embedded.com/ezurio-unveils-bl54lm20-bluetooth-le-modules/",
-      "ts": 1790504118
+      "ts": 1790594015
     },
     {
       "link": "https://www.embedded.com/edgecortix-launches-scalable-raiden-ai-chiplet-platform/",
-      "ts": 1790504138
+      "ts": 1790594030
+    },
+    {
+      "link": "https://www.embedded.com/synopsys-tsmc-advance-agentic-ai-for-chip-design/",
+      "ts": 1790594116
+    },
+    {
+      "link": "https://www.embedded.com/raiderchip-tests-voice-directed-robot-control-on-a-genai-npu/",
+      "ts": 1790594128
+    },
+    {
+      "link": "https://www.embedded.com/where-developer-choice-broke-down-in-embedded-software-development/",
+      "ts": 1790594140
+    },
+    {
+      "link": "https://www.embedded.com/cadence-automates-rtl-creation-and-early-ppa-optimization/",
+      "ts": 1790594163
+    },
+    {
+      "link": "https://www.embedded.com/mediatek-debuts-cx-c10-soc-for-ai-first-googlebook-laptops/",
+      "ts": 1790594174
+    },
+    {
+      "link": "https://www.embedded.com/lynred-launches-capt640-automotive-thermal-imaging-sensor/",
+      "ts": 1790594203
+    },
+    {
+      "link": "https://www.eejournal.com/industry_news/syslogic-railway-computer-rml-83-maintenance-free-rugged-flexible/",
+      "ts": 1790594221
+    },
+    {
+      "link": "https://www.eejournal.com/industry_news/flux-gmbh-launches-ind-rot-g-encoder-for-harsh-space-constrained-environments/",
+      "ts": 1790594234
+    },
+    {
+      "link": "https://www.eejournal.com/industry_news/optificient-software-solution-by-industrial-analytics-helps-reduce-energy-consumption-and-operating-costs-of-heating-ventilation-and-air-conditioning-systems/",
+      "ts": 1790594250
     }
   ],
   "sent_magazines": [
