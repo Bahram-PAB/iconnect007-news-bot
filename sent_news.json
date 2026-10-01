@@ -1,84 +1,52 @@
 {
   "sent_news": [
     {
-      "link": "https://hackaday.com/2026/09/30/a-simple-solution-for-streamlining-battery-recycling/",
-      "ts": 1790764930
+      "link": "https://hackaday.com/2026/09/30/diy-game-console-does-it-with-optical-disks/",
+      "ts": 1790853046
     },
     {
-      "link": "https://hackaday.com/2026/09/29/no-more-windows-for-the-dutch-government-its-linux-all-the-way/",
-      "ts": 1790764941
+      "link": "https://hackaday.com/2026/09/30/pogo-bot-goes-all-terrain-with-compliant-foot/",
+      "ts": 1790853142
     },
     {
-      "link": "https://hackaday.com/2026/09/29/determining-diamonds-properties-under-extreme-pressures/",
-      "ts": 1790764958
+      "link": "https://hackaday.com/2026/09/30/apple-finally-made-airpods-repairable-sort-of/",
+      "ts": 1790853248
     },
     {
-      "link": "https://hackaday.com/2026/09/29/the-deep-magic-of-3d-graphics-perspective/",
-      "ts": 1790764979
+      "link": "https://www.eevblog.com/2026/09/28/eevblog-1776-get-paid-175-hr-to-eliminate-your-own-pcb-design-job/",
+      "ts": 1790853292
     },
     {
-      "link": "https://hackaday.com/2026/09/29/designing-a-fully-3d-printed-mechanical-calculator/",
-      "ts": 1790764989
+      "link": "https://www.eevblog.com/2026/09/28/eevblog-1775-mailbag/",
+      "ts": 1790853313
     },
     {
-      "link": "https://hackaday.com/2026/09/29/improved-double-sided-toner-transfer-method/",
-      "ts": 1790765015
+      "link": "https://www.eevblog.com/2026/09/28/eevblog-1773-paypal-here-pos-terminal-teardown/",
+      "ts": 1790853412
     },
     {
-      "link": "https://hackaday.com/2026/09/29/electromechanical-tv-goes-3d-with-this-light-field-display/",
-      "ts": 1790765027
+      "link": "https://www.eevblog.com/2026/09/15/eevblog-1771-a-tricky-opamp-exam-question/",
+      "ts": 1790853495
     },
     {
-      "link": "https://www.embedded.com/mathworks-releases-matlab-and-simulink-r2026b/",
-      "ts": 1790765066
+      "link": "https://www.eevblog.com/2026/09/08/eevblog-1770-rigol-rsa800-real-time-spectrum-analyser-teardown-reverse-engineering/",
+      "ts": 1790853522
     },
     {
-      "link": "https://www.embedded.com/eu-cyber-resilience-act-secure-by-design-vs-bolt-on-security/",
-      "ts": 1790765090
+      "link": "https://www.eevblog.com/2026/09/08/eevblog-1769-who-needs-three-phases-repair/",
+      "ts": 1790853576
     },
     {
-      "link": "https://www.embedded.com/eu-cyber-resilience-act-shifts-secure-by-design-for-embedded-developers/",
-      "ts": 1790765107
+      "link": "https://www.eevblog.com/2026/08/28/eevblog-1768-mailbag/",
+      "ts": 1790853592
     },
     {
-      "link": "https://www.embedded.com/leopard-imaging-lumotive-launch-3d-perception-platform-for-edge-ai-and-robotics/",
-      "ts": 1790765125
+      "link": "https://www.eevblog.com/2026/08/20/eevblog-1767-harogic-pxn-90-9ghz-spectrum-analyser-teardown/",
+      "ts": 1790853644
     },
     {
-      "link": "https://www.embedded.com/the-hidden-cost-of-embedded-databases-on-nand-flash-security-in-sdvs-embedded-sw-development-embedded-week-insights/",
-      "ts": 1790765138
-    },
-    {
-      "link": "https://www.embedded.com/ezurio-unveils-bl54lm20-bluetooth-le-modules/",
-      "ts": 1790765177
-    },
-    {
-      "link": "https://www.embedded.com/edgecortix-launches-scalable-raiden-ai-chiplet-platform/",
-      "ts": 1790765225
-    },
-    {
-      "link": "https://www.embedded.com/why-software-defined-vehicles-need-a-new-security-foundation/",
-      "ts": 1790765277
-    },
-    {
-      "link": "https://www.embedded.com/synopsys-tsmc-advance-agentic-ai-for-chip-design/",
-      "ts": 1790765311
-    },
-    {
-      "link": "https://www.embedded.com/raiderchip-tests-voice-directed-robot-control-on-a-genai-npu/",
-      "ts": 1790765325
-    },
-    {
-      "link": "https://www.eejournal.com/industry_news/cea-leti-and-quobly-strengthen-their-collaboration-to-accelerate-the-development-of-next-generation-silicon-quantum-technologies/",
-      "ts": 1790765357
-    },
-    {
-      "link": "https://www.eejournal.com/industry_news/berniers-cma-series-stainless-steel-circular-connectors-delivering-reliable-connectivity-in-harsh-defence-and-industrial-environments-now-available-through-powell-electronics/",
-      "ts": 1790765404
-    },
-    {
-      "link": "https://www.eejournal.com/industry_news/efinix-brings-64-bit-risc-v-performance-to-embedded-fpga-designs-with-new-sapphire-rv64-soc/",
-      "ts": 1790765426
+      "link": "https://www.embedded.com/efinix-adds-64-bit-risc-v-soc-with-linux-and-ddr-support/",
+      "ts": 1790853660
     }
   ],
   "sent_magazines": [
@@ -96,6 +64,7 @@
     "SMT007|September 2026",
     "I-Connect007|September 2026",
     "PCB007|September 2026",
-    "Design007|September 2026"
+    "Design007|September 2026",
+    "SMT007|October 2026"
   ]
 }
