@@ -1,54 +1,6 @@
 {
   "sent_news": [
     {
-      "link": "https://hackaday.com/2026/09/30/diy-game-console-does-it-with-optical-disks/",
-      "ts": 1790853046
-    },
-    {
-      "link": "https://hackaday.com/2026/09/30/pogo-bot-goes-all-terrain-with-compliant-foot/",
-      "ts": 1790853142
-    },
-    {
-      "link": "https://hackaday.com/2026/09/30/apple-finally-made-airpods-repairable-sort-of/",
-      "ts": 1790853248
-    },
-    {
-      "link": "https://www.eevblog.com/2026/09/28/eevblog-1776-get-paid-175-hr-to-eliminate-your-own-pcb-design-job/",
-      "ts": 1790853292
-    },
-    {
-      "link": "https://www.eevblog.com/2026/09/28/eevblog-1775-mailbag/",
-      "ts": 1790853313
-    },
-    {
-      "link": "https://www.eevblog.com/2026/09/28/eevblog-1773-paypal-here-pos-terminal-teardown/",
-      "ts": 1790853412
-    },
-    {
-      "link": "https://www.eevblog.com/2026/09/15/eevblog-1771-a-tricky-opamp-exam-question/",
-      "ts": 1790853495
-    },
-    {
-      "link": "https://www.eevblog.com/2026/09/08/eevblog-1770-rigol-rsa800-real-time-spectrum-analyser-teardown-reverse-engineering/",
-      "ts": 1790853522
-    },
-    {
-      "link": "https://www.eevblog.com/2026/09/08/eevblog-1769-who-needs-three-phases-repair/",
-      "ts": 1790853576
-    },
-    {
-      "link": "https://www.eevblog.com/2026/08/28/eevblog-1768-mailbag/",
-      "ts": 1790853592
-    },
-    {
-      "link": "https://www.eevblog.com/2026/08/20/eevblog-1767-harogic-pxn-90-9ghz-spectrum-analyser-teardown/",
-      "ts": 1790853644
-    },
-    {
-      "link": "https://www.embedded.com/efinix-adds-64-bit-risc-v-soc-with-linux-and-ddr-support/",
-      "ts": 1790853660
-    },
-    {
       "link": "https://hackaday.com/2026/10/02/the-game-boy-test-lab-provides-a-cartridge-sized-diagnostic-lab/",
       "ts": 1790937753
     },
@@ -115,6 +67,86 @@
     {
       "link": "https://www.eejournal.com/industry_news/openai-and-synopsys-announce-gpt-synopsys-frontier-intelligence-to-revolutionize-chip-design/",
       "ts": 1790938445
+    },
+    {
+      "link": "https://hackaday.com/2026/10/03/thats-no-moon-thats-an-exoplanet/",
+      "ts": 1791021671
+    },
+    {
+      "link": "https://hackaday.com/2026/10/02/is-this-the-smallest-internet-radio/",
+      "ts": 1791021697
+    },
+    {
+      "link": "https://hackaday.com/2026/10/02/2026-retrocomputing-challenge-lunar-lander-on-the-pdp-1/",
+      "ts": 1791021741
+    },
+    {
+      "link": "https://hackaday.com/2026/10/02/electronic-busy-board-is-fun-for-kids-and-hackers/",
+      "ts": 1791021763
+    },
+    {
+      "link": "https://hackaday.com/2026/10/02/2026-retrocomputing-challenge-a-homebrew-computer-in-only-three-ics2026-retrocomputing-challenge-a-homebrew-computer-in-only-3-ics/",
+      "ts": 1791021774
+    },
+    {
+      "link": "https://hackaday.com/2026/10/02/hackaday-podcast-episode-389-spinning-lightfield-displays-and-jenny-visits-a-blast-furnace/",
+      "ts": 1791021784
+    },
+    {
+      "link": "https://hackaday.com/2026/10/02/using-vibration-to-make-stuff-stick-contact-free-to-ceilings/",
+      "ts": 1791021816
+    },
+    {
+      "link": "https://www.eevblog.com/2026/09/28/eevblog-1776-get-paid-175-hr-to-eliminate-your-own-pcb-design-job/",
+      "ts": 1791021831
+    },
+    {
+      "link": "https://www.eevblog.com/2026/09/28/eevblog-1775-mailbag/",
+      "ts": 1791021840
+    },
+    {
+      "link": "https://www.eevblog.com/2026/09/28/eevblog-1774-paypal-here-part-2-security-boogaloo/",
+      "ts": 1791021869
+    },
+    {
+      "link": "https://www.eevblog.com/2026/09/28/eevblog-1773-paypal-here-pos-terminal-teardown/",
+      "ts": 1791021893
+    },
+    {
+      "link": "https://www.eevblog.com/2026/09/15/eevblog-1771-a-tricky-opamp-exam-question/",
+      "ts": 1791021931
+    },
+    {
+      "link": "https://www.eevblog.com/2026/09/08/eevblog-1770-rigol-rsa800-real-time-spectrum-analyser-teardown-reverse-engineering/",
+      "ts": 1791021953
+    },
+    {
+      "link": "https://www.eevblog.com/2026/09/08/eevblog-1769-who-needs-three-phases-repair/",
+      "ts": 1791021969
+    },
+    {
+      "link": "https://www.eevblog.com/2026/08/28/eevblog-1768-mailbag/",
+      "ts": 1791021989
+    },
+    {
+      "link": "https://www.eevblog.com/2026/08/20/eevblog-1767-harogic-pxn-90-9ghz-spectrum-analyser-teardown/",
+      "ts": 1791022001
+    },
+    {
+      "link": "https://www.embedded.com/eu-cra-for-embedded-developers-secure-by-design-redesign-vs-bolt-on-security-and-compliance-evidence-embedded-week-insights/",
+      "ts": 1791022038
+    },
+    {
+      "link": "https://www.embedded.com/local-pcb-prototyping-cuts-delays-and-speeds-iterations/",
+      "ts": 1791022060
+    },
+    {
+      "link": "https://www.embedded.com/efinix-adds-64-bit-risc-v-soc-with-linux-and-ddr-support/",
+      "ts": 1791022070
+    },
+    {
+      "link": "https://www.eejournal.com/industry_news/vector-and-scsk-collaborate-to-simplify-embedded-software-development-on-renesas-rl78-f2x/",
+      "ts": 1791022083
     }
   ],
   "sent_magazines": [
