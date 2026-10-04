@@ -1,152 +1,84 @@
 {
   "sent_news": [
     {
-      "link": "https://hackaday.com/2026/10/02/the-game-boy-test-lab-provides-a-cartridge-sized-diagnostic-lab/",
-      "ts": 1790937753
+      "link": "https://hackaday.com/2026/10/04/bringing-the-moon-home-with-plotting/",
+      "ts": 1791110666
     },
     {
-      "link": "https://hackaday.com/2026/10/01/gardening-with-openscad/",
-      "ts": 1790937765
+      "link": "https://hackaday.com/2026/10/03/debloat-the-internet-with-a-self-hosted-compressing-proxy/",
+      "ts": 1791110691
     },
     {
-      "link": "https://hackaday.com/2026/10/01/power-it-with-sodium-but-please-dont/",
-      "ts": 1790937779
+      "link": "https://hackaday.com/2026/10/03/play-playstation-2-and-xbox-1-games-on-your-jailbroken-ps5/",
+      "ts": 1791110724
     },
     {
-      "link": "https://hackaday.com/2026/10/01/a-mechanical-radio-sort-of/",
-      "ts": 1790937861
+      "link": "https://hackaday.com/2026/10/03/a-good-diy-solder-stencil-begins-with-a-cleanly-sliced-soda-can/",
+      "ts": 1791110734
     },
     {
-      "link": "https://hackaday.com/2026/10/01/drum-machina-go-as-a-new-music-tool-for-the-game-boy/",
-      "ts": 1790937895
+      "link": "https://hackaday.com/2026/10/03/2026-retrocomputer-challenge-vectron65-plus-puts-the-emphasis-on-plus/",
+      "ts": 1791110745
     },
     {
-      "link": "https://hackaday.com/2026/10/01/archiving-the-worlds-oldest-webcam-feed/",
-      "ts": 1790937936
+      "link": "https://hackaday.com/2026/10/03/the-esp32-an-sdr-in-itself/",
+      "ts": 1791110777
     },
     {
-      "link": "https://www.eevblog.com/2026/09/15/eevblog-1772-opamp-exam-question-2-complex-electric-boogaloo/",
-      "ts": 1790938018
-    },
-    {
-      "link": "https://www.embedded.com/vector-scsk-simplify-rl78-f2x-embedded-software-development/",
-      "ts": 1790938069
-    },
-    {
-      "link": "https://www.embedded.com/aetina-launches-edge-ai-systems-for-robotics/",
-      "ts": 1790938095
-    },
-    {
-      "link": "https://www.embedded.com/eu-cyber-resilience-act-evidence-matters/",
-      "ts": 1790938121
-    },
-    {
-      "link": "https://www.embedded.com/mathworks-releases-matlab-and-simulink-r2026b/",
-      "ts": 1790938133
-    },
-    {
-      "link": "https://www.embedded.com/eu-cyber-resilience-act-secure-by-design-vs-bolt-on-security/",
-      "ts": 1790938184
-    },
-    {
-      "link": "https://www.embedded.com/eu-cyber-resilience-act-shifts-secure-by-design-for-embedded-developers/",
-      "ts": 1790938220
-    },
-    {
-      "link": "https://www.embedded.com/leopard-imaging-lumotive-launch-3d-perception-platform-for-edge-ai-and-robotics/",
-      "ts": 1790938273
-    },
-    {
-      "link": "https://www.embedded.com/ezurio-unveils-bl54lm20-bluetooth-le-modules/",
-      "ts": 1790938378
-    },
-    {
-      "link": "https://www.eejournal.com/industry_news/tdk-presents-dc-link-capacitors-rated-for-up-to-135-c-in-automotive-and-industrial-applications/",
-      "ts": 1790938407
-    },
-    {
-      "link": "https://www.eejournal.com/industry_news/openai-and-synopsys-announce-gpt-synopsys-frontier-intelligence-to-revolutionize-chip-design/",
-      "ts": 1790938445
-    },
-    {
-      "link": "https://hackaday.com/2026/10/03/thats-no-moon-thats-an-exoplanet/",
-      "ts": 1791021671
-    },
-    {
-      "link": "https://hackaday.com/2026/10/02/is-this-the-smallest-internet-radio/",
-      "ts": 1791021697
-    },
-    {
-      "link": "https://hackaday.com/2026/10/02/2026-retrocomputing-challenge-lunar-lander-on-the-pdp-1/",
-      "ts": 1791021741
-    },
-    {
-      "link": "https://hackaday.com/2026/10/02/electronic-busy-board-is-fun-for-kids-and-hackers/",
-      "ts": 1791021763
-    },
-    {
-      "link": "https://hackaday.com/2026/10/02/2026-retrocomputing-challenge-a-homebrew-computer-in-only-three-ics2026-retrocomputing-challenge-a-homebrew-computer-in-only-3-ics/",
-      "ts": 1791021774
-    },
-    {
-      "link": "https://hackaday.com/2026/10/02/hackaday-podcast-episode-389-spinning-lightfield-displays-and-jenny-visits-a-blast-furnace/",
-      "ts": 1791021784
-    },
-    {
-      "link": "https://hackaday.com/2026/10/02/using-vibration-to-make-stuff-stick-contact-free-to-ceilings/",
-      "ts": 1791021816
+      "link": "https://hackaday.com/2026/10/03/fixing-a-power-grid-that-loses-over-half-its-power-to-inefficiency-and-theft/",
+      "ts": 1791110786
     },
     {
       "link": "https://www.eevblog.com/2026/09/28/eevblog-1776-get-paid-175-hr-to-eliminate-your-own-pcb-design-job/",
-      "ts": 1791021831
+      "ts": 1791110796
     },
     {
       "link": "https://www.eevblog.com/2026/09/28/eevblog-1775-mailbag/",
-      "ts": 1791021840
+      "ts": 1791110814
     },
     {
       "link": "https://www.eevblog.com/2026/09/28/eevblog-1774-paypal-here-part-2-security-boogaloo/",
-      "ts": 1791021869
+      "ts": 1791110827
     },
     {
       "link": "https://www.eevblog.com/2026/09/28/eevblog-1773-paypal-here-pos-terminal-teardown/",
-      "ts": 1791021893
+      "ts": 1791110850
+    },
+    {
+      "link": "https://www.eevblog.com/2026/09/15/eevblog-1772-opamp-exam-question-2-complex-electric-boogaloo/",
+      "ts": 1791110865
     },
     {
       "link": "https://www.eevblog.com/2026/09/15/eevblog-1771-a-tricky-opamp-exam-question/",
-      "ts": 1791021931
+      "ts": 1791110879
     },
     {
       "link": "https://www.eevblog.com/2026/09/08/eevblog-1770-rigol-rsa800-real-time-spectrum-analyser-teardown-reverse-engineering/",
-      "ts": 1791021953
+      "ts": 1791110887
     },
     {
       "link": "https://www.eevblog.com/2026/09/08/eevblog-1769-who-needs-three-phases-repair/",
-      "ts": 1791021969
+      "ts": 1791110911
     },
     {
       "link": "https://www.eevblog.com/2026/08/28/eevblog-1768-mailbag/",
-      "ts": 1791021989
+      "ts": 1791110921
     },
     {
       "link": "https://www.eevblog.com/2026/08/20/eevblog-1767-harogic-pxn-90-9ghz-spectrum-analyser-teardown/",
-      "ts": 1791022001
+      "ts": 1791110938
     },
     {
       "link": "https://www.embedded.com/eu-cra-for-embedded-developers-secure-by-design-redesign-vs-bolt-on-security-and-compliance-evidence-embedded-week-insights/",
-      "ts": 1791022038
+      "ts": 1791110951
     },
     {
       "link": "https://www.embedded.com/local-pcb-prototyping-cuts-delays-and-speeds-iterations/",
-      "ts": 1791022060
+      "ts": 1791110966
     },
     {
-      "link": "https://www.embedded.com/efinix-adds-64-bit-risc-v-soc-with-linux-and-ddr-support/",
-      "ts": 1791022070
-    },
-    {
-      "link": "https://www.eejournal.com/industry_news/vector-and-scsk-collaborate-to-simplify-embedded-software-development-on-renesas-rl78-f2x/",
-      "ts": 1791022083
+      "link": "https://www.embedded.com/vector-scsk-simplify-rl78-f2x-embedded-software-development/",
+      "ts": 1791110982
     }
   ],
   "sent_magazines": [
