@@ -1,84 +1,72 @@
 {
   "sent_news": [
     {
-      "link": "https://hackaday.com/2026/10/04/bringing-the-moon-home-with-plotting/",
-      "ts": 1791110666
+      "link": "https://hackaday.com/2026/10/05/porting-video-games-to-vhs/",
+      "ts": 1791200883
     },
     {
-      "link": "https://hackaday.com/2026/10/03/debloat-the-internet-with-a-self-hosted-compressing-proxy/",
-      "ts": 1791110691
+      "link": "https://hackaday.com/2026/10/05/conveyor-belt-gboard-brings-the-keys-to-you/",
+      "ts": 1791200906
     },
     {
-      "link": "https://hackaday.com/2026/10/03/play-playstation-2-and-xbox-1-games-on-your-jailbroken-ps5/",
-      "ts": 1791110724
+      "link": "https://hackaday.com/2026/10/04/tearing-down-a-heavy-oscilloscope/",
+      "ts": 1791201122
     },
     {
-      "link": "https://hackaday.com/2026/10/03/a-good-diy-solder-stencil-begins-with-a-cleanly-sliced-soda-can/",
-      "ts": 1791110734
-    },
-    {
-      "link": "https://hackaday.com/2026/10/03/2026-retrocomputer-challenge-vectron65-plus-puts-the-emphasis-on-plus/",
-      "ts": 1791110745
-    },
-    {
-      "link": "https://hackaday.com/2026/10/03/the-esp32-an-sdr-in-itself/",
-      "ts": 1791110777
-    },
-    {
-      "link": "https://hackaday.com/2026/10/03/fixing-a-power-grid-that-loses-over-half-its-power-to-inefficiency-and-theft/",
-      "ts": 1791110786
+      "link": "https://hackaday.com/2026/10/04/avr-laptop-pushes-the-limits-of-8-bit/",
+      "ts": 1791201156
     },
     {
       "link": "https://www.eevblog.com/2026/09/28/eevblog-1776-get-paid-175-hr-to-eliminate-your-own-pcb-design-job/",
-      "ts": 1791110796
+      "ts": 1791201181
     },
     {
       "link": "https://www.eevblog.com/2026/09/28/eevblog-1775-mailbag/",
-      "ts": 1791110814
+      "ts": 1791201217
     },
     {
       "link": "https://www.eevblog.com/2026/09/28/eevblog-1774-paypal-here-part-2-security-boogaloo/",
-      "ts": 1791110827
+      "ts": 1791201254
     },
     {
       "link": "https://www.eevblog.com/2026/09/28/eevblog-1773-paypal-here-pos-terminal-teardown/",
-      "ts": 1791110850
+      "ts": 1791201278
     },
     {
       "link": "https://www.eevblog.com/2026/09/15/eevblog-1772-opamp-exam-question-2-complex-electric-boogaloo/",
-      "ts": 1791110865
+      "ts": 1791201306
     },
     {
       "link": "https://www.eevblog.com/2026/09/15/eevblog-1771-a-tricky-opamp-exam-question/",
-      "ts": 1791110879
+      "ts": 1791201315
     },
     {
       "link": "https://www.eevblog.com/2026/09/08/eevblog-1770-rigol-rsa800-real-time-spectrum-analyser-teardown-reverse-engineering/",
-      "ts": 1791110887
+      "ts": 1791201336
     },
     {
       "link": "https://www.eevblog.com/2026/09/08/eevblog-1769-who-needs-three-phases-repair/",
-      "ts": 1791110911
+      "ts": 1791201347
     },
     {
       "link": "https://www.eevblog.com/2026/08/28/eevblog-1768-mailbag/",
-      "ts": 1791110921
+      "ts": 1791201357
     },
     {
       "link": "https://www.eevblog.com/2026/08/20/eevblog-1767-harogic-pxn-90-9ghz-spectrum-analyser-teardown/",
-      "ts": 1791110938
+      "ts": 1791201368
     },
     {
       "link": "https://www.embedded.com/eu-cra-for-embedded-developers-secure-by-design-redesign-vs-bolt-on-security-and-compliance-evidence-embedded-week-insights/",
-      "ts": 1791110951
+      "ts": 1791201391
     },
     {
       "link": "https://www.embedded.com/local-pcb-prototyping-cuts-delays-and-speeds-iterations/",
-      "ts": 1791110966
+      "ts": 1791201405
     },
     {
       "link": "https://www.embedded.com/vector-scsk-simplify-rl78-f2x-embedded-software-development/",
-      "ts": 1791110982
+      "ts": 1791201427
     }
   ],
   "sent_magazines": [
