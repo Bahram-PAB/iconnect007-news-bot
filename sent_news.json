@@ -1,74 +1,6 @@
 {
   "sent_news": [
     {
-      "link": "https://hackaday.com/2026/10/05/porting-video-games-to-vhs/",
-      "ts": 1791200883
-    },
-    {
-      "link": "https://hackaday.com/2026/10/05/conveyor-belt-gboard-brings-the-keys-to-you/",
-      "ts": 1791200906
-    },
-    {
-      "link": "https://hackaday.com/2026/10/04/tearing-down-a-heavy-oscilloscope/",
-      "ts": 1791201122
-    },
-    {
-      "link": "https://hackaday.com/2026/10/04/avr-laptop-pushes-the-limits-of-8-bit/",
-      "ts": 1791201156
-    },
-    {
-      "link": "https://www.eevblog.com/2026/09/28/eevblog-1776-get-paid-175-hr-to-eliminate-your-own-pcb-design-job/",
-      "ts": 1791201181
-    },
-    {
-      "link": "https://www.eevblog.com/2026/09/28/eevblog-1775-mailbag/",
-      "ts": 1791201217
-    },
-    {
-      "link": "https://www.eevblog.com/2026/09/28/eevblog-1774-paypal-here-part-2-security-boogaloo/",
-      "ts": 1791201254
-    },
-    {
-      "link": "https://www.eevblog.com/2026/09/28/eevblog-1773-paypal-here-pos-terminal-teardown/",
-      "ts": 1791201278
-    },
-    {
-      "link": "https://www.eevblog.com/2026/09/15/eevblog-1772-opamp-exam-question-2-complex-electric-boogaloo/",
-      "ts": 1791201306
-    },
-    {
-      "link": "https://www.eevblog.com/2026/09/15/eevblog-1771-a-tricky-opamp-exam-question/",
-      "ts": 1791201315
-    },
-    {
-      "link": "https://www.eevblog.com/2026/09/08/eevblog-1770-rigol-rsa800-real-time-spectrum-analyser-teardown-reverse-engineering/",
-      "ts": 1791201336
-    },
-    {
-      "link": "https://www.eevblog.com/2026/09/08/eevblog-1769-who-needs-three-phases-repair/",
-      "ts": 1791201347
-    },
-    {
-      "link": "https://www.eevblog.com/2026/08/28/eevblog-1768-mailbag/",
-      "ts": 1791201357
-    },
-    {
-      "link": "https://www.eevblog.com/2026/08/20/eevblog-1767-harogic-pxn-90-9ghz-spectrum-analyser-teardown/",
-      "ts": 1791201368
-    },
-    {
-      "link": "https://www.embedded.com/eu-cra-for-embedded-developers-secure-by-design-redesign-vs-bolt-on-security-and-compliance-evidence-embedded-week-insights/",
-      "ts": 1791201391
-    },
-    {
-      "link": "https://www.embedded.com/local-pcb-prototyping-cuts-delays-and-speeds-iterations/",
-      "ts": 1791201405
-    },
-    {
-      "link": "https://www.embedded.com/vector-scsk-simplify-rl78-f2x-embedded-software-development/",
-      "ts": 1791201427
-    },
-    {
       "link": "https://hackaday.com/2026/10/06/a-new-type-of-llm-on-the-block-decision-making-models/",
       "ts": 1791286180
     },
@@ -119,6 +51,30 @@
     {
       "link": "https://www.eejournal.com/industry_news/tdk-demonstrates-the-worlds-first-direct-retinal-projection-display-for-smart-glasses-using-a-meta-optic-mirror/",
       "ts": 1791286952
+    },
+    {
+      "link": "https://www.embedded.com/vector-scsk-simplify-rl78-f2x-embedded-software-development/",
+      "ts": 1791372630
+    },
+    {
+      "link": "https://www.embedded.com/aetina-launches-edge-ai-systems-for-robotics/",
+      "ts": 1791372653
+    },
+    {
+      "link": "https://www.eejournal.com/industry_news/qorvo-sets-benchmark-with-new-x-band-rf-front-end-solution-tailored-for-radar-systems/",
+      "ts": 1791372669
+    },
+    {
+      "link": "https://www.eejournal.com/industry_news/omnivision-launches-industrys-first-2-2-micron-global-shutter-hdr-sensor-for-flagship-industrial-and-robotics-machine-vision-cameras/",
+      "ts": 1791372690
+    },
+    {
+      "link": "https://www.eejournal.com/industry_news/infineon-completes-acquisition-of-c2i-semiconductors-to-expand-innovation-capabilities-in-ai-data-center-power-management-solutions/",
+      "ts": 1791372707
+    },
+    {
+      "link": "https://www.eejournal.com/chalk_talks/wideband-rf-solutions-for-next-gen-wireless-applications-qorvo-and-mouser-electronics/",
+      "ts": 1791372951
     }
   ],
   "sent_magazines": [
