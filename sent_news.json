@@ -1,80 +1,88 @@
 {
   "sent_news": [
     {
-      "link": "https://hackaday.com/2026/10/06/a-new-type-of-llm-on-the-block-decision-making-models/",
-      "ts": 1791286180
+      "link": "https://www.eejournal.com/chalk_talks/wideband-rf-solutions-for-next-gen-wireless-applications-qorvo-and-mouser-electronics/",
+      "ts": 1791372951
     },
     {
-      "link": "https://hackaday.com/2026/10/05/two-microcontrollers-talking-all-it-needs-is-an-led/",
-      "ts": 1791286217
+      "link": "https://hackaday.com/2026/10/08/2026-retrocomputing-challenge-retro-terminal-bartop-arcade-topper/",
+      "ts": 1791459293
     },
     {
-      "link": "https://hackaday.com/2026/10/05/3d-printed-filter-removes-most-microplastics-from-water/",
-      "ts": 1791286235
+      "link": "https://hackaday.com/2026/10/07/solve-your-ttl-video-woes-with-an-rp2350/",
+      "ts": 1791459344
     },
     {
-      "link": "https://hackaday.com/2026/10/05/ambition-thy-name-is-a-3d-printed-transonic-r-c-jet/",
-      "ts": 1791286257
+      "link": "https://hackaday.com/2026/10/07/keep-that-old-radio-alive-with-an-esp32/",
+      "ts": 1791459359
     },
     {
-      "link": "https://hackaday.com/2026/10/05/how-to-grow-a-giant-crystal-from-copper-sulfate/",
-      "ts": 1791286286
+      "link": "https://hackaday.com/2026/10/07/streaming-games-means-the-nintendo-dsi-will-never-be-obsolete/",
+      "ts": 1791459422
     },
     {
-      "link": "https://hackaday.com/2026/10/05/failing-to-make-a-fanless-pc/",
-      "ts": 1791286340
+      "link": "https://hackaday.com/2026/10/07/handheld-atari-2600-packs-a-crt/",
+      "ts": 1791459460
+    },
+    {
+      "link": "https://hackaday.com/2026/10/07/repairing-a-couple-of-very-expensive-registered-ddr5-ram-sticks/",
+      "ts": 1791459488
+    },
+    {
+      "link": "https://hackaday.com/2026/10/07/2026-retrocomputing-challenge-dungeons-of-daggorath-but-without-quite-so-much-typing/",
+      "ts": 1791459515
+    },
+    {
+      "link": "https://www.embedded.com/silicon-labs-expands-ai-tools-for-embedded-iot-development/",
+      "ts": 1791459530
+    },
+    {
+      "link": "https://www.embedded.com/from-silicon-to-cloud-engineering-cyber-resilient-software-defined-vehicles/",
+      "ts": 1791459557
+    },
+    {
+      "link": "https://www.embedded.com/innodisk-unveils-industrial-ddr5-8000-rdimm/",
+      "ts": 1791459587
+    },
+    {
+      "link": "https://www.embedded.com/why-physical-edge-computing-could-be-ais-next-frontier/",
+      "ts": 1791459649
     },
     {
       "link": "https://www.embedded.com/ti-integrates-zephyr-across-its-embedded-and-wireless-portfolio/",
-      "ts": 1791286394
+      "ts": 1791459674
     },
     {
-      "link": "https://www.embedded.com/efinix-adds-64-bit-risc-v-soc-with-linux-and-ddr-support/",
-      "ts": 1791286470
+      "link": "https://www.embedded.com/eu-cra-for-embedded-developers-secure-by-design-redesign-vs-bolt-on-security-and-compliance-evidence-embedded-week-insights/",
+      "ts": 1791459689
     },
     {
-      "link": "https://www.embedded.com/eu-cyber-resilience-act-evidence-matters/",
-      "ts": 1791286485
-    },
-    {
-      "link": "https://www.embedded.com/mathworks-releases-matlab-and-simulink-r2026b/",
-      "ts": 1791286528
-    },
-    {
-      "link": "https://www.eejournal.com/industry_news/saelig-introduces-weather-ready-rf-shielded-tents-for-outdoor-deployment/",
-      "ts": 1791286805
-    },
-    {
-      "link": "https://www.eejournal.com/industry_news/satvu-launches-hotsat-3-doubling-constellation-capacity-and-advancing-high-resolution-thermal-intelligence-from-space/",
-      "ts": 1791286896
-    },
-    {
-      "link": "https://www.eejournal.com/industry_news/tdk-demonstrates-the-worlds-first-direct-retinal-projection-display-for-smart-glasses-using-a-meta-optic-mirror/",
-      "ts": 1791286952
+      "link": "https://www.embedded.com/local-pcb-prototyping-cuts-delays-and-speeds-iterations/",
+      "ts": 1791459702
     },
     {
       "link": "https://www.embedded.com/vector-scsk-simplify-rl78-f2x-embedded-software-development/",
-      "ts": 1791372630
+      "ts": 1791459720
     },
     {
       "link": "https://www.embedded.com/aetina-launches-edge-ai-systems-for-robotics/",
-      "ts": 1791372653
+      "ts": 1791459735
     },
     {
-      "link": "https://www.eejournal.com/industry_news/qorvo-sets-benchmark-with-new-x-band-rf-front-end-solution-tailored-for-radar-systems/",
-      "ts": 1791372669
+      "link": "https://www.embedded.com/efinix-adds-64-bit-risc-v-soc-with-linux-and-ddr-support/",
+      "ts": 1791459758
     },
     {
-      "link": "https://www.eejournal.com/industry_news/omnivision-launches-industrys-first-2-2-micron-global-shutter-hdr-sensor-for-flagship-industrial-and-robotics-machine-vision-cameras/",
-      "ts": 1791372690
+      "link": "https://www.eejournal.com/industry_news/tdk-expands-multilayer-inductors-for-automotive-power-over-coax-circuits/",
+      "ts": 1791459772
     },
     {
-      "link": "https://www.eejournal.com/industry_news/infineon-completes-acquisition-of-c2i-semiconductors-to-expand-innovation-capabilities-in-ai-data-center-power-management-solutions/",
-      "ts": 1791372707
+      "link": "https://www.eejournal.com/industry_news/renesas-expands-gan-portfolio-with-first-low-voltage-gan-fets-for-ai-data-centers-and-robotics/",
+      "ts": 1791459782
     },
     {
-      "link": "https://www.eejournal.com/chalk_talks/wideband-rf-solutions-for-next-gen-wireless-applications-qorvo-and-mouser-electronics/",
-      "ts": 1791372951
+      "link": "https://www.eejournal.com/industry_news/zapata-quantum-joins-ibm-quantum-network-to-accelerate-mission-driven-quantum-application-development/",
+      "ts": 1791459806
     }
   ],
   "sent_magazines": [
