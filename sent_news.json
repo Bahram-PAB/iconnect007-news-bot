@@ -1,10 +1,6 @@
 {
   "sent_news": [
     {
-      "link": "https://www.eejournal.com/chalk_talks/wideband-rf-solutions-for-next-gen-wireless-applications-qorvo-and-mouser-electronics/",
-      "ts": 1791372951
-    },
-    {
       "link": "https://hackaday.com/2026/10/08/2026-retrocomputing-challenge-retro-terminal-bartop-arcade-topper/",
       "ts": 1791459293
     },
@@ -83,6 +79,70 @@
     {
       "link": "https://www.eejournal.com/industry_news/zapata-quantum-joins-ibm-quantum-network-to-accelerate-mission-driven-quantum-application-development/",
       "ts": 1791459806
+    },
+    {
+      "link": "https://hackaday.com/2026/10/09/margret-hamilton-pioneering-software-engineer-dies-aged-90/",
+      "ts": 1791545385
+    },
+    {
+      "link": "https://hackaday.com/2026/10/09/belt-file-from-old-mixer-and-junk-bin-parts/",
+      "ts": 1791545409
+    },
+    {
+      "link": "https://hackaday.com/2026/10/08/low-current-density-nickel-plating/",
+      "ts": 1791545431
+    },
+    {
+      "link": "https://hackaday.com/2026/10/08/introducing-the-garlic-powered-door-and-window-sensor/",
+      "ts": 1791545448
+    },
+    {
+      "link": "https://hackaday.com/2026/10/08/the-80s-called-they-say-this-diy-phone-is-like-totally-rad/",
+      "ts": 1791545535
+    },
+    {
+      "link": "https://hackaday.com/2026/10/08/digital-signage-in-the-browser-with-just-a-click/",
+      "ts": 1791545560
+    },
+    {
+      "link": "https://www.embedded.com/qorvo-introduces-x-band-rffe-targeting-aesa-radar-designs/",
+      "ts": 1791545584
+    },
+    {
+      "link": "https://www.embedded.com/chiplets-at-the-edge-how-modular-socs-redefine-performance-per-watt/",
+      "ts": 1791545646
+    },
+    {
+      "link": "https://www.eejournal.com/industry_news/infineon-and-zuriq-deepen-partnership-to-advance-scalable-quantum-chips/",
+      "ts": 1791545768
+    },
+    {
+      "link": "https://www.eejournal.com/industry_news/keysight-introduces-velocity-4900-series-to-accelerate-test-lab-modernization-for-ai-and-6g/",
+      "ts": 1791545797
+    },
+    {
+      "link": "https://www.eejournal.com/industry_news/innatera-and-sofilab-create-audio-challenge-for-the-4th-munich-neuromorphic-hackathon/",
+      "ts": 1791545840
+    },
+    {
+      "link": "https://www.eejournal.com/industry_news/userful-expands-infinity-platform-with-four-new-applications-for-mission-critical-operations/",
+      "ts": 1791545859
+    },
+    {
+      "link": "https://blog.adafruit.com/2026/10/08/deluxe-gothic-skull-usb-led-lamp-bambu-led-kit-mh001-3dthursday-3dprinting/",
+      "ts": 1791546019
+    },
+    {
+      "link": "https://blog.adafruit.com/2026/10/08/arduino-r4-universal-case-universal-enclosure-3dthursday-3dprinting/",
+      "ts": 1791546040
+    },
+    {
+      "link": "https://blog.adafruit.com/2026/10/08/melting-skull-candle-halloween-led-string-light-nightlight-3dthursday-3dprinting/",
+      "ts": 1791546058
+    },
+    {
+      "link": "https://blog.adafruit.com/2026/10/08/chromalux-neopixel-lamp-3dthursday-3dprinting/",
+      "ts": 1791546088
     }
   ],
   "sent_magazines": [
