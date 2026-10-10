@@ -1,86 +1,6 @@
 {
   "sent_news": [
     {
-      "link": "https://hackaday.com/2026/10/08/2026-retrocomputing-challenge-retro-terminal-bartop-arcade-topper/",
-      "ts": 1791459293
-    },
-    {
-      "link": "https://hackaday.com/2026/10/07/solve-your-ttl-video-woes-with-an-rp2350/",
-      "ts": 1791459344
-    },
-    {
-      "link": "https://hackaday.com/2026/10/07/keep-that-old-radio-alive-with-an-esp32/",
-      "ts": 1791459359
-    },
-    {
-      "link": "https://hackaday.com/2026/10/07/streaming-games-means-the-nintendo-dsi-will-never-be-obsolete/",
-      "ts": 1791459422
-    },
-    {
-      "link": "https://hackaday.com/2026/10/07/handheld-atari-2600-packs-a-crt/",
-      "ts": 1791459460
-    },
-    {
-      "link": "https://hackaday.com/2026/10/07/repairing-a-couple-of-very-expensive-registered-ddr5-ram-sticks/",
-      "ts": 1791459488
-    },
-    {
-      "link": "https://hackaday.com/2026/10/07/2026-retrocomputing-challenge-dungeons-of-daggorath-but-without-quite-so-much-typing/",
-      "ts": 1791459515
-    },
-    {
-      "link": "https://www.embedded.com/silicon-labs-expands-ai-tools-for-embedded-iot-development/",
-      "ts": 1791459530
-    },
-    {
-      "link": "https://www.embedded.com/from-silicon-to-cloud-engineering-cyber-resilient-software-defined-vehicles/",
-      "ts": 1791459557
-    },
-    {
-      "link": "https://www.embedded.com/innodisk-unveils-industrial-ddr5-8000-rdimm/",
-      "ts": 1791459587
-    },
-    {
-      "link": "https://www.embedded.com/why-physical-edge-computing-could-be-ais-next-frontier/",
-      "ts": 1791459649
-    },
-    {
-      "link": "https://www.embedded.com/ti-integrates-zephyr-across-its-embedded-and-wireless-portfolio/",
-      "ts": 1791459674
-    },
-    {
-      "link": "https://www.embedded.com/eu-cra-for-embedded-developers-secure-by-design-redesign-vs-bolt-on-security-and-compliance-evidence-embedded-week-insights/",
-      "ts": 1791459689
-    },
-    {
-      "link": "https://www.embedded.com/local-pcb-prototyping-cuts-delays-and-speeds-iterations/",
-      "ts": 1791459702
-    },
-    {
-      "link": "https://www.embedded.com/vector-scsk-simplify-rl78-f2x-embedded-software-development/",
-      "ts": 1791459720
-    },
-    {
-      "link": "https://www.embedded.com/aetina-launches-edge-ai-systems-for-robotics/",
-      "ts": 1791459735
-    },
-    {
-      "link": "https://www.embedded.com/efinix-adds-64-bit-risc-v-soc-with-linux-and-ddr-support/",
-      "ts": 1791459758
-    },
-    {
-      "link": "https://www.eejournal.com/industry_news/tdk-expands-multilayer-inductors-for-automotive-power-over-coax-circuits/",
-      "ts": 1791459772
-    },
-    {
-      "link": "https://www.eejournal.com/industry_news/renesas-expands-gan-portfolio-with-first-low-voltage-gan-fets-for-ai-data-centers-and-robotics/",
-      "ts": 1791459782
-    },
-    {
-      "link": "https://www.eejournal.com/industry_news/zapata-quantum-joins-ibm-quantum-network-to-accelerate-mission-driven-quantum-application-development/",
-      "ts": 1791459806
-    },
-    {
       "link": "https://hackaday.com/2026/10/09/margret-hamilton-pioneering-software-engineer-dies-aged-90/",
       "ts": 1791545385
     },
@@ -143,6 +63,30 @@
     {
       "link": "https://blog.adafruit.com/2026/10/08/chromalux-neopixel-lamp-3dthursday-3dprinting/",
       "ts": 1791546088
+    },
+    {
+      "link": "https://www.eevblog.com/2026/09/08/eevblog-1769-who-needs-three-phases-repair/",
+      "ts": 1791630101
+    },
+    {
+      "link": "https://www.eevblog.com/2026/08/28/eevblog-1768-mailbag/",
+      "ts": 1791630132
+    },
+    {
+      "link": "https://www.eevblog.com/2026/08/20/eevblog-1767-harogic-pxn-90-9ghz-spectrum-analyser-teardown/",
+      "ts": 1791630158
+    },
+    {
+      "link": "https://www.embedded.com/chiplets-at-the-edge-physical-edge-computing-engineering-cyber-resilient-sdvs-embedded-week-insights/",
+      "ts": 1791630175
+    },
+    {
+      "link": "https://www.embedded.com/microchip-adds-parallel-sensing-to-touch-controllers/",
+      "ts": 1791630190
+    },
+    {
+      "link": "https://www.embedded.com/silicon-labs-expands-ai-tools-for-embedded-iot-development/",
+      "ts": 1791630217
     }
   ],
   "sent_magazines": [
