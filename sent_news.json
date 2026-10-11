@@ -1,70 +1,6 @@
 {
   "sent_news": [
     {
-      "link": "https://hackaday.com/2026/10/09/margret-hamilton-pioneering-software-engineer-dies-aged-90/",
-      "ts": 1791545385
-    },
-    {
-      "link": "https://hackaday.com/2026/10/09/belt-file-from-old-mixer-and-junk-bin-parts/",
-      "ts": 1791545409
-    },
-    {
-      "link": "https://hackaday.com/2026/10/08/low-current-density-nickel-plating/",
-      "ts": 1791545431
-    },
-    {
-      "link": "https://hackaday.com/2026/10/08/introducing-the-garlic-powered-door-and-window-sensor/",
-      "ts": 1791545448
-    },
-    {
-      "link": "https://hackaday.com/2026/10/08/the-80s-called-they-say-this-diy-phone-is-like-totally-rad/",
-      "ts": 1791545535
-    },
-    {
-      "link": "https://hackaday.com/2026/10/08/digital-signage-in-the-browser-with-just-a-click/",
-      "ts": 1791545560
-    },
-    {
-      "link": "https://www.embedded.com/qorvo-introduces-x-band-rffe-targeting-aesa-radar-designs/",
-      "ts": 1791545584
-    },
-    {
-      "link": "https://www.embedded.com/chiplets-at-the-edge-how-modular-socs-redefine-performance-per-watt/",
-      "ts": 1791545646
-    },
-    {
-      "link": "https://www.eejournal.com/industry_news/infineon-and-zuriq-deepen-partnership-to-advance-scalable-quantum-chips/",
-      "ts": 1791545768
-    },
-    {
-      "link": "https://www.eejournal.com/industry_news/keysight-introduces-velocity-4900-series-to-accelerate-test-lab-modernization-for-ai-and-6g/",
-      "ts": 1791545797
-    },
-    {
-      "link": "https://www.eejournal.com/industry_news/innatera-and-sofilab-create-audio-challenge-for-the-4th-munich-neuromorphic-hackathon/",
-      "ts": 1791545840
-    },
-    {
-      "link": "https://www.eejournal.com/industry_news/userful-expands-infinity-platform-with-four-new-applications-for-mission-critical-operations/",
-      "ts": 1791545859
-    },
-    {
-      "link": "https://blog.adafruit.com/2026/10/08/deluxe-gothic-skull-usb-led-lamp-bambu-led-kit-mh001-3dthursday-3dprinting/",
-      "ts": 1791546019
-    },
-    {
-      "link": "https://blog.adafruit.com/2026/10/08/arduino-r4-universal-case-universal-enclosure-3dthursday-3dprinting/",
-      "ts": 1791546040
-    },
-    {
-      "link": "https://blog.adafruit.com/2026/10/08/melting-skull-candle-halloween-led-string-light-nightlight-3dthursday-3dprinting/",
-      "ts": 1791546058
-    },
-    {
-      "link": "https://blog.adafruit.com/2026/10/08/chromalux-neopixel-lamp-3dthursday-3dprinting/",
-      "ts": 1791546088
-    },
-    {
       "link": "https://www.eevblog.com/2026/09/08/eevblog-1769-who-needs-three-phases-repair/",
       "ts": 1791630101
     },
@@ -87,6 +23,62 @@
     {
       "link": "https://www.embedded.com/silicon-labs-expands-ai-tools-for-embedded-iot-development/",
       "ts": 1791630217
+    },
+    {
+      "link": "https://hackaday.com/2026/10/11/mars-pathfinder-what-really-happened/",
+      "ts": 1791716394
+    },
+    {
+      "link": "https://hackaday.com/2026/10/10/unique-archeological-discovery-sheds-light-on-neanderthal-wooden-tool-usage/",
+      "ts": 1791716469
+    },
+    {
+      "link": "https://www.eevblog.com/2026/09/28/eevblog-1775-mailbag/",
+      "ts": 1791716796
+    },
+    {
+      "link": "https://www.eevblog.com/2026/09/28/eevblog-1774-paypal-here-part-2-security-boogaloo/",
+      "ts": 1791716809
+    },
+    {
+      "link": "https://www.eevblog.com/2026/09/28/eevblog-1773-paypal-here-pos-terminal-teardown/",
+      "ts": 1791716827
+    },
+    {
+      "link": "https://www.eevblog.com/2026/09/15/eevblog-1772-opamp-exam-question-2-complex-electric-boogaloo/",
+      "ts": 1791716840
+    },
+    {
+      "link": "https://www.eevblog.com/2026/09/15/eevblog-1771-a-tricky-opamp-exam-question/",
+      "ts": 1791716862
+    },
+    {
+      "link": "https://www.eevblog.com/2026/09/08/eevblog-1770-rigol-rsa800-real-time-spectrum-analyser-teardown-reverse-engineering/",
+      "ts": 1791716873
+    },
+    {
+      "link": "https://www.embedded.com/qorvo-introduces-x-band-rffe-targeting-aesa-radar-designs/",
+      "ts": 1791716883
+    },
+    {
+      "link": "https://www.embedded.com/chiplets-at-the-edge-how-modular-socs-redefine-performance-per-watt/",
+      "ts": 1791716896
+    },
+    {
+      "link": "https://www.embedded.com/from-silicon-to-cloud-engineering-cyber-resilient-software-defined-vehicles/",
+      "ts": 1791716911
+    },
+    {
+      "link": "https://www.embedded.com/innodisk-unveils-industrial-ddr5-8000-rdimm/",
+      "ts": 1791716922
+    },
+    {
+      "link": "https://www.embedded.com/why-physical-edge-computing-could-be-ais-next-frontier/",
+      "ts": 1791716943
+    },
+    {
+      "link": "https://www.embedded.com/ti-integrates-zephyr-across-its-embedded-and-wireless-portfolio/",
+      "ts": 1791716959
     }
   ],
   "sent_magazines": [
