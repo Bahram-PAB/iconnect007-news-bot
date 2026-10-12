@@ -1,84 +1,84 @@
 {
   "sent_news": [
     {
-      "link": "https://www.eevblog.com/2026/09/08/eevblog-1769-who-needs-three-phases-repair/",
-      "ts": 1791630101
+      "link": "https://hackaday.com/2026/10/12/backup-tapes-come-back-to-the-homelab/",
+      "ts": 1791807734
     },
     {
-      "link": "https://www.eevblog.com/2026/08/28/eevblog-1768-mailbag/",
-      "ts": 1791630132
+      "link": "https://hackaday.com/2026/10/12/a-free-cloud-ai/",
+      "ts": 1791807750
     },
     {
-      "link": "https://www.eevblog.com/2026/08/20/eevblog-1767-harogic-pxn-90-9ghz-spectrum-analyser-teardown/",
-      "ts": 1791630158
+      "link": "https://hackaday.com/2026/10/11/decing-out-the-homelab-with-an-alphaserver-2100/",
+      "ts": 1791807763
+    },
+    {
+      "link": "https://hackaday.com/2026/10/11/taking-a-nokia-3310-game-jam-to-the-nth-degree/",
+      "ts": 1791807777
+    },
+    {
+      "link": "https://hackaday.com/2026/10/11/hackaday-links-october-11-2026/",
+      "ts": 1791807794
+    },
+    {
+      "link": "https://hackaday.com/2026/10/11/littelfuse-announces-retirement-of-the-ez80/",
+      "ts": 1791807809
+    },
+    {
+      "link": "https://hackaday.com/2026/10/11/thorium-clocks-start-ticking-with-lasers/",
+      "ts": 1791807822
     },
     {
       "link": "https://www.embedded.com/chiplets-at-the-edge-physical-edge-computing-engineering-cyber-resilient-sdvs-embedded-week-insights/",
-      "ts": 1791630175
+      "ts": 1791807832
     },
     {
       "link": "https://www.embedded.com/microchip-adds-parallel-sensing-to-touch-controllers/",
-      "ts": 1791630190
-    },
-    {
-      "link": "https://www.embedded.com/silicon-labs-expands-ai-tools-for-embedded-iot-development/",
-      "ts": 1791630217
-    },
-    {
-      "link": "https://hackaday.com/2026/10/11/mars-pathfinder-what-really-happened/",
-      "ts": 1791716394
-    },
-    {
-      "link": "https://hackaday.com/2026/10/10/unique-archeological-discovery-sheds-light-on-neanderthal-wooden-tool-usage/",
-      "ts": 1791716469
-    },
-    {
-      "link": "https://www.eevblog.com/2026/09/28/eevblog-1775-mailbag/",
-      "ts": 1791716796
-    },
-    {
-      "link": "https://www.eevblog.com/2026/09/28/eevblog-1774-paypal-here-part-2-security-boogaloo/",
-      "ts": 1791716809
-    },
-    {
-      "link": "https://www.eevblog.com/2026/09/28/eevblog-1773-paypal-here-pos-terminal-teardown/",
-      "ts": 1791716827
-    },
-    {
-      "link": "https://www.eevblog.com/2026/09/15/eevblog-1772-opamp-exam-question-2-complex-electric-boogaloo/",
-      "ts": 1791716840
-    },
-    {
-      "link": "https://www.eevblog.com/2026/09/15/eevblog-1771-a-tricky-opamp-exam-question/",
-      "ts": 1791716862
-    },
-    {
-      "link": "https://www.eevblog.com/2026/09/08/eevblog-1770-rigol-rsa800-real-time-spectrum-analyser-teardown-reverse-engineering/",
-      "ts": 1791716873
+      "ts": 1791807851
     },
     {
       "link": "https://www.embedded.com/qorvo-introduces-x-band-rffe-targeting-aesa-radar-designs/",
-      "ts": 1791716883
+      "ts": 1791807866
     },
     {
       "link": "https://www.embedded.com/chiplets-at-the-edge-how-modular-socs-redefine-performance-per-watt/",
-      "ts": 1791716896
+      "ts": 1791807879
+    },
+    {
+      "link": "https://www.embedded.com/silicon-labs-expands-ai-tools-for-embedded-iot-development/",
+      "ts": 1791807936
     },
     {
       "link": "https://www.embedded.com/from-silicon-to-cloud-engineering-cyber-resilient-software-defined-vehicles/",
-      "ts": 1791716911
+      "ts": 1791807954
     },
     {
       "link": "https://www.embedded.com/innodisk-unveils-industrial-ddr5-8000-rdimm/",
-      "ts": 1791716922
+      "ts": 1791807968
     },
     {
       "link": "https://www.embedded.com/why-physical-edge-computing-could-be-ais-next-frontier/",
-      "ts": 1791716943
+      "ts": 1791807983
     },
     {
       "link": "https://www.embedded.com/ti-integrates-zephyr-across-its-embedded-and-wireless-portfolio/",
-      "ts": 1791716959
+      "ts": 1791807997
+    },
+    {
+      "link": "https://www.embedded.com/eu-cra-for-embedded-developers-secure-by-design-redesign-vs-bolt-on-security-and-compliance-evidence-embedded-week-insights/",
+      "ts": 1791808008
+    },
+    {
+      "link": "https://www.eejournal.com/article/cosmac-the-long-true-and-never-ending-story-of-the-worlds-first-cmos-microprocessors-part-2/",
+      "ts": 1791808022
+    },
+    {
+      "link": "https://www.eejournal.com/fish_fry/listening-to-the-future-inside-sensibells-optical-mems-revolution/",
+      "ts": 1791808033
+    },
+    {
+      "link": "https://www.eejournal.com/article/50-km-bluetooth-you-want-to-do-what/",
+      "ts": 1791808051
     }
   ],
   "sent_magazines": [
