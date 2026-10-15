@@ -1,22 +1,6 @@
 {
   "sent_news": [
     {
-      "link": "https://www.eejournal.com/industry_news/infineon-introduces-27-kw-three-phase-psu-solution-for-next-generation-ai-server-power-architectures/",
-      "ts": 1791893695
-    },
-    {
-      "link": "https://www.eejournal.com/industry_news/precision-for-robotics-ic-haus-at-electronica-and-sps-2026-at-this-years-autumn-trade-shows-ic-haus-focuses-on-highly-integrated-encoder-and-sensor-ics-for-precise-position-sensing/",
-      "ts": 1791893709
-    },
-    {
-      "link": "https://www.eejournal.com/industry_news/quantum-source-unveils-qs-link-to-connect-and-scale-quantum-computers-across-modalities/",
-      "ts": 1791893722
-    },
-    {
-      "link": "https://www.eejournal.com/industry_news/rman-aluminum-nitride-chip-resistors-deliver-high-power-for-industrial-and-automotive-electronics/",
-      "ts": 1791893739
-    },
-    {
       "link": "https://hackaday.com/2026/10/14/rendering-3d-prints-from-g-code/",
       "ts": 1791970890
     },
@@ -71,6 +55,86 @@
     {
       "link": "https://www.embedded.com/marvell-introduces-six-channel-cxl-3-2-memory-expanders/",
       "ts": 1791971564
+    },
+    {
+      "link": "https://hackaday.com/2026/10/15/building-an-m7-pan-tilt-head-controller/",
+      "ts": 1792056037
+    },
+    {
+      "link": "https://hackaday.com/2026/10/14/pager-converted-to-meshtastic-node/",
+      "ts": 1792056053
+    },
+    {
+      "link": "https://hackaday.com/2026/10/14/ai-controls-iphone-via-esp32/",
+      "ts": 1792056075
+    },
+    {
+      "link": "https://hackaday.com/2026/10/14/single-button-handheld-gaming-console/",
+      "ts": 1792056098
+    },
+    {
+      "link": "https://hackaday.com/2026/10/14/using-an-esp32-c3s-rf-hardware-for-dvb-s2-video-transmission/",
+      "ts": 1792056115
+    },
+    {
+      "link": "https://hackaday.com/2026/10/14/tiny-e-paper-display-delivers-30-fps-of-game-boy-fun/",
+      "ts": 1792056151
+    },
+    {
+      "link": "https://hackaday.com/2026/10/14/2026-hackaday-supercon-workshops-are-open/",
+      "ts": 1792056196
+    },
+    {
+      "link": "https://www.embedded.com/microchip-unveils-pcie-gen-6-and-nvme-devices-for-data-centers/",
+      "ts": 1792056210
+    },
+    {
+      "link": "https://www.embedded.com/axiado-arm-integrate-ai-security-into-agi-cpu-servers/",
+      "ts": 1792056241
+    },
+    {
+      "link": "https://www.embedded.com/designing-ai-data-center-fabrics-with-pcie-6-0-high-radix-switches/",
+      "ts": 1792056257
+    },
+    {
+      "link": "https://www.embedded.com/chiplets-at-the-edge-physical-edge-computing-engineering-cyber-resilient-sdvs-embedded-week-insights/",
+      "ts": 1792056274
+    },
+    {
+      "link": "https://www.embedded.com/microchip-adds-parallel-sensing-to-touch-controllers/",
+      "ts": 1792056300
+    },
+    {
+      "link": "https://www.embedded.com/qorvo-introduces-x-band-rffe-targeting-aesa-radar-designs/",
+      "ts": 1792056319
+    },
+    {
+      "link": "https://www.embedded.com/chiplets-at-the-edge-how-modular-socs-redefine-performance-per-watt/",
+      "ts": 1792056341
+    },
+    {
+      "link": "https://www.eejournal.com/industry_news/recom-and-celus-partner-to-bring-recom-power-designs-to-the-celus-design-platform/",
+      "ts": 1792056354
+    },
+    {
+      "link": "https://www.eejournal.com/industry_news/tdk-introduces-new-dual-die-stray-field-robust-motor-position-sensor-for-asil-d-fail-operational-applications/",
+      "ts": 1792056373
+    },
+    {
+      "link": "https://www.eejournal.com/industry_news/siemens-tessent-ecosystem-enables-direct-test-pattern-execution-via-pcie-and-usb/",
+      "ts": 1792056406
+    },
+    {
+      "link": "https://www.eejournal.com/industry_news/stmicroelectronics-reveals-high-accuracy-two-in-one-altitude-and-underwater-depth-sensor-for-wearables-and-sports-cameras/",
+      "ts": 1792056427
+    },
+    {
+      "link": "https://www.eejournal.com/industry_news/antaira-delivers-baba-phase-2-compliant-industrial-ethernet-switch-unveils-100w-poe-model-for-q1-2027/",
+      "ts": 1792056464
+    },
+    {
+      "link": "https://www.eejournal.com/industry_news/ti-unveils-new-adc-to-enable-nanosecond-level-telemetry-and-minimize-downtime-in-ai-data-centers/",
+      "ts": 1792056480
     }
   ],
   "sent_magazines": [
@@ -89,6 +153,9 @@
     "I-Connect007|September 2026",
     "PCB007|September 2026",
     "Design007|September 2026",
-    "SMT007|October 2026"
+    "SMT007|October 2026",
+    "I-Connect007|October 2026",
+    "PCB007|October 2026",
+    "Design007|October 2026"
   ]
 }
