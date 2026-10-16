@@ -1,62 +1,6 @@
 {
   "sent_news": [
     {
-      "link": "https://hackaday.com/2026/10/14/rendering-3d-prints-from-g-code/",
-      "ts": 1791970890
-    },
-    {
-      "link": "https://hackaday.com/2026/10/13/does-it-run-duke-nukem-3d/",
-      "ts": 1791970915
-    },
-    {
-      "link": "https://hackaday.com/2026/10/13/counting-the-pet-bottles-needed-to-make-1-kg-of-printer-filament/",
-      "ts": 1791971185
-    },
-    {
-      "link": "https://www.eevblog.com/2026/10/12/eevblog-1778-product-power-measurement-masterclass-%c2%b5timer-part-3/",
-      "ts": 1791971210
-    },
-    {
-      "link": "https://www.eevblog.com/2026/10/12/eevblog-1777-miele-w1-door-interlock-teardown/",
-      "ts": 1791971225
-    },
-    {
-      "link": "https://www.eevblog.com/2026/09/28/eevblog-1776-get-paid-175-hr-to-eliminate-your-own-pcb-design-job/",
-      "ts": 1791971259
-    },
-    {
-      "link": "https://www.eevblog.com/2026/09/28/eevblog-1775-mailbag/",
-      "ts": 1791971277
-    },
-    {
-      "link": "https://www.eevblog.com/2026/09/28/eevblog-1773-paypal-here-pos-terminal-teardown/",
-      "ts": 1791971393
-    },
-    {
-      "link": "https://www.eevblog.com/2026/09/15/eevblog-1772-opamp-exam-question-2-complex-electric-boogaloo/",
-      "ts": 1791971417
-    },
-    {
-      "link": "https://www.eevblog.com/2026/09/15/eevblog-1771-a-tricky-opamp-exam-question/",
-      "ts": 1791971431
-    },
-    {
-      "link": "https://www.eevblog.com/2026/09/08/eevblog-1769-who-needs-three-phases-repair/",
-      "ts": 1791971517
-    },
-    {
-      "link": "https://www.embedded.com/designing-edge-ai-for-real-time-systems/",
-      "ts": 1791971530
-    },
-    {
-      "link": "https://www.embedded.com/ti-unveils-3-gsps-adc-for-ai-data-centers-at-ocp/",
-      "ts": 1791971550
-    },
-    {
-      "link": "https://www.embedded.com/marvell-introduces-six-channel-cxl-3-2-memory-expanders/",
-      "ts": 1791971564
-    },
-    {
       "link": "https://hackaday.com/2026/10/15/building-an-m7-pan-tilt-head-controller/",
       "ts": 1792056037
     },
@@ -135,6 +79,70 @@
     {
       "link": "https://www.eejournal.com/industry_news/ti-unveils-new-adc-to-enable-nanosecond-level-telemetry-and-minimize-downtime-in-ai-data-centers/",
       "ts": 1792056480
+    },
+    {
+      "link": "https://hackaday.com/2026/10/15/another-wireless-chip-has-a-hidden-sdr-revealed/",
+      "ts": 1792142124
+    },
+    {
+      "link": "https://hackaday.com/2026/10/15/using-optical-waveguide-arrays-to-make-sheets-sense-shapes/",
+      "ts": 1792142139
+    },
+    {
+      "link": "https://hackaday.com/2026/10/15/45-years-later-the-sinclair-ula-design-documents-surface/",
+      "ts": 1792142185
+    },
+    {
+      "link": "https://hackaday.com/2026/10/15/linux-kernel-drops-ai-tag-requirement-uses-meta-ai-for-code-reviews/",
+      "ts": 1792142199
+    },
+    {
+      "link": "https://hackaday.com/2026/10/15/c64-hardware-simulator-isnt-just-for-playing-around/",
+      "ts": 1792142224
+    },
+    {
+      "link": "https://hackaday.com/2026/10/15/hand-machined-stake-sharpener-just-in-time-for-dracula-season/",
+      "ts": 1792142245
+    },
+    {
+      "link": "https://www.embedded.com/from-spooky-action-to-quantum-internet-communication-takes-to-the-air/",
+      "ts": 1792142289
+    },
+    {
+      "link": "https://www.embedded.com/solving-the-edge-computing-energy-problem/",
+      "ts": 1792142321
+    },
+    {
+      "link": "https://www.embedded.com/designing-edge-ai-for-real-time-systems/",
+      "ts": 1792142360
+    },
+    {
+      "link": "https://www.embedded.com/ti-unveils-3-gsps-adc-for-ai-data-centers-at-ocp/",
+      "ts": 1792142375
+    },
+    {
+      "link": "https://www.eejournal.com/industry_news/testblox-launches-small-form-factor-multi-vendor-platform-for-in-fixture-functional-test/",
+      "ts": 1792142405
+    },
+    {
+      "link": "https://www.eejournal.com/industry_news/von-ardenne-addresses-semiconductor-panel-level-packaging-market-with-new-hipims-deposition-solution/",
+      "ts": 1792142427
+    },
+    {
+      "link": "https://www.eejournal.com/industry_news/saxon-q-shows-that-room-temperature-quantum-computers-can-rival-the-performance-of-superconducting-processors/",
+      "ts": 1792142438
+    },
+    {
+      "link": "https://www.eejournal.com/industry_news/siemens-transforms-computational-lithography-for-next-generation-ai-semiconductors-with-nvidia-culitho/",
+      "ts": 1792142494
+    },
+    {
+      "link": "https://www.eejournal.com/article/no-engineer-is-an-island-the-butterfly-effect-engineering-edition/",
+      "ts": 1792142573
+    },
+    {
+      "link": "https://blog.adafruit.com/2026/10/15/gothic-raven-mask-wearable-layered-feather-mask-with-sharp-beak-3dthursday-3dprinting/",
+      "ts": 1792142659
     }
   ],
   "sent_magazines": [
