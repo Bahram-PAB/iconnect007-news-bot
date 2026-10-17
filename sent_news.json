@@ -1,86 +1,6 @@
 {
   "sent_news": [
     {
-      "link": "https://hackaday.com/2026/10/15/building-an-m7-pan-tilt-head-controller/",
-      "ts": 1792056037
-    },
-    {
-      "link": "https://hackaday.com/2026/10/14/pager-converted-to-meshtastic-node/",
-      "ts": 1792056053
-    },
-    {
-      "link": "https://hackaday.com/2026/10/14/ai-controls-iphone-via-esp32/",
-      "ts": 1792056075
-    },
-    {
-      "link": "https://hackaday.com/2026/10/14/single-button-handheld-gaming-console/",
-      "ts": 1792056098
-    },
-    {
-      "link": "https://hackaday.com/2026/10/14/using-an-esp32-c3s-rf-hardware-for-dvb-s2-video-transmission/",
-      "ts": 1792056115
-    },
-    {
-      "link": "https://hackaday.com/2026/10/14/tiny-e-paper-display-delivers-30-fps-of-game-boy-fun/",
-      "ts": 1792056151
-    },
-    {
-      "link": "https://hackaday.com/2026/10/14/2026-hackaday-supercon-workshops-are-open/",
-      "ts": 1792056196
-    },
-    {
-      "link": "https://www.embedded.com/microchip-unveils-pcie-gen-6-and-nvme-devices-for-data-centers/",
-      "ts": 1792056210
-    },
-    {
-      "link": "https://www.embedded.com/axiado-arm-integrate-ai-security-into-agi-cpu-servers/",
-      "ts": 1792056241
-    },
-    {
-      "link": "https://www.embedded.com/designing-ai-data-center-fabrics-with-pcie-6-0-high-radix-switches/",
-      "ts": 1792056257
-    },
-    {
-      "link": "https://www.embedded.com/chiplets-at-the-edge-physical-edge-computing-engineering-cyber-resilient-sdvs-embedded-week-insights/",
-      "ts": 1792056274
-    },
-    {
-      "link": "https://www.embedded.com/microchip-adds-parallel-sensing-to-touch-controllers/",
-      "ts": 1792056300
-    },
-    {
-      "link": "https://www.embedded.com/qorvo-introduces-x-band-rffe-targeting-aesa-radar-designs/",
-      "ts": 1792056319
-    },
-    {
-      "link": "https://www.embedded.com/chiplets-at-the-edge-how-modular-socs-redefine-performance-per-watt/",
-      "ts": 1792056341
-    },
-    {
-      "link": "https://www.eejournal.com/industry_news/recom-and-celus-partner-to-bring-recom-power-designs-to-the-celus-design-platform/",
-      "ts": 1792056354
-    },
-    {
-      "link": "https://www.eejournal.com/industry_news/tdk-introduces-new-dual-die-stray-field-robust-motor-position-sensor-for-asil-d-fail-operational-applications/",
-      "ts": 1792056373
-    },
-    {
-      "link": "https://www.eejournal.com/industry_news/siemens-tessent-ecosystem-enables-direct-test-pattern-execution-via-pcie-and-usb/",
-      "ts": 1792056406
-    },
-    {
-      "link": "https://www.eejournal.com/industry_news/stmicroelectronics-reveals-high-accuracy-two-in-one-altitude-and-underwater-depth-sensor-for-wearables-and-sports-cameras/",
-      "ts": 1792056427
-    },
-    {
-      "link": "https://www.eejournal.com/industry_news/antaira-delivers-baba-phase-2-compliant-industrial-ethernet-switch-unveils-100w-poe-model-for-q1-2027/",
-      "ts": 1792056464
-    },
-    {
-      "link": "https://www.eejournal.com/industry_news/ti-unveils-new-adc-to-enable-nanosecond-level-telemetry-and-minimize-downtime-in-ai-data-centers/",
-      "ts": 1792056480
-    },
-    {
       "link": "https://hackaday.com/2026/10/15/another-wireless-chip-has-a-hidden-sdr-revealed/",
       "ts": 1792142124
     },
@@ -143,6 +63,82 @@
     {
       "link": "https://blog.adafruit.com/2026/10/15/gothic-raven-mask-wearable-layered-feather-mask-with-sharp-beak-3dthursday-3dprinting/",
       "ts": 1792142659
+    },
+    {
+      "link": "https://hackaday.com/2026/10/17/making-one-fender-from-another/",
+      "ts": 1792226746
+    },
+    {
+      "link": "https://hackaday.com/2026/10/16/takto-open-source-hand-tracking-built-like-lego/",
+      "ts": 1792226766
+    },
+    {
+      "link": "https://hackaday.com/2026/10/16/the-trials-and-tribulations-of-your-first-badge/",
+      "ts": 1792226781
+    },
+    {
+      "link": "https://hackaday.com/2026/10/16/simplifying-slide-rule-calculations-with-trig/",
+      "ts": 1792226794
+    },
+    {
+      "link": "https://hackaday.com/2026/10/16/the-10e-gamepad/",
+      "ts": 1792226810
+    },
+    {
+      "link": "https://hackaday.com/2026/10/16/fairbuds-2-teardown-shows-little-glue-easy-battery-swap/",
+      "ts": 1792226824
+    },
+    {
+      "link": "https://hackaday.com/2026/10/16/hackaday-podcast-episode-391-tuned-in-to-esp32-sdr-new-old-pagers-and-bugs-on-mars/",
+      "ts": 1792226841
+    },
+    {
+      "link": "https://www.eevblog.com/2026/10/12/eevblog-1778-product-power-measurement-masterclass-%c2%b5timer-part-3/",
+      "ts": 1792226855
+    },
+    {
+      "link": "https://www.eevblog.com/2026/10/12/eevblog-1777-miele-w1-door-interlock-teardown/",
+      "ts": 1792226870
+    },
+    {
+      "link": "https://www.eevblog.com/2026/09/28/eevblog-1776-get-paid-175-hr-to-eliminate-your-own-pcb-design-job/",
+      "ts": 1792226886
+    },
+    {
+      "link": "https://www.eevblog.com/2026/09/28/eevblog-1775-mailbag/",
+      "ts": 1792226899
+    },
+    {
+      "link": "https://www.eevblog.com/2026/09/28/eevblog-1774-paypal-here-part-2-security-boogaloo/",
+      "ts": 1792226919
+    },
+    {
+      "link": "https://www.eevblog.com/2026/09/28/eevblog-1773-paypal-here-pos-terminal-teardown/",
+      "ts": 1792226941
+    },
+    {
+      "link": "https://www.eevblog.com/2026/09/15/eevblog-1772-opamp-exam-question-2-complex-electric-boogaloo/",
+      "ts": 1792226960
+    },
+    {
+      "link": "https://www.eevblog.com/2026/09/15/eevblog-1771-a-tricky-opamp-exam-question/",
+      "ts": 1792226972
+    },
+    {
+      "link": "https://www.eevblog.com/2026/09/08/eevblog-1770-rigol-rsa800-real-time-spectrum-analyser-teardown-reverse-engineering/",
+      "ts": 1792226996
+    },
+    {
+      "link": "https://www.eevblog.com/2026/09/08/eevblog-1769-who-needs-three-phases-repair/",
+      "ts": 1792227019
+    },
+    {
+      "link": "https://www.embedded.com/edge-ai-for-real-time-systems-the-edge-computing-energy-problem-pcie-6-0-high-radix-switches-embedded-week-insights/",
+      "ts": 1792227041
+    },
+    {
+      "link": "https://www.embedded.com/microchip-unveils-pcie-gen-6-and-nvme-devices-for-data-centers/",
+      "ts": 1792227104
     }
   ],
   "sent_magazines": [
