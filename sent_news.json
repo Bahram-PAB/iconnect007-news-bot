@@ -1,58 +1,6 @@
 {
   "sent_news": [
     {
-      "link": "https://hackaday.com/2026/10/18/the-new-phobos-martian-moon-rover-that-weighs-in-at-only-15-grams/",
-      "ts": 1792404976
-    },
-    {
-      "link": "https://hackaday.com/2026/10/18/building-a-microscope-with-a-3d-view/",
-      "ts": 1792404993
-    },
-    {
-      "link": "https://hackaday.com/2026/10/18/a-plasma-donut/",
-      "ts": 1792405005
-    },
-    {
-      "link": "https://www.eevblog.com/2026/10/18/eevblog-1780-ledger-hardware-supply-chain-attack-examined/",
-      "ts": 1792405021
-    },
-    {
-      "link": "https://www.eevblog.com/2026/10/18/eevblog-1779-amazing-lcd-physics-%c2%b5timer-part-4/",
-      "ts": 1792405033
-    },
-    {
-      "link": "https://www.eevblog.com/2026/10/12/eevblog-1778-product-power-measurement-masterclass-%c2%b5timer-part-3/",
-      "ts": 1792405054
-    },
-    {
-      "link": "https://www.eevblog.com/2026/10/12/eevblog-1777-miele-w1-door-interlock-teardown/",
-      "ts": 1792405068
-    },
-    {
-      "link": "https://www.eevblog.com/2026/09/28/eevblog-1776-get-paid-175-hr-to-eliminate-your-own-pcb-design-job/",
-      "ts": 1792405089
-    },
-    {
-      "link": "https://www.eevblog.com/2026/09/28/eevblog-1775-mailbag/",
-      "ts": 1792405101
-    },
-    {
-      "link": "https://www.eevblog.com/2026/09/28/eevblog-1774-paypal-here-part-2-security-boogaloo/",
-      "ts": 1792405140
-    },
-    {
-      "link": "https://www.embedded.com/edge-ai-for-real-time-systems-the-edge-computing-energy-problem-pcie-6-0-high-radix-switches-embedded-week-insights/",
-      "ts": 1792405380
-    },
-    {
-      "link": "https://www.embedded.com/elektrobit-and-microchip-simplify-autosar-integration/",
-      "ts": 1792405442
-    },
-    {
-      "link": "https://www.embedded.com/from-spooky-action-to-quantum-internet-communication-takes-to-the-air/",
-      "ts": 1792405502
-    },
-    {
       "link": "https://www.embedded.com/microchip-unveils-pcie-gen-6-and-nvme-devices-for-data-centers/",
       "ts": 1792489769
     },
@@ -71,6 +19,34 @@
     {
       "link": "https://www.eejournal.com/industry_news/seco-modular-vision-10-1-mx95-enters-mass-production/",
       "ts": 1792489969
+    },
+    {
+      "link": "https://www.eevblog.com/2026/09/28/eevblog-1774-paypal-here-part-2-security-boogaloo/",
+      "ts": 1792575934
+    },
+    {
+      "link": "https://www.eevblog.com/2026/09/28/eevblog-1773-paypal-here-pos-terminal-teardown/",
+      "ts": 1792575961
+    },
+    {
+      "link": "https://www.eevblog.com/2026/09/15/eevblog-1772-opamp-exam-question-2-complex-electric-boogaloo/",
+      "ts": 1792575979
+    },
+    {
+      "link": "https://www.eevblog.com/2026/09/15/eevblog-1771-a-tricky-opamp-exam-question/",
+      "ts": 1792576020
+    },
+    {
+      "link": "https://www.embedded.com/altera-expands-defense-grade-agilex-fpga-portfolio/",
+      "ts": 1792576039
+    },
+    {
+      "link": "https://www.embedded.com/synaptics-claims-a-new-class-of-edge-ai-processors-expands-coralboard-platform/",
+      "ts": 1792576055
+    },
+    {
+      "link": "https://www.embedded.com/seco-modular-vision-10-1-mx95-enters-mass-production/",
+      "ts": 1792576099
     }
   ],
   "sent_magazines": [
