@@ -1,34 +1,5 @@
 {
-  "sent_news": [
-    {
-      "link": "https://www.eevblog.com/2026/09/28/eevblog-1774-paypal-here-part-2-security-boogaloo/",
-      "ts": 1792575934
-    },
-    {
-      "link": "https://www.eevblog.com/2026/09/28/eevblog-1773-paypal-here-pos-terminal-teardown/",
-      "ts": 1792575961
-    },
-    {
-      "link": "https://www.eevblog.com/2026/09/15/eevblog-1772-opamp-exam-question-2-complex-electric-boogaloo/",
-      "ts": 1792575979
-    },
-    {
-      "link": "https://www.eevblog.com/2026/09/15/eevblog-1771-a-tricky-opamp-exam-question/",
-      "ts": 1792576020
-    },
-    {
-      "link": "https://www.embedded.com/altera-expands-defense-grade-agilex-fpga-portfolio/",
-      "ts": 1792576039
-    },
-    {
-      "link": "https://www.embedded.com/synaptics-claims-a-new-class-of-edge-ai-processors-expands-coralboard-platform/",
-      "ts": 1792576055
-    },
-    {
-      "link": "https://www.embedded.com/seco-modular-vision-10-1-mx95-enters-mass-production/",
-      "ts": 1792576099
-    }
-  ],
+  "sent_news": [],
   "sent_magazines": [
     "I-Connect007|June 2026",
     "SMT007|July 2026",
