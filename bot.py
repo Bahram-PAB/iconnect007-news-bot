@@ -9,7 +9,8 @@ DB_FILE = 'sent_news.json'
 TELEGRAM_TOKEN = os.environ.get('TELEGRAM_TOKEN', '')
 TELEGRAM_CHAT_ID = os.environ.get('TELEGRAM_CHAT_ID', '')
 CUSTOM_API_KEY = os.environ.get('CUSTOM_API_KEY', '')
-MODEL_NAME = 'My-gemini'
+MODEL_NAME = 'gemini-3.6-flash'
+API_URL = 'https://generativelanguage.googleapis.com/v1beta/openai/chat/completions'
 
 HEADERS = {'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36'}
 
@@ -132,7 +133,7 @@ def translate_article(text, context='news'):
         return {}
     try:
         resp = requests.post(
-            'https://bahram.alwaysdata.net/v1/chat/completions',
+            API_URL,
             headers={'Authorization': f'Bearer {CUSTOM_API_KEY}', 'Content-Type': 'application/json'},
             json={
                 'model': MODEL_NAME,
@@ -141,6 +142,7 @@ def translate_article(text, context='news'):
                     {'role': 'user', 'content': context + '\n\n' + text},
                 ],
                 'temperature': 0.3,
+                'reasoning_effort': 'low',
                 'max_tokens': 2000,
                 'stream': False,
                 },
@@ -149,7 +151,9 @@ def translate_article(text, context='news'):
         if resp.status_code == 429:
             logger.warning('Rate limited')
             return {}
-        resp.raise_for_status()
+        if resp.status_code != 200:
+            logger.error('API %s: %s', resp.status_code, resp.text[:300])
+            return {}
         content = resp.json()['choices'][0]['message']['content'].strip()
         if content.startswith('```'):
             content = re.sub(r'^```(?:json)?\s*', '', content)
