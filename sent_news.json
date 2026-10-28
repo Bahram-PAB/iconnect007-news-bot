@@ -1,5 +1,78 @@
 {
-  "sent_news": [],
+  "sent_news": [
+    {
+      "link": "https://hackaday.com/2026/10/28/slam-navigation-for-an-arduino-powered-car/",
+      "ts": 1793184374
+    },
+    {
+      "link": "https://hackaday.com/2026/10/27/hacking-a-marine-radio-dish/",
+      "ts": 1793184389
+    },
+    {
+      "link": "https://hackaday.com/2026/10/27/how-a-single-university-project-started-everything/",
+      "ts": 1793184401
+    },
+    {
+      "link": "https://hackaday.com/2026/10/27/2026-retrocomputing-challenge-explore-space-with-a-credit-card-reader/",
+      "ts": 1793184411
+    },
+    {
+      "link": "https://hackaday.com/2026/10/27/where-did-your-mouse-come-from/",
+      "ts": 1793184419
+    },
+    {
+      "link": "https://hackaday.com/2026/10/27/how-bad-is-that-bridge-a-government-database/",
+      "ts": 1793184433
+    },
+    {
+      "link": "https://www.eevblog.com/2026/10/27/eevblog-1781-a-95-hioki-multimeter-dt4215/",
+      "ts": 1793184449
+    },
+    {
+      "link": "https://www.eevblog.com/2026/10/18/eevblog-1780-ledger-hardware-supply-chain-attack-examined/",
+      "ts": 1793184477
+    },
+    {
+      "link": "https://www.eevblog.com/2026/10/18/eevblog-1779-amazing-lcd-physics-%c2%b5timer-part-4/",
+      "ts": 1793184509
+    },
+    {
+      "link": "https://www.eevblog.com/2026/10/12/eevblog-1778-product-power-measurement-masterclass-%c2%b5timer-part-3/",
+      "ts": 1793184519
+    },
+    {
+      "link": "https://www.eevblog.com/2026/10/12/eevblog-1777-miele-w1-door-interlock-teardown/",
+      "ts": 1793184535
+    },
+    {
+      "link": "https://www.eevblog.com/2026/09/28/eevblog-1776-get-paid-175-hr-to-eliminate-your-own-pcb-design-job/",
+      "ts": 1793184555
+    },
+    {
+      "link": "https://www.eevblog.com/2026/09/28/eevblog-1775-mailbag/",
+      "ts": 1793184564
+    },
+    {
+      "link": "https://www.eevblog.com/2026/09/28/eevblog-1774-paypal-here-part-2-security-boogaloo/",
+      "ts": 1793184591
+    },
+    {
+      "link": "https://www.eevblog.com/2026/09/28/eevblog-1773-paypal-here-pos-terminal-teardown/",
+      "ts": 1793184606
+    },
+    {
+      "link": "https://www.eevblog.com/2026/09/15/eevblog-1772-opamp-exam-question-2-complex-electric-boogaloo/",
+      "ts": 1793184619
+    },
+    {
+      "link": "https://www.embedded.com/seco-unveils-clea-2-0-agentic-framework-for-edge-ai-applications/",
+      "ts": 1793184637
+    },
+    {
+      "link": "https://www.embedded.com/building-more-with-less-how-to-navigate-the-memory-chip-shortage/",
+      "ts": 1793184661
+    }
+  ],
   "sent_magazines": [
     "I-Connect007|June 2026",
     "SMT007|July 2026",
