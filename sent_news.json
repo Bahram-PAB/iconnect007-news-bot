@@ -1,76 +1,76 @@
 {
   "sent_news": [
     {
-      "link": "https://hackaday.com/2026/10/28/slam-navigation-for-an-arduino-powered-car/",
-      "ts": 1793184374
+      "link": "https://hackaday.com/2026/10/29/an-ai-chatbot-for-the-apocalypse/",
+      "ts": 1793271770
     },
     {
-      "link": "https://hackaday.com/2026/10/27/hacking-a-marine-radio-dish/",
-      "ts": 1793184389
+      "link": "https://hackaday.com/2026/10/29/magnetic-lock-opens-by-magic/",
+      "ts": 1793271779
     },
     {
-      "link": "https://hackaday.com/2026/10/27/how-a-single-university-project-started-everything/",
-      "ts": 1793184401
+      "link": "https://hackaday.com/2026/10/28/2026-retrocomputing-challenge-custom-risc-v-processor-for-retro-system/",
+      "ts": 1793271786
     },
     {
-      "link": "https://hackaday.com/2026/10/27/2026-retrocomputing-challenge-explore-space-with-a-credit-card-reader/",
-      "ts": 1793184411
+      "link": "https://hackaday.com/2026/10/28/battery-prototype-uses-superextensive-quantum-effects-to-charge-faster/",
+      "ts": 1793271794
     },
     {
-      "link": "https://hackaday.com/2026/10/27/where-did-your-mouse-come-from/",
-      "ts": 1793184419
+      "link": "https://hackaday.com/2026/10/28/hacking-the-modern-tamagotchi-with-uart/",
+      "ts": 1793271804
     },
     {
-      "link": "https://hackaday.com/2026/10/27/how-bad-is-that-bridge-a-government-database/",
-      "ts": 1793184433
+      "link": "https://hackaday.com/2026/10/28/does-running-an-e-paper-display-at-30-fps-destroy-it/",
+      "ts": 1793271812
+    },
+    {
+      "link": "https://hackaday.com/2026/10/28/c64-keycaps-for-everybody/",
+      "ts": 1793271820
     },
     {
       "link": "https://www.eevblog.com/2026/10/27/eevblog-1781-a-95-hioki-multimeter-dt4215/",
-      "ts": 1793184449
+      "ts": 1793271827
     },
     {
       "link": "https://www.eevblog.com/2026/10/18/eevblog-1780-ledger-hardware-supply-chain-attack-examined/",
-      "ts": 1793184477
+      "ts": 1793271835
     },
     {
       "link": "https://www.eevblog.com/2026/10/18/eevblog-1779-amazing-lcd-physics-%c2%b5timer-part-4/",
-      "ts": 1793184509
+      "ts": 1793271842
     },
     {
       "link": "https://www.eevblog.com/2026/10/12/eevblog-1778-product-power-measurement-masterclass-%c2%b5timer-part-3/",
-      "ts": 1793184519
+      "ts": 1793271850
     },
     {
       "link": "https://www.eevblog.com/2026/10/12/eevblog-1777-miele-w1-door-interlock-teardown/",
-      "ts": 1793184535
+      "ts": 1793271857
     },
     {
       "link": "https://www.eevblog.com/2026/09/28/eevblog-1776-get-paid-175-hr-to-eliminate-your-own-pcb-design-job/",
-      "ts": 1793184555
+      "ts": 1793271865
     },
     {
       "link": "https://www.eevblog.com/2026/09/28/eevblog-1775-mailbag/",
-      "ts": 1793184564
-    },
-    {
-      "link": "https://www.eevblog.com/2026/09/28/eevblog-1774-paypal-here-part-2-security-boogaloo/",
-      "ts": 1793184591
+      "ts": 1793271873
     },
     {
       "link": "https://www.eevblog.com/2026/09/28/eevblog-1773-paypal-here-pos-terminal-teardown/",
-      "ts": 1793184606
+      "ts": 1793271885
     },
     {
       "link": "https://www.eevblog.com/2026/09/15/eevblog-1772-opamp-exam-question-2-complex-electric-boogaloo/",
-      "ts": 1793184619
+      "ts": 1793271893
+    },
+    {
+      "link": "https://www.embedded.com/qt-group-introduces-clate-for-ai-powered-embedded-ux-design/",
+      "ts": 1793271901
     },
     {
       "link": "https://www.embedded.com/seco-unveils-clea-2-0-agentic-framework-for-edge-ai-applications/",
-      "ts": 1793184637
-    },
-    {
-      "link": "https://www.embedded.com/building-more-with-less-how-to-navigate-the-memory-chip-shortage/",
-      "ts": 1793184661
+      "ts": 1793271915
     }
   ],
   "sent_magazines": [
