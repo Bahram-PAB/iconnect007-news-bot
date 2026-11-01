@@ -1,132 +1,60 @@
 {
   "sent_news": [
     {
-      "link": "https://hackaday.com/2026/10/30/snake-on-a-seven-segment-display-is-gloriously-bad/",
-      "ts": 1793357970
+      "link": "https://hackaday.com/2026/11/01/building-an-ads-b-receiver-for-less-than-you-think/",
+      "ts": 1793532459
     },
     {
-      "link": "https://hackaday.com/2026/10/29/is-this-the-only-instrument-you-need/",
-      "ts": 1793357978
+      "link": "https://hackaday.com/2026/10/31/huge-palmos-development-archive-goes-online-thanks-to-personal-backups/",
+      "ts": 1793532467
     },
     {
-      "link": "https://hackaday.com/2026/10/29/putting-a-mister-marquee-on-a-better-display/",
-      "ts": 1793357986
+      "link": "https://hackaday.com/2026/10/31/upgrading-an-action-camera-with-an-external-battery/",
+      "ts": 1793532474
     },
     {
-      "link": "https://hackaday.com/2026/10/29/replicating-the-color-changing-effect-of-the-lycurgus-cup/",
-      "ts": 1793357998
+      "link": "https://hackaday.com/2026/10/31/rooting-an-amazon-echo-dot/",
+      "ts": 1793532482
     },
     {
-      "link": "https://hackaday.com/2026/10/29/an-attempt-at-a-useful-desktop-os-for-microcontrollers/",
-      "ts": 1793358009
+      "link": "https://hackaday.com/2026/10/31/voyager-1-briefly-goes-silent-scaring-everyone/",
+      "ts": 1793532490
     },
     {
-      "link": "https://hackaday.com/2026/10/29/2026-hackaday-supercon-all-the-speakers/",
-      "ts": 1793358017
-    },
-    {
-      "link": "https://hackaday.com/2026/10/29/robot-picks-up-othello/",
-      "ts": 1793358025
-    },
-    {
-      "link": "https://www.eevblog.com/2026/09/28/eevblog-1774-paypal-here-part-2-security-boogaloo/",
-      "ts": 1793358034
-    },
-    {
-      "link": "https://www.embedded.com/ceva-expands-neupro-npu-portfolio-into-ai-infrastructure/",
-      "ts": 1793358041
-    },
-    {
-      "link": "https://www.embedded.com/celus-adds-agentic-ai-workflow-to-its-electronics-design-assistant/",
-      "ts": 1793358050
-    },
-    {
-      "link": "https://www.embedded.com/when-engineering-apps-need-agentic-ai/",
-      "ts": 1793358058
-    },
-    {
-      "link": "https://www.embedded.com/building-more-with-less-how-to-navigate-the-memory-chip-shortage/",
-      "ts": 1793358065
-    },
-    {
-      "link": "https://www.embedded.com/cadence-launches-maestro-ai-models-for-chip-and-system-design/",
-      "ts": 1793358073
-    },
-    {
-      "link": "https://www.eejournal.com/industry_news/renesas-expands-rl78-family-with-ultra-low-power-16-bit-rl78-g21-mcu-optimized-for-smart-appliance-system-control/",
-      "ts": 1793358091
-    },
-    {
-      "link": "https://www.eejournal.com/industry_news/advanced-energy-unveils-centra-smart-hub-for-improved-temperature-measurement-in-next-generation-semiconductor-tools/",
-      "ts": 1793358099
-    },
-    {
-      "link": "https://www.eejournal.com/industry_news/tdk-launches-1000-v-and-1500-v-contactors-for-xevs-dc-fast-charging-and-ai-data-center-infrastructure/",
-      "ts": 1793358107
-    },
-    {
-      "link": "https://www.eejournal.com/industry_news/hirose-develops-narrow-width-hybrid-fpc-to-board-connector-for-space-constrained-applications/",
-      "ts": 1793358118
-    },
-    {
-      "link": "https://hackaday.com/2026/10/31/3d-printed-einstein-szilard-refrigerator-cools-with-fire/",
-      "ts": 1793442812
-    },
-    {
-      "link": "https://hackaday.com/2026/10/30/novelty-camera-to-usb-camera/",
-      "ts": 1793442844
-    },
-    {
-      "link": "https://hackaday.com/2026/10/30/vr-headset-ditches-the-base-stations-with-diy-tracking/",
-      "ts": 1793442864
-    },
-    {
-      "link": "https://hackaday.com/2026/10/30/making-internal-combustion-engines-better-with-more-valves/",
-      "ts": 1793442889
-    },
-    {
-      "link": "https://hackaday.com/2026/10/30/a-modern-smalltalk/",
-      "ts": 1793442913
-    },
-    {
-      "link": "https://hackaday.com/2026/10/30/hackaday-podcast-episode-393-epaper-tamagotchi-hacks-and-supercon-talks-galore/",
-      "ts": 1793442922
+      "link": "https://hackaday.com/2026/10/31/diy-wifi-analyzer-sniffs-out-congestion-and-coverage-issues-suggests-fixes/",
+      "ts": 1793532498
     },
     {
       "link": "https://www.eevblog.com/2026/10/31/eevblog-1783-can-ai-reverse-engineer-the-121gw-multimeter-firmware/",
-      "ts": 1793442936
-    },
-    {
-      "link": "https://www.eevblog.com/2026/10/31/eevblog-1782-trezor-safe-3-hardware-wallet-teardown-inspection/",
-      "ts": 1793442950
+      "ts": 1793532509
     },
     {
       "link": "https://www.eevblog.com/2026/10/27/eevblog-1781-a-95-hioki-multimeter-dt4215/",
-      "ts": 1793442964
+      "ts": 1793532520
     },
     {
       "link": "https://www.eevblog.com/2026/10/18/eevblog-1780-ledger-hardware-supply-chain-attack-examined/",
-      "ts": 1793442995
+      "ts": 1793532527
+    },
+    {
+      "link": "https://www.eevblog.com/2026/10/18/eevblog-1779-amazing-lcd-physics-%c2%b5timer-part-4/",
+      "ts": 1793532536
     },
     {
       "link": "https://www.eevblog.com/2026/10/12/eevblog-1778-product-power-measurement-masterclass-%c2%b5timer-part-3/",
-      "ts": 1793443080
+      "ts": 1793532546
     },
     {
       "link": "https://www.eevblog.com/2026/10/12/eevblog-1777-miele-w1-door-interlock-teardown/",
-      "ts": 1793443100
+      "ts": 1793532554
     },
     {
-      "link": "https://www.eevblog.com/2026/09/28/eevblog-1775-mailbag/",
-      "ts": 1793443138
+      "link": "https://www.eevblog.com/2026/09/28/eevblog-1776-get-paid-175-hr-to-eliminate-your-own-pcb-design-job/",
+      "ts": 1793532561
     },
     {
-      "link": "https://www.embedded.com/qt-group-introduces-clate-for-ai-powered-embedded-ux-design/",
-      "ts": 1793443220
-    },
-    {
-      "link": "https://www.embedded.com/seco-unveils-clea-2-0-agentic-framework-for-edge-ai-applications/",
-      "ts": 1793443231
+      "link": "https://www.embedded.com/ceva-expands-neupro-npu-portfolio-into-ai-infrastructure/",
+      "ts": 1793532582
     }
   ],
   "sent_magazines": [
