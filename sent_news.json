@@ -75,6 +75,78 @@
     {
       "link": "https://www.embedded.com/ceva-expands-neupro-npu-portfolio-into-ai-infrastructure/",
       "ts": 1793623913
+    },
+    {
+      "link": "https://hackaday.com/2026/11/03/the-components-for-life-may-not-have-arrived-by-comet/",
+      "ts": 1793708075
+    },
+    {
+      "link": "https://hackaday.com/2026/11/02/nemesis-gives-you-control-over-your-hyundai-head-unit/",
+      "ts": 1793708084
+    },
+    {
+      "link": "https://hackaday.com/2026/11/02/flying-an-rc-airplane-with-twin-airblower-edfs/",
+      "ts": 1793708101
+    },
+    {
+      "link": "https://hackaday.com/2026/11/02/investigating-whether-zener-diodes-work-for-esd-protection/",
+      "ts": 1793708108
+    },
+    {
+      "link": "https://hackaday.com/2026/11/02/ask-hackaday-what-puts-this-photo-in-the-pink/",
+      "ts": 1793708117
+    },
+    {
+      "link": "https://hackaday.com/2026/11/02/solar-light-shows-why-replacing-nimh-with-li-ion-is-dangerous/",
+      "ts": 1793708127
+    },
+    {
+      "link": "https://hackaday.com/2026/11/02/looking-for-a-cellular-modem/",
+      "ts": 1793708135
+    },
+    {
+      "link": "https://www.embedded.com/abr-launches-speech-ai-sdk-for-alif-processors/",
+      "ts": 1793708149
+    },
+    {
+      "link": "https://www.embedded.com/the-hidden-engineering-tax-on-connected-products-security-updates-and-compliance-explained/",
+      "ts": 1793708159
+    },
+    {
+      "link": "https://www.embedded.com/altera-brings-fpgas-to-physical-ai-with-agilex-2x-and-an-agentic-design-assistant/",
+      "ts": 1793708168
+    },
+    {
+      "link": "https://www.embedded.com/celus-adds-agentic-ai-workflow-to-its-electronics-design-assistant/",
+      "ts": 1793708178
+    },
+    {
+      "link": "https://www.embedded.com/qt-group-introduces-clate-for-ai-powered-embedded-ux-design/",
+      "ts": 1793708186
+    },
+    {
+      "link": "https://www.embedded.com/when-engineering-apps-need-agentic-ai/",
+      "ts": 1793708196
+    },
+    {
+      "link": "https://www.embedded.com/seco-unveils-clea-2-0-agentic-framework-for-edge-ai-applications/",
+      "ts": 1793708206
+    },
+    {
+      "link": "https://www.embedded.com/building-more-with-less-how-to-navigate-the-memory-chip-shortage/",
+      "ts": 1793708240
+    },
+    {
+      "link": "https://www.eejournal.com/industry_news/flux-gmbh-launches-ind-max-dual-encoder-for-safety-critical-applications/",
+      "ts": 1793708253
+    },
+    {
+      "link": "https://www.eejournal.com/industry_news/emis-to-showcase-emi-filter-range-at-sps-2026-global-emc-solutions-for-industry/",
+      "ts": 1793708267
+    },
+    {
+      "link": "https://www.eejournal.com/article/in-memorium-margaret-hamilton-nasas-first-software-engineer-helped-send-apollo-to-the-moon/",
+      "ts": 1793708276
     }
   ],
   "sent_magazines": [
@@ -96,6 +168,7 @@
     "SMT007|October 2026",
     "I-Connect007|October 2026",
     "PCB007|October 2026",
-    "Design007|October 2026"
+    "Design007|October 2026",
+    "SMT007|November 2026"
   ]
 }
