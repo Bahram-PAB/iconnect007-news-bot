@@ -1,152 +1,76 @@
 {
   "sent_news": [
     {
-      "link": "https://hackaday.com/2026/11/02/static-radio-for-the-chumby-one/",
-      "ts": 1793623736
+      "link": "https://hackaday.com/2026/11/04/a-ridiculous-journey-to-set-the-clock-in-a-2014-renault/",
+      "ts": 1793795184
     },
     {
-      "link": "https://hackaday.com/2026/11/02/a-hackable-analog-phone-system/",
-      "ts": 1793623749
+      "link": "https://hackaday.com/2026/11/04/reading-data-from-an-unwilling-blood-pressure-monitor/",
+      "ts": 1793795197
     },
     {
-      "link": "https://hackaday.com/2026/11/01/building-the-stranger-things-lights-for-halloween/",
-      "ts": 1793623756
+      "link": "https://hackaday.com/2026/11/03/as-llms-devour-the-storage-market-fujifilm-bets-on-tape/",
+      "ts": 1793795207
     },
     {
-      "link": "https://hackaday.com/2026/11/01/hackaday-links-november-1-2026/",
-      "ts": 1793623764
+      "link": "https://hackaday.com/2026/11/03/cat-feeder-ensures-fed-cats/",
+      "ts": 1793795218
     },
     {
-      "link": "https://hackaday.com/2026/11/01/cheap-fpga-board-becomes-retro-style-computer/",
-      "ts": 1793623773
+      "link": "https://hackaday.com/2026/11/03/etching-press-aims-to-impress/",
+      "ts": 1793795276
     },
     {
-      "link": "https://hackaday.com/2026/11/01/a-game-engine-for-microcontrollers/",
-      "ts": 1793623782
+      "link": "https://hackaday.com/2026/11/03/toddler-phone-calls-family-and-no-one-else/",
+      "ts": 1793795302
     },
     {
-      "link": "https://hackaday.com/2026/11/01/an-electronic-candle-you-can-set-on-fire/",
-      "ts": 1793623790
+      "link": "https://hackaday.com/2026/11/03/detecting-an-eight-magnetic-pole-state-using-chiral-phonons/",
+      "ts": 1793795315
     },
     {
       "link": "https://www.eevblog.com/2026/10/31/eevblog-1783-can-ai-reverse-engineer-the-121gw-multimeter-firmware/",
-      "ts": 1793623800
+      "ts": 1793795323
     },
     {
       "link": "https://www.eevblog.com/2026/10/31/eevblog-1782-trezor-safe-3-hardware-wallet-teardown-inspection/",
-      "ts": 1793623830
+      "ts": 1793795335
     },
     {
       "link": "https://www.eevblog.com/2026/10/27/eevblog-1781-a-95-hioki-multimeter-dt4215/",
-      "ts": 1793623838
+      "ts": 1793795346
     },
     {
       "link": "https://www.eevblog.com/2026/10/18/eevblog-1780-ledger-hardware-supply-chain-attack-examined/",
-      "ts": 1793623846
+      "ts": 1793795353
     },
     {
       "link": "https://www.eevblog.com/2026/10/18/eevblog-1779-amazing-lcd-physics-%c2%b5timer-part-4/",
-      "ts": 1793623854
+      "ts": 1793795376
     },
     {
       "link": "https://www.eevblog.com/2026/10/12/eevblog-1778-product-power-measurement-masterclass-%c2%b5timer-part-3/",
-      "ts": 1793623861
-    },
-    {
-      "link": "https://www.eevblog.com/2026/10/12/eevblog-1777-miele-w1-door-interlock-teardown/",
-      "ts": 1793623869
+      "ts": 1793795386
     },
     {
       "link": "https://www.eevblog.com/2026/09/28/eevblog-1776-get-paid-175-hr-to-eliminate-your-own-pcb-design-job/",
-      "ts": 1793623877
+      "ts": 1793795406
     },
     {
       "link": "https://www.eevblog.com/2026/09/28/eevblog-1775-mailbag/",
-      "ts": 1793623885
+      "ts": 1793795423
     },
     {
       "link": "https://www.eevblog.com/2026/09/28/eevblog-1774-paypal-here-part-2-security-boogaloo/",
-      "ts": 1793623893
+      "ts": 1793795430
     },
     {
-      "link": "https://www.embedded.com/development-platforms-for-edge-ai-when-engineering-apps-need-agentic-ai-real-time-sensing-embedded-week-insights/",
-      "ts": 1793623900
-    },
-    {
-      "link": "https://www.embedded.com/ceva-expands-neupro-npu-portfolio-into-ai-infrastructure/",
-      "ts": 1793623913
-    },
-    {
-      "link": "https://hackaday.com/2026/11/03/the-components-for-life-may-not-have-arrived-by-comet/",
-      "ts": 1793708075
-    },
-    {
-      "link": "https://hackaday.com/2026/11/02/nemesis-gives-you-control-over-your-hyundai-head-unit/",
-      "ts": 1793708084
-    },
-    {
-      "link": "https://hackaday.com/2026/11/02/flying-an-rc-airplane-with-twin-airblower-edfs/",
-      "ts": 1793708101
-    },
-    {
-      "link": "https://hackaday.com/2026/11/02/investigating-whether-zener-diodes-work-for-esd-protection/",
-      "ts": 1793708108
-    },
-    {
-      "link": "https://hackaday.com/2026/11/02/ask-hackaday-what-puts-this-photo-in-the-pink/",
-      "ts": 1793708117
-    },
-    {
-      "link": "https://hackaday.com/2026/11/02/solar-light-shows-why-replacing-nimh-with-li-ion-is-dangerous/",
-      "ts": 1793708127
-    },
-    {
-      "link": "https://hackaday.com/2026/11/02/looking-for-a-cellular-modem/",
-      "ts": 1793708135
+      "link": "https://www.embedded.com/esd-ebook-november-december-2026-edge-computing-powers-intelligent-decision-making/",
+      "ts": 1793795445
     },
     {
       "link": "https://www.embedded.com/abr-launches-speech-ai-sdk-for-alif-processors/",
-      "ts": 1793708149
-    },
-    {
-      "link": "https://www.embedded.com/the-hidden-engineering-tax-on-connected-products-security-updates-and-compliance-explained/",
-      "ts": 1793708159
-    },
-    {
-      "link": "https://www.embedded.com/altera-brings-fpgas-to-physical-ai-with-agilex-2x-and-an-agentic-design-assistant/",
-      "ts": 1793708168
-    },
-    {
-      "link": "https://www.embedded.com/celus-adds-agentic-ai-workflow-to-its-electronics-design-assistant/",
-      "ts": 1793708178
-    },
-    {
-      "link": "https://www.embedded.com/qt-group-introduces-clate-for-ai-powered-embedded-ux-design/",
-      "ts": 1793708186
-    },
-    {
-      "link": "https://www.embedded.com/when-engineering-apps-need-agentic-ai/",
-      "ts": 1793708196
-    },
-    {
-      "link": "https://www.embedded.com/seco-unveils-clea-2-0-agentic-framework-for-edge-ai-applications/",
-      "ts": 1793708206
-    },
-    {
-      "link": "https://www.embedded.com/building-more-with-less-how-to-navigate-the-memory-chip-shortage/",
-      "ts": 1793708240
-    },
-    {
-      "link": "https://www.eejournal.com/industry_news/flux-gmbh-launches-ind-max-dual-encoder-for-safety-critical-applications/",
-      "ts": 1793708253
-    },
-    {
-      "link": "https://www.eejournal.com/industry_news/emis-to-showcase-emi-filter-range-at-sps-2026-global-emc-solutions-for-industry/",
-      "ts": 1793708267
-    },
-    {
-      "link": "https://www.eejournal.com/article/in-memorium-margaret-hamilton-nasas-first-software-engineer-helped-send-apollo-to-the-moon/",
-      "ts": 1793708276
+      "ts": 1793795453
     }
   ],
   "sent_magazines": [
