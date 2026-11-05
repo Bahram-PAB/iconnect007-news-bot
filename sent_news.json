@@ -1,76 +1,48 @@
 {
   "sent_news": [
     {
-      "link": "https://hackaday.com/2026/11/04/a-ridiculous-journey-to-set-the-clock-in-a-2014-renault/",
-      "ts": 1793795184
+      "link": "https://hackaday.com/2026/11/05/finger-joint-cutter-uses-a-jigsaw-blade-but-not-as-we-know-it/",
+      "ts": 1793882512
     },
     {
-      "link": "https://hackaday.com/2026/11/04/reading-data-from-an-unwilling-blood-pressure-monitor/",
-      "ts": 1793795197
+      "link": "https://hackaday.com/2026/11/04/pipedal-grants-guitar-effects-amp-emulation-and-more/",
+      "ts": 1793882570
     },
     {
-      "link": "https://hackaday.com/2026/11/03/as-llms-devour-the-storage-market-fujifilm-bets-on-tape/",
-      "ts": 1793795207
+      "link": "https://hackaday.com/2026/11/04/the-first-business-computer-hits-75/",
+      "ts": 1793882594
     },
     {
-      "link": "https://hackaday.com/2026/11/03/cat-feeder-ensures-fed-cats/",
-      "ts": 1793795218
+      "link": "https://hackaday.com/2026/11/04/its-doom-on-a-toy-camera/",
+      "ts": 1793882634
     },
     {
-      "link": "https://hackaday.com/2026/11/03/etching-press-aims-to-impress/",
-      "ts": 1793795276
-    },
-    {
-      "link": "https://hackaday.com/2026/11/03/toddler-phone-calls-family-and-no-one-else/",
-      "ts": 1793795302
-    },
-    {
-      "link": "https://hackaday.com/2026/11/03/detecting-an-eight-magnetic-pole-state-using-chiral-phonons/",
-      "ts": 1793795315
+      "link": "https://www.eevblog.com/2026/11/05/eevblog-1784-claude-code-reverse-engineer-121gw-firmware-success/",
+      "ts": 1793882652
     },
     {
       "link": "https://www.eevblog.com/2026/10/31/eevblog-1783-can-ai-reverse-engineer-the-121gw-multimeter-firmware/",
-      "ts": 1793795323
-    },
-    {
-      "link": "https://www.eevblog.com/2026/10/31/eevblog-1782-trezor-safe-3-hardware-wallet-teardown-inspection/",
-      "ts": 1793795335
-    },
-    {
-      "link": "https://www.eevblog.com/2026/10/27/eevblog-1781-a-95-hioki-multimeter-dt4215/",
-      "ts": 1793795346
+      "ts": 1793882664
     },
     {
       "link": "https://www.eevblog.com/2026/10/18/eevblog-1780-ledger-hardware-supply-chain-attack-examined/",
-      "ts": 1793795353
-    },
-    {
-      "link": "https://www.eevblog.com/2026/10/18/eevblog-1779-amazing-lcd-physics-%c2%b5timer-part-4/",
-      "ts": 1793795376
+      "ts": 1793882694
     },
     {
       "link": "https://www.eevblog.com/2026/10/12/eevblog-1778-product-power-measurement-masterclass-%c2%b5timer-part-3/",
-      "ts": 1793795386
+      "ts": 1793882707
     },
     {
       "link": "https://www.eevblog.com/2026/09/28/eevblog-1776-get-paid-175-hr-to-eliminate-your-own-pcb-design-job/",
-      "ts": 1793795406
+      "ts": 1793882735
     },
     {
-      "link": "https://www.eevblog.com/2026/09/28/eevblog-1775-mailbag/",
-      "ts": 1793795423
+      "link": "https://www.embedded.com/how-to-make-embedded-computer-vision-work-in-the-real-world/",
+      "ts": 1793882751
     },
     {
-      "link": "https://www.eevblog.com/2026/09/28/eevblog-1774-paypal-here-part-2-security-boogaloo/",
-      "ts": 1793795430
-    },
-    {
-      "link": "https://www.embedded.com/esd-ebook-november-december-2026-edge-computing-powers-intelligent-decision-making/",
-      "ts": 1793795445
-    },
-    {
-      "link": "https://www.embedded.com/abr-launches-speech-ai-sdk-for-alif-processors/",
-      "ts": 1793795453
+      "link": "https://www.embedded.com/designing-medical-devices-for-the-field/",
+      "ts": 1793882760
     }
   ],
   "sent_magazines": [
