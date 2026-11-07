@@ -1,50 +1,6 @@
 {
   "sent_news": [
     {
-      "link": "https://hackaday.com/2026/11/05/finger-joint-cutter-uses-a-jigsaw-blade-but-not-as-we-know-it/",
-      "ts": 1793882512
-    },
-    {
-      "link": "https://hackaday.com/2026/11/04/pipedal-grants-guitar-effects-amp-emulation-and-more/",
-      "ts": 1793882570
-    },
-    {
-      "link": "https://hackaday.com/2026/11/04/the-first-business-computer-hits-75/",
-      "ts": 1793882594
-    },
-    {
-      "link": "https://hackaday.com/2026/11/04/its-doom-on-a-toy-camera/",
-      "ts": 1793882634
-    },
-    {
-      "link": "https://www.eevblog.com/2026/11/05/eevblog-1784-claude-code-reverse-engineer-121gw-firmware-success/",
-      "ts": 1793882652
-    },
-    {
-      "link": "https://www.eevblog.com/2026/10/31/eevblog-1783-can-ai-reverse-engineer-the-121gw-multimeter-firmware/",
-      "ts": 1793882664
-    },
-    {
-      "link": "https://www.eevblog.com/2026/10/18/eevblog-1780-ledger-hardware-supply-chain-attack-examined/",
-      "ts": 1793882694
-    },
-    {
-      "link": "https://www.eevblog.com/2026/10/12/eevblog-1778-product-power-measurement-masterclass-%c2%b5timer-part-3/",
-      "ts": 1793882707
-    },
-    {
-      "link": "https://www.eevblog.com/2026/09/28/eevblog-1776-get-paid-175-hr-to-eliminate-your-own-pcb-design-job/",
-      "ts": 1793882735
-    },
-    {
-      "link": "https://www.embedded.com/how-to-make-embedded-computer-vision-work-in-the-real-world/",
-      "ts": 1793882751
-    },
-    {
-      "link": "https://www.embedded.com/designing-medical-devices-for-the-field/",
-      "ts": 1793882760
-    },
-    {
       "link": "https://hackaday.com/2026/11/06/the-goat-emoji-is-100-valid-machine-code-and-it-doesnt-stop-there/",
       "ts": 1793967824
     },
@@ -123,6 +79,74 @@
     {
       "link": "https://www.embedded.com/altera-brings-fpgas-to-physical-ai-with-agilex-2x-and-an-agentic-design-assistant/",
       "ts": 1793968005
+    },
+    {
+      "link": "https://hackaday.com/2026/11/07/a-bike-friendly-diy-action-cam-stereo-microphone/",
+      "ts": 1794050204
+    },
+    {
+      "link": "https://hackaday.com/2026/11/06/automate-that-halloween-treating/",
+      "ts": 1794050212
+    },
+    {
+      "link": "https://hackaday.com/2026/11/06/diy-rooftop-tent-sets-up-in-a-jiffy/",
+      "ts": 1794050219
+    },
+    {
+      "link": "https://hackaday.com/2026/11/06/its-alpine-linux-on-a-kindle-paperwhite-3/",
+      "ts": 1794050227
+    },
+    {
+      "link": "https://hackaday.com/2026/11/06/mousepods-reverse-engineers-head-tracking-data-from-stubborn-airpods/",
+      "ts": 1794050234
+    },
+    {
+      "link": "https://hackaday.com/2026/11/06/using-halftone-images-in-qr-codes-without-upsetting-scanners/",
+      "ts": 1794050242
+    },
+    {
+      "link": "https://hackaday.com/2026/11/06/why-the-ulc-audio-codec-is-a-perfect-fit-for-the-n64/",
+      "ts": 1794050250
+    },
+    {
+      "link": "https://www.eevblog.com/2026/10/18/eevblog-1780-ledger-hardware-supply-chain-attack-examined/",
+      "ts": 1794050267
+    },
+    {
+      "link": "https://www.eevblog.com/2026/10/12/eevblog-1778-product-power-measurement-masterclass-%c2%b5timer-part-3/",
+      "ts": 1794050275
+    },
+    {
+      "link": "https://www.eevblog.com/2026/09/28/eevblog-1776-get-paid-175-hr-to-eliminate-your-own-pcb-design-job/",
+      "ts": 1794050283
+    },
+    {
+      "link": "https://www.embedded.com/esd-ebook-nov-dec-2026-how-to-make-embedded-computer-vision-work-in-the-real-world-connected-products-embedded-week-insights/",
+      "ts": 1794050290
+    },
+    {
+      "link": "https://www.embedded.com/how-to-make-embedded-computer-vision-work-in-the-real-world/",
+      "ts": 1794050298
+    },
+    {
+      "link": "https://www.embedded.com/designing-medical-devices-for-the-field/",
+      "ts": 1794050306
+    },
+    {
+      "link": "https://www.eejournal.com/industry_news/stmicroelectronics-stm32h7p-mcus-embed-digital-signal-processing-edge-ai-and-real-time-control-for-demanding-industrial-applications/",
+      "ts": 1794050318
+    },
+    {
+      "link": "https://www.eejournal.com/industry_news/stmicroelectronics-streamlines-ai-model-development-for-stm32-developers/",
+      "ts": 1794050326
+    },
+    {
+      "link": "https://www.eejournal.com/industry_news/segger-delivers-day-one-support-for-sts-new-stm32g5-microcontrollers/",
+      "ts": 1794050334
+    },
+    {
+      "link": "https://www.eejournal.com/industry_news/synopsys-expands-access-to-advanced-chip-design-capabilities-through-european-chips-design-platform/",
+      "ts": 1794050342
     }
   ],
   "sent_magazines": [
