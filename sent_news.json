@@ -1,152 +1,68 @@
 {
   "sent_news": [
     {
-      "link": "https://hackaday.com/2026/11/06/the-goat-emoji-is-100-valid-machine-code-and-it-doesnt-stop-there/",
-      "ts": 1793967824
+      "link": "https://hackaday.com/2026/11/07/making-a-dog-car-wash-without-very-fancy-tools/",
+      "ts": 1794137324
     },
     {
-      "link": "https://hackaday.com/2026/11/06/making-xibalba-64-a-new-n64-release-in-2026/",
-      "ts": 1793967832
+      "link": "https://hackaday.com/2026/11/07/artemis-ii-rocket-was-powerful-enough-to-disrupt-gps/",
+      "ts": 1794137331
     },
     {
-      "link": "https://hackaday.com/2026/11/05/translating-an-old-display-to-a-new-one/",
-      "ts": 1793967841
+      "link": "https://hackaday.com/2026/11/07/play-text-adventures-on-an-e-paper-handheld/",
+      "ts": 1794137339
     },
     {
-      "link": "https://hackaday.com/2026/11/05/reviving-google-cardboard-without-google-or-cardboard/",
-      "ts": 1793967849
+      "link": "https://hackaday.com/2026/11/07/proper-linux-on-an-esp32/",
+      "ts": 1794137347
     },
     {
-      "link": "https://hackaday.com/2026/11/05/stunning-volumetric-3d-display-goes-for-a-spin/",
-      "ts": 1793967857
+      "link": "https://hackaday.com/2026/11/07/building-a-homemade-induction-soldering-iron/",
+      "ts": 1794137354
     },
     {
-      "link": "https://hackaday.com/2026/11/05/a-tiny-os-for-a-tiny-board/",
-      "ts": 1793967864
+      "link": "https://hackaday.com/2026/11/07/supercon-2026-streaming-live/",
+      "ts": 1794137361
     },
     {
-      "link": "https://hackaday.com/2026/11/05/folding-wings-could-be-the-future-for-air-travel/",
-      "ts": 1793967875
+      "link": "https://www.eevblog.com/2026/11/05/eevblog-1784-claude-code-reverse-engineer-121gw-firmware-success/",
+      "ts": 1794137372
     },
     {
       "link": "https://www.eevblog.com/2026/10/31/eevblog-1782-trezor-safe-3-hardware-wallet-teardown-inspection/",
-      "ts": 1793967886
+      "ts": 1794137382
     },
     {
       "link": "https://www.eevblog.com/2026/10/27/eevblog-1781-a-95-hioki-multimeter-dt4215/",
-      "ts": 1793967894
-    },
-    {
-      "link": "https://www.eevblog.com/2026/10/18/eevblog-1779-amazing-lcd-physics-%c2%b5timer-part-4/",
-      "ts": 1793967902
-    },
-    {
-      "link": "https://www.eevblog.com/2026/10/12/eevblog-1777-miele-w1-door-interlock-teardown/",
-      "ts": 1793967920
-    },
-    {
-      "link": "https://www.eevblog.com/2026/09/28/eevblog-1775-mailbag/",
-      "ts": 1793967928
-    },
-    {
-      "link": "https://www.embedded.com/seco-peridio-simplify-robotics-deployment-with-avocado-os/",
-      "ts": 1793967939
-    },
-    {
-      "link": "https://www.embedded.com/aetina-unveils-rugged-edge-ai-system-for-heavy-duty-vehicles/",
-      "ts": 1793967947
-    },
-    {
-      "link": "https://www.embedded.com/nordic-launches-nrf71-socs-for-low-power-wi-fi-and-edge-ai/",
-      "ts": 1793967956
-    },
-    {
-      "link": "https://www.embedded.com/esd-ebook-november-december-2026-edge-computing-powers-intelligent-decision-making/",
-      "ts": 1793967966
-    },
-    {
-      "link": "https://www.embedded.com/abr-launches-speech-ai-sdk-for-alif-processors/",
-      "ts": 1793967974
-    },
-    {
-      "link": "https://www.embedded.com/the-hidden-engineering-tax-on-connected-products-security-updates-and-compliance-explained/",
-      "ts": 1793967987
-    },
-    {
-      "link": "https://www.embedded.com/development-platforms-for-edge-ai-when-engineering-apps-need-agentic-ai-real-time-sensing-embedded-week-insights/",
-      "ts": 1793967996
-    },
-    {
-      "link": "https://www.embedded.com/altera-brings-fpgas-to-physical-ai-with-agilex-2x-and-an-agentic-design-assistant/",
-      "ts": 1793968005
-    },
-    {
-      "link": "https://hackaday.com/2026/11/07/a-bike-friendly-diy-action-cam-stereo-microphone/",
-      "ts": 1794050204
-    },
-    {
-      "link": "https://hackaday.com/2026/11/06/automate-that-halloween-treating/",
-      "ts": 1794050212
-    },
-    {
-      "link": "https://hackaday.com/2026/11/06/diy-rooftop-tent-sets-up-in-a-jiffy/",
-      "ts": 1794050219
-    },
-    {
-      "link": "https://hackaday.com/2026/11/06/its-alpine-linux-on-a-kindle-paperwhite-3/",
-      "ts": 1794050227
-    },
-    {
-      "link": "https://hackaday.com/2026/11/06/mousepods-reverse-engineers-head-tracking-data-from-stubborn-airpods/",
-      "ts": 1794050234
-    },
-    {
-      "link": "https://hackaday.com/2026/11/06/using-halftone-images-in-qr-codes-without-upsetting-scanners/",
-      "ts": 1794050242
-    },
-    {
-      "link": "https://hackaday.com/2026/11/06/why-the-ulc-audio-codec-is-a-perfect-fit-for-the-n64/",
-      "ts": 1794050250
+      "ts": 1794137390
     },
     {
       "link": "https://www.eevblog.com/2026/10/18/eevblog-1780-ledger-hardware-supply-chain-attack-examined/",
-      "ts": 1794050267
+      "ts": 1794137397
+    },
+    {
+      "link": "https://www.eevblog.com/2026/10/18/eevblog-1779-amazing-lcd-physics-%c2%b5timer-part-4/",
+      "ts": 1794137404
     },
     {
       "link": "https://www.eevblog.com/2026/10/12/eevblog-1778-product-power-measurement-masterclass-%c2%b5timer-part-3/",
-      "ts": 1794050275
+      "ts": 1794137411
+    },
+    {
+      "link": "https://www.eevblog.com/2026/10/12/eevblog-1777-miele-w1-door-interlock-teardown/",
+      "ts": 1794137419
     },
     {
       "link": "https://www.eevblog.com/2026/09/28/eevblog-1776-get-paid-175-hr-to-eliminate-your-own-pcb-design-job/",
-      "ts": 1794050283
+      "ts": 1794137426
     },
     {
-      "link": "https://www.embedded.com/esd-ebook-nov-dec-2026-how-to-make-embedded-computer-vision-work-in-the-real-world-connected-products-embedded-week-insights/",
-      "ts": 1794050290
+      "link": "https://www.eevblog.com/2026/09/28/eevblog-1775-mailbag/",
+      "ts": 1794137433
     },
     {
-      "link": "https://www.embedded.com/how-to-make-embedded-computer-vision-work-in-the-real-world/",
-      "ts": 1794050298
-    },
-    {
-      "link": "https://www.embedded.com/designing-medical-devices-for-the-field/",
-      "ts": 1794050306
-    },
-    {
-      "link": "https://www.eejournal.com/industry_news/stmicroelectronics-stm32h7p-mcus-embed-digital-signal-processing-edge-ai-and-real-time-control-for-demanding-industrial-applications/",
-      "ts": 1794050318
-    },
-    {
-      "link": "https://www.eejournal.com/industry_news/stmicroelectronics-streamlines-ai-model-development-for-stm32-developers/",
-      "ts": 1794050326
-    },
-    {
-      "link": "https://www.eejournal.com/industry_news/segger-delivers-day-one-support-for-sts-new-stm32g5-microcontrollers/",
-      "ts": 1794050334
-    },
-    {
-      "link": "https://www.eejournal.com/industry_news/synopsys-expands-access-to-advanced-chip-design-capabilities-through-european-chips-design-platform/",
-      "ts": 1794050342
+      "link": "https://www.embedded.com/aetina-unveils-rugged-edge-ai-system-for-heavy-duty-vehicles/",
+      "ts": 1794137446
     }
   ],
   "sent_magazines": [
