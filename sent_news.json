@@ -1,68 +1,76 @@
 {
   "sent_news": [
     {
-      "link": "https://hackaday.com/2026/11/07/making-a-dog-car-wash-without-very-fancy-tools/",
-      "ts": 1794137324
+      "link": "https://hackaday.com/2026/11/09/web-satellite-tracker-plays-the-music-of-the-spheres/",
+      "ts": 1794230153
     },
     {
-      "link": "https://hackaday.com/2026/11/07/artemis-ii-rocket-was-powerful-enough-to-disrupt-gps/",
-      "ts": 1794137331
+      "link": "https://hackaday.com/2026/11/09/determining-location-by-listening-for-airplanes/",
+      "ts": 1794230168
     },
     {
-      "link": "https://hackaday.com/2026/11/07/play-text-adventures-on-an-e-paper-handheld/",
-      "ts": 1794137339
+      "link": "https://hackaday.com/2026/11/08/a-smart-alarm-clock-that-doesnt-sell-your-soul/",
+      "ts": 1794230190
     },
     {
-      "link": "https://hackaday.com/2026/11/07/proper-linux-on-an-esp32/",
-      "ts": 1794137347
+      "link": "https://hackaday.com/2026/11/08/saving-a-vintage-high-voltage-power-supply-from-the-scrap-heap/",
+      "ts": 1794230221
     },
     {
-      "link": "https://hackaday.com/2026/11/07/building-a-homemade-induction-soldering-iron/",
-      "ts": 1794137354
+      "link": "https://hackaday.com/2026/11/08/space-invaders-on-a-vfd/",
+      "ts": 1794230247
     },
     {
-      "link": "https://hackaday.com/2026/11/07/supercon-2026-streaming-live/",
-      "ts": 1794137361
+      "link": "https://hackaday.com/2026/11/08/lillith-tells-your-future/",
+      "ts": 1794230287
+    },
+    {
+      "link": "https://hackaday.com/2026/11/08/custom-game-boy-cart-speeds-up-development/",
+      "ts": 1794230308
     },
     {
       "link": "https://www.eevblog.com/2026/11/05/eevblog-1784-claude-code-reverse-engineer-121gw-firmware-success/",
-      "ts": 1794137372
+      "ts": 1794230322
     },
     {
-      "link": "https://www.eevblog.com/2026/10/31/eevblog-1782-trezor-safe-3-hardware-wallet-teardown-inspection/",
-      "ts": 1794137382
+      "link": "https://www.eevblog.com/2026/10/31/eevblog-1783-can-ai-reverse-engineer-the-121gw-multimeter-firmware/",
+      "ts": 1794230335
     },
     {
       "link": "https://www.eevblog.com/2026/10/27/eevblog-1781-a-95-hioki-multimeter-dt4215/",
-      "ts": 1794137390
+      "ts": 1794230454
     },
     {
       "link": "https://www.eevblog.com/2026/10/18/eevblog-1780-ledger-hardware-supply-chain-attack-examined/",
-      "ts": 1794137397
+      "ts": 1794230463
     },
     {
       "link": "https://www.eevblog.com/2026/10/18/eevblog-1779-amazing-lcd-physics-%c2%b5timer-part-4/",
-      "ts": 1794137404
+      "ts": 1794230509
     },
     {
       "link": "https://www.eevblog.com/2026/10/12/eevblog-1778-product-power-measurement-masterclass-%c2%b5timer-part-3/",
-      "ts": 1794137411
+      "ts": 1794230518
     },
     {
       "link": "https://www.eevblog.com/2026/10/12/eevblog-1777-miele-w1-door-interlock-teardown/",
-      "ts": 1794137419
-    },
-    {
-      "link": "https://www.eevblog.com/2026/09/28/eevblog-1776-get-paid-175-hr-to-eliminate-your-own-pcb-design-job/",
-      "ts": 1794137426
+      "ts": 1794230535
     },
     {
       "link": "https://www.eevblog.com/2026/09/28/eevblog-1775-mailbag/",
-      "ts": 1794137433
+      "ts": 1794230609
+    },
+    {
+      "link": "https://www.embedded.com/esd-ebook-nov-dec-2026-how-to-make-embedded-computer-vision-work-in-the-real-world-connected-products-embedded-week-insights/",
+      "ts": 1794230626
+    },
+    {
+      "link": "https://www.embedded.com/seco-peridio-simplify-robotics-deployment-with-avocado-os/",
+      "ts": 1794230635
     },
     {
       "link": "https://www.embedded.com/aetina-unveils-rugged-edge-ai-system-for-heavy-duty-vehicles/",
-      "ts": 1794137446
+      "ts": 1794230668
     }
   ],
   "sent_magazines": [
