@@ -1,148 +1,80 @@
 {
   "sent_news": [
     {
-      "link": "https://hackaday.com/2026/11/10/have-you-ever-heard-of-the-lobo-max-80/",
-      "ts": 1794315316
+      "link": "https://hackaday.com/2026/11/12/tiny-transmitters-track-monarch-butterflies/",
+      "ts": 1794488897
     },
     {
-      "link": "https://hackaday.com/2026/11/10/hacking-the-sidekick-in-2026/",
-      "ts": 1794315326
+      "link": "https://hackaday.com/2026/11/12/espresso-meet-custom-machined-stainless-steel-boiler/",
+      "ts": 1794488905
     },
     {
-      "link": "https://hackaday.com/2026/11/09/robotic-car-charger-locks-on-with-suction/",
-      "ts": 1794315339
+      "link": "https://hackaday.com/2026/11/11/a-lego-3d-printer/",
+      "ts": 1794488914
     },
     {
-      "link": "https://hackaday.com/2026/11/09/you-wouldnt-download-a-car/",
-      "ts": 1794315348
+      "link": "https://hackaday.com/2026/11/11/its-elite-for-the-commodore-pet/",
+      "ts": 1794488921
     },
     {
-      "link": "https://hackaday.com/2026/11/09/from-phone-to-sdr-no-extra-hardware/",
-      "ts": 1794315380
+      "link": "https://hackaday.com/2026/11/11/floss-weekly-episode-883-telnet-broke-us/",
+      "ts": 1794488929
     },
     {
-      "link": "https://hackaday.com/2026/11/09/udp-broadcasting-meets-the-more-focused-multicasting/",
-      "ts": 1794315413
+      "link": "https://hackaday.com/2026/11/11/modular-3d-printed-train-whistles-for-everyone/",
+      "ts": 1794488939
     },
     {
       "link": "https://www.eevblog.com/2026/11/10/eevblog-1785-mailbag/",
-      "ts": 1794315436
-    },
-    {
-      "link": "https://www.eevblog.com/2026/10/31/eevblog-1782-trezor-safe-3-hardware-wallet-teardown-inspection/",
-      "ts": 1794315477
-    },
-    {
-      "link": "https://www.eevblog.com/2026/09/28/eevblog-1776-get-paid-175-hr-to-eliminate-your-own-pcb-design-job/",
-      "ts": 1794315488
-    },
-    {
-      "link": "https://www.embedded.com/ti-launches-multiprotocol-industrial-networking-devices/",
-      "ts": 1794315520
-    },
-    {
-      "link": "https://www.embedded.com/mips-introduces-actus-risc-v-platform-for-robotic-motion-control/",
-      "ts": 1794315528
-    },
-    {
-      "link": "https://www.embedded.com/how-to-make-embedded-computer-vision-work-in-the-real-world/",
-      "ts": 1794315553
-    },
-    {
-      "link": "https://www.embedded.com/designing-medical-devices-for-the-field/",
-      "ts": 1794315596
-    },
-    {
-      "link": "https://www.embedded.com/nordic-launches-nrf71-socs-for-low-power-wi-fi-and-edge-ai/",
-      "ts": 1794315621
-    },
-    {
-      "link": "https://www.embedded.com/esd-ebook-november-december-2026-edge-computing-powers-intelligent-decision-making/",
-      "ts": 1794315658
-    },
-    {
-      "link": "https://www.embedded.com/abr-launches-speech-ai-sdk-for-alif-processors/",
-      "ts": 1794315668
-    },
-    {
-      "link": "https://www.eejournal.com/industry_news/infineon-redefines-real-time-compute-and-control-for-software-defined-vehicles-and-physical-ai-with-new-aurix-rc1/",
-      "ts": 1794315695
-    },
-    {
-      "link": "https://www.eejournal.com/industry_news/infineon-and-solum-strengthen-collaboration-on-hvdc-power-solutions-for-ai-data-centers/",
-      "ts": 1794315714
-    },
-    {
-      "link": "https://hackaday.com/2026/11/10/this-coffee-machine-is-doomed/",
-      "ts": 1794398676
-    },
-    {
-      "link": "https://hackaday.com/2026/11/10/print-place-add-embedded-electronics-while-fdm-printing/",
-      "ts": 1794398684
-    },
-    {
-      "link": "https://hackaday.com/2026/11/10/watching-the-watchers/",
-      "ts": 1794398694
-    },
-    {
-      "link": "https://hackaday.com/2026/11/10/gesture-controls-with-only-a-camera/",
-      "ts": 1794398704
-    },
-    {
-      "link": "https://hackaday.com/2026/11/10/how-crispr-could-mark-mutated-cancer-cells-for-termination/",
-      "ts": 1794398712
-    },
-    {
-      "link": "https://hackaday.com/2026/11/10/simulating-and-visualising-the-central-limit-theorem/",
-      "ts": 1794398720
-    },
-    {
-      "link": "https://hackaday.com/2026/11/10/devicetree-for-hackers-intro/",
-      "ts": 1794398728
+      "ts": 1794488949
     },
     {
       "link": "https://www.eevblog.com/2026/11/05/eevblog-1784-claude-code-reverse-engineer-121gw-firmware-success/",
-      "ts": 1794398736
+      "ts": 1794488957
     },
     {
       "link": "https://www.eevblog.com/2026/10/31/eevblog-1783-can-ai-reverse-engineer-the-121gw-multimeter-firmware/",
-      "ts": 1794398743
+      "ts": 1794488965
+    },
+    {
+      "link": "https://www.eevblog.com/2026/10/31/eevblog-1782-trezor-safe-3-hardware-wallet-teardown-inspection/",
+      "ts": 1794488988
     },
     {
       "link": "https://www.eevblog.com/2026/10/27/eevblog-1781-a-95-hioki-multimeter-dt4215/",
-      "ts": 1794398751
+      "ts": 1794488999
     },
     {
       "link": "https://www.eevblog.com/2026/10/18/eevblog-1780-ledger-hardware-supply-chain-attack-examined/",
-      "ts": 1794398759
+      "ts": 1794489008
     },
     {
       "link": "https://www.eevblog.com/2026/10/18/eevblog-1779-amazing-lcd-physics-%c2%b5timer-part-4/",
-      "ts": 1794398769
+      "ts": 1794489056
     },
     {
       "link": "https://www.eevblog.com/2026/10/12/eevblog-1778-product-power-measurement-masterclass-%c2%b5timer-part-3/",
-      "ts": 1794398776
+      "ts": 1794489064
     },
     {
       "link": "https://www.eevblog.com/2026/10/12/eevblog-1777-miele-w1-door-interlock-teardown/",
-      "ts": 1794398784
+      "ts": 1794489071
     },
     {
-      "link": "https://www.embedded.com/renesas-expands-renesas-365-with-xplore-developer-hub/",
-      "ts": 1794398795
+      "link": "https://www.eevblog.com/2026/09/28/eevblog-1776-get-paid-175-hr-to-eliminate-your-own-pcb-design-job/",
+      "ts": 1794489079
     },
     {
-      "link": "https://www.embedded.com/st-unveils-unified-stm32-mcu-platform/",
-      "ts": 1794398803
+      "link": "https://www.embedded.com/eds-panel-discussion-future-directions-in-embedded-systems-challenges-and-opportunities/",
+      "ts": 1794489086
     },
     {
-      "link": "https://www.embedded.com/esd-ebook-nov-dec-2026-how-to-make-embedded-computer-vision-work-in-the-real-world-connected-products-embedded-week-insights/",
-      "ts": 1794398811
+      "link": "https://www.embedded.com/eds-from-silicon-to-systems-enabling-the-next-era-of-model-based-electronics-design/",
+      "ts": 1794489093
     },
     {
-      "link": "https://www.embedded.com/aetina-unveils-rugged-edge-ai-system-for-heavy-duty-vehicles/",
-      "ts": 1794398825
+      "link": "https://www.embedded.com/eds-software-guided-intelligence-for-physical-ai-platform-design/",
+      "ts": 1794489100
     }
   ],
   "sent_magazines": [
