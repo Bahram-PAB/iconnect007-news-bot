@@ -1,152 +1,76 @@
 {
   "sent_news": [
     {
-      "link": "https://hackaday.com/2026/11/13/fixing-a-dead-socket-lga-1851-mainboard-with-a-resistor/",
-      "ts": 1794573102
+      "link": "https://hackaday.com/2026/11/15/an-mp3-player-implemented-as-a-factorio-blueprint/",
+      "ts": 1794744698
     },
     {
-      "link": "https://hackaday.com/2026/11/13/hacked-nixie-clock-waits-for-the-bus/",
-      "ts": 1794573111
+      "link": "https://hackaday.com/2026/11/15/reverse-engineer-that-usb-device-in-style/",
+      "ts": 1794744705
     },
     {
-      "link": "https://hackaday.com/2026/11/12/a-desktop-os-for-the-esp32-p4/",
-      "ts": 1794573118
+      "link": "https://hackaday.com/2026/11/14/bringing-a-cloud-based-monitor-home/",
+      "ts": 1794744712
     },
     {
-      "link": "https://hackaday.com/2026/11/12/hacking-metas-smart-glasses/",
-      "ts": 1794573125
+      "link": "https://hackaday.com/2026/11/14/rpn-loved-honk-if-or-write-your-own-postscript-interpreter/",
+      "ts": 1794744719
     },
     {
-      "link": "https://hackaday.com/2026/11/12/watch-that-sound-your-own-chladni-plate/",
-      "ts": 1794573133
+      "link": "https://hackaday.com/2026/11/14/diviner-occult-synth-firmware-for-the-cardputer/",
+      "ts": 1794744726
     },
     {
-      "link": "https://hackaday.com/2026/11/12/upgrade-your-coco-the-modern-way/",
-      "ts": 1794573141
+      "link": "https://hackaday.com/2026/11/14/warm-analog-dsp-on-the-esp/",
+      "ts": 1794744734
     },
     {
-      "link": "https://www.embedded.com/melexis-brings-3d-touch-sensing-to-humanoid-robots/",
-      "ts": 1794573151
-    },
-    {
-      "link": "https://www.embedded.com/st-adds-softsim-remote-provisioning-to-iot-module/",
-      "ts": 1794573161
-    },
-    {
-      "link": "https://www.embedded.com/ti-brings-agentic-ai-to-ccstudio-for-embedded-development/",
-      "ts": 1794573169
-    },
-    {
-      "link": "https://www.embedded.com/nxp-unified-robotics-platform-accelerates-physical-ai-deployments/",
-      "ts": 1794573176
-    },
-    {
-      "link": "https://www.embedded.com/skyworks-unveils-multi-core-dsps-for-in-car-audio/",
-      "ts": 1794573186
-    },
-    {
-      "link": "https://www.embedded.com/eds-panel-discussion-the-evolution-of-edge-ai/",
-      "ts": 1794573197
-    },
-    {
-      "link": "https://www.embedded.com/cadence-orcad-xplore-integrates-component-intelligence-into-pcb-design/",
-      "ts": 1794573204
-    },
-    {
-      "link": "https://www.eejournal.com/industry_news/pickering-interfaces-launches-high-density-pxi-pxie-arbitrary-waveform-generators-at-electronica-2026/",
-      "ts": 1794573212
-    },
-    {
-      "link": "https://www.eejournal.com/industry_news/impulse-embedded-reduces-industrial-pc-lead-times-with-in-stock-ready-to-build-vela-ipc-systems/",
-      "ts": 1794573224
-    },
-    {
-      "link": "https://www.eejournal.com/industry_news/latest-version-of-mikroes-necto-studio-ide-now-generates-freertos-code-for-embedded-devices/",
-      "ts": 1794573233
-    },
-    {
-      "link": "https://www.eejournal.com/industry_news/siemens-hyperlynx-brings-physics-validated-agentic-ai-to-electronic-systems-verification/",
-      "ts": 1794573242
-    },
-    {
-      "link": "https://www.eejournal.com/industry_news/tdk-and-microchip-technology-partner-to-enable-sensor-networks-for-robotics/",
-      "ts": 1794573285
-    },
-    {
-      "link": "https://www.eejournal.com/industry_news/stackpoles-rpcq-pulse-withstanding-resistors-improve-reliability-in-demanding-automotive-and-industrial-applications/",
-      "ts": 1794573346
-    },
-    {
-      "link": "https://hackaday.com/2026/11/14/making-co%e2%82%82-sensors-fail-visibly-not-silently/",
-      "ts": 1794656531
-    },
-    {
-      "link": "https://hackaday.com/2026/11/13/esp32-flight-tracker-on-apple-crt/",
-      "ts": 1794656540
-    },
-    {
-      "link": "https://hackaday.com/2026/11/13/borland-c-2-0-compiler-source-reconstructed/",
-      "ts": 1794656547
-    },
-    {
-      "link": "https://hackaday.com/2026/11/13/x-window-system-on-the-esp32/",
-      "ts": 1794656558
-    },
-    {
-      "link": "https://hackaday.com/2026/11/13/using-a-toothbrushs-nfc-chip-to-unlock-a-computer/",
-      "ts": 1794656567
-    },
-    {
-      "link": "https://hackaday.com/2026/11/13/drop-in-vintage-cpu-replacements-with-the-tranzputer-project/",
-      "ts": 1794656576
+      "link": "https://hackaday.com/2026/11/14/a-hazeltine-1420-lives-again/",
+      "ts": 1794744741
     },
     {
       "link": "https://www.eevblog.com/2026/11/10/eevblog-1785-mailbag/",
-      "ts": 1794656587
-    },
-    {
-      "link": "https://www.eevblog.com/2026/11/05/eevblog-1784-claude-code-reverse-engineer-121gw-firmware-success/",
-      "ts": 1794656594
+      "ts": 1794744748
     },
     {
       "link": "https://www.eevblog.com/2026/10/31/eevblog-1783-can-ai-reverse-engineer-the-121gw-multimeter-firmware/",
-      "ts": 1794656602
+      "ts": 1794744765
     },
     {
       "link": "https://www.eevblog.com/2026/10/31/eevblog-1782-trezor-safe-3-hardware-wallet-teardown-inspection/",
-      "ts": 1794656610
+      "ts": 1794744772
     },
     {
       "link": "https://www.eevblog.com/2026/10/27/eevblog-1781-a-95-hioki-multimeter-dt4215/",
-      "ts": 1794656618
+      "ts": 1794744780
     },
     {
       "link": "https://www.eevblog.com/2026/10/18/eevblog-1780-ledger-hardware-supply-chain-attack-examined/",
-      "ts": 1794656625
+      "ts": 1794744787
     },
     {
       "link": "https://www.eevblog.com/2026/10/18/eevblog-1779-amazing-lcd-physics-%c2%b5timer-part-4/",
-      "ts": 1794656633
+      "ts": 1794744794
     },
     {
       "link": "https://www.eevblog.com/2026/10/12/eevblog-1778-product-power-measurement-masterclass-%c2%b5timer-part-3/",
-      "ts": 1794656641
+      "ts": 1794744801
     },
     {
-      "link": "https://www.eevblog.com/2026/09/28/eevblog-1776-get-paid-175-hr-to-eliminate-your-own-pcb-design-job/",
-      "ts": 1794656652
+      "link": "https://www.eevblog.com/2026/10/12/eevblog-1777-miele-w1-door-interlock-teardown/",
+      "ts": 1794744809
     },
     {
       "link": "https://www.embedded.com/sts-unified-stm32-mcu-platform-ti-brings-agentic-ai-to-ccstudio-nxp-unified-robotics-platform-embedded-week-insights/",
-      "ts": 1794656659
+      "ts": 1794744819
     },
     {
       "link": "https://www.embedded.com/taoglas-launches-crpa-reference-design-for-resilient-gnss-systems/",
-      "ts": 1794656667
+      "ts": 1794744826
     },
     {
       "link": "https://www.embedded.com/allegro-launches-48-v-steering-and-braking-solutions/",
-      "ts": 1794656675
+      "ts": 1794744851
     }
   ],
   "sent_magazines": [
