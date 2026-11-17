@@ -1,76 +1,8 @@
 {
   "sent_news": [
     {
-      "link": "https://hackaday.com/2026/11/16/esp32-wifi-jam-detector-finds-the-raspberry/",
-      "ts": 1794834279
-    },
-    {
-      "link": "https://hackaday.com/2026/11/16/follow-the-grid-with-an-arduino-uno/",
-      "ts": 1794834286
-    },
-    {
-      "link": "https://hackaday.com/2026/11/15/its-a-nas-for-sony-mavica-disks/",
-      "ts": 1794834293
-    },
-    {
-      "link": "https://hackaday.com/2026/11/15/vapourdeck-is-the-486-handheld-you-didnt-know-you-needed/",
-      "ts": 1794834304
-    },
-    {
-      "link": "https://hackaday.com/2026/11/15/hackaday-links-november-15-2026/",
-      "ts": 1794834311
-    },
-    {
-      "link": "https://hackaday.com/2026/11/15/loop-antennas-for-transmitting/",
-      "ts": 1794834318
-    },
-    {
-      "link": "https://www.eevblog.com/2026/11/10/eevblog-1785-mailbag/",
-      "ts": 1794834328
-    },
-    {
-      "link": "https://www.eevblog.com/2026/11/05/eevblog-1784-claude-code-reverse-engineer-121gw-firmware-success/",
-      "ts": 1794834336
-    },
-    {
-      "link": "https://www.eevblog.com/2026/10/31/eevblog-1783-can-ai-reverse-engineer-the-121gw-multimeter-firmware/",
-      "ts": 1794834343
-    },
-    {
-      "link": "https://www.eevblog.com/2026/10/31/eevblog-1782-trezor-safe-3-hardware-wallet-teardown-inspection/",
-      "ts": 1794834350
-    },
-    {
-      "link": "https://www.eevblog.com/2026/10/27/eevblog-1781-a-95-hioki-multimeter-dt4215/",
-      "ts": 1794834357
-    },
-    {
-      "link": "https://www.eevblog.com/2026/10/18/eevblog-1780-ledger-hardware-supply-chain-attack-examined/",
-      "ts": 1794834364
-    },
-    {
-      "link": "https://www.eevblog.com/2026/10/18/eevblog-1779-amazing-lcd-physics-%c2%b5timer-part-4/",
-      "ts": 1794834371
-    },
-    {
-      "link": "https://www.eevblog.com/2026/10/12/eevblog-1778-product-power-measurement-masterclass-%c2%b5timer-part-3/",
-      "ts": 1794834378
-    },
-    {
-      "link": "https://www.eevblog.com/2026/09/28/eevblog-1776-get-paid-175-hr-to-eliminate-your-own-pcb-design-job/",
-      "ts": 1794834388
-    },
-    {
-      "link": "https://www.embedded.com/sts-unified-stm32-mcu-platform-ti-brings-agentic-ai-to-ccstudio-nxp-unified-robotics-platform-embedded-week-insights/",
-      "ts": 1794834395
-    },
-    {
-      "link": "https://www.embedded.com/taoglas-launches-crpa-reference-design-for-resilient-gnss-systems/",
-      "ts": 1794834402
-    },
-    {
-      "link": "https://www.embedded.com/allegro-launches-48-v-steering-and-braking-solutions/",
-      "ts": 1794834410
+      "link": "https://hackaday.com/2026/11/17/newer-rigol-scopes-get-a-custom-linux-firmware/",
+      "ts": 1794923204
     }
   ],
   "sent_magazines": [
