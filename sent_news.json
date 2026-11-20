@@ -1,5 +1,70 @@
 {
-  "sent_news": [],
+  "sent_news": [
+    {
+      "link": "https://hackaday.com/2026/11/20/hacking-the-contra-pocket-player/",
+      "ts": 1795181381
+    },
+    {
+      "link": "https://hackaday.com/2026/11/19/dabblecad-takes-design-offline/",
+      "ts": 1795181572
+    },
+    {
+      "link": "https://hackaday.com/2026/11/19/preventing-a-garage-door-opener-from-rebooting-when-offline/",
+      "ts": 1795181598
+    },
+    {
+      "link": "https://hackaday.com/2026/11/19/a-big-ol-led-matrix-cube/",
+      "ts": 1795181660
+    },
+    {
+      "link": "https://hackaday.com/2026/11/19/digital-badge-gets-reverse-engineered/",
+      "ts": 1795181717
+    },
+    {
+      "link": "https://www.embedded.com/mathworks-connects-ai-agents-to-engineering-tools-with-mcp-and-skills/",
+      "ts": 1795181736
+    },
+    {
+      "link": "https://www.embedded.com/gigadevice-gd32h7-mcus-target-robotic-motion-control-and-industrial-hmis/",
+      "ts": 1795181797
+    },
+    {
+      "link": "https://www.embedded.com/silicon-motion-unveils-enterprise-storage-platforms-for-agentic-ai/",
+      "ts": 1795181921
+    },
+    {
+      "link": "https://www.embedded.com/solidrun-unveils-i-mx-95-ecosystem-for-industrial-edge-ai/",
+      "ts": 1795181960
+    },
+    {
+      "link": "https://www.embedded.com/mikroe-adds-freertos-support-to-necto-studio-ide/",
+      "ts": 1795181978
+    },
+    {
+      "link": "https://www.embedded.com/sts-unified-stm32-mcu-platform-ti-brings-agentic-ai-to-ccstudio-nxp-unified-robotics-platform-embedded-week-insights/",
+      "ts": 1795182031
+    },
+    {
+      "link": "https://www.embedded.com/taoglas-launches-crpa-reference-design-for-resilient-gnss-systems/",
+      "ts": 1795182042
+    },
+    {
+      "link": "https://www.embedded.com/allegro-launches-48-v-steering-and-braking-solutions/",
+      "ts": 1795182104
+    },
+    {
+      "link": "https://www.eejournal.com/industry_news/ensilica-selects-advantest-v93000-exa-scale-soc-test-system/",
+      "ts": 1795182231
+    },
+    {
+      "link": "https://www.eejournal.com/industry_news/hirose-expands-ix-industrial-connector-family-with-waterproof-versions/",
+      "ts": 1795182283
+    },
+    {
+      "link": "https://www.eejournal.com/industry_news/seco-announces-modular-link-iq-615-and-modular-link-mx93-are-now-available-to-order/",
+      "ts": 1795182336
+    }
+  ],
   "sent_magazines": [
     "I-Connect007|June 2026",
     "SMT007|July 2026",
