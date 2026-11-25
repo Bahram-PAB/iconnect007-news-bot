@@ -1,76 +1,84 @@
 {
   "sent_news": [
     {
-      "link": "https://hackaday.com/2026/11/23/how-modern-smartphones-talk-to-satellites/",
-      "ts": 1795446793
+      "link": "https://hackaday.com/2026/11/25/game-boy-museum-on-a-cart-gives-the-gift-of-knowledge/",
+      "ts": 1795618282
     },
     {
-      "link": "https://hackaday.com/2026/11/23/no-microdrive-no-problem/",
-      "ts": 1795446801
+      "link": "https://hackaday.com/2026/11/25/touching-a-spinner-makes-things-feel-sticky-or-slippery-in-vr/",
+      "ts": 1795618289
     },
     {
-      "link": "https://hackaday.com/2026/11/22/when-drawers-get-their-own-status-lights/",
-      "ts": 1795446814
+      "link": "https://hackaday.com/2026/11/24/the-3d-printer-scam-targeting-uk-hackerspaces/",
+      "ts": 1795618297
     },
     {
-      "link": "https://hackaday.com/2026/11/22/i-heard-there-was-a-secret-port/",
-      "ts": 1795446822
+      "link": "https://hackaday.com/2026/11/24/keeping-your-molten-salt-reactor-fuel-fresh-with-helium-bubbles/",
+      "ts": 1795618304
     },
     {
-      "link": "https://hackaday.com/2026/11/22/hackaday-links-november-22-2026/",
-      "ts": 1795446852
+      "link": "https://hackaday.com/2026/11/24/the-ladybird-browser-reaches-alpha/",
+      "ts": 1795618312
     },
     {
-      "link": "https://hackaday.com/2026/11/22/recycling-thousands-of-coffee-capsules-into-a-moka-pot/",
-      "ts": 1795446861
+      "link": "https://hackaday.com/2026/11/24/watch-this-virtual-mechanical-watch-do-its-thing/",
+      "ts": 1795618322
     },
     {
-      "link": "https://www.eevblog.com/2026/11/10/eevblog-1785-mailbag/",
-      "ts": 1795446869
+      "link": "https://hackaday.com/2026/11/24/a-switchboard-operator-simulator-on-real-hardware/",
+      "ts": 1795618330
     },
     {
-      "link": "https://www.eevblog.com/2026/11/05/eevblog-1784-claude-code-reverse-engineer-121gw-firmware-success/",
-      "ts": 1795446877
+      "link": "https://www.embedded.com/ambarella-sigma-partner-on-edge-ai-product-development/",
+      "ts": 1795618337
     },
     {
-      "link": "https://www.eevblog.com/2026/10/31/eevblog-1783-can-ai-reverse-engineer-the-121gw-multimeter-firmware/",
-      "ts": 1795446899
+      "link": "https://www.embedded.com/arrow-and-seco-expand-partnership-to-accelerate-industrial-edge-ai-adoption/",
+      "ts": 1795618344
     },
     {
-      "link": "https://www.eevblog.com/2026/10/31/eevblog-1782-trezor-safe-3-hardware-wallet-teardown-inspection/",
-      "ts": 1795446909
+      "link": "https://www.embedded.com/llms-under-iso-26262-part-8-qualify-the-tool-or-prove-the-review/",
+      "ts": 1795618351
     },
     {
-      "link": "https://www.eevblog.com/2026/10/18/eevblog-1780-ledger-hardware-supply-chain-attack-examined/",
-      "ts": 1795446925
+      "link": "https://www.embedded.com/tuyaopen-integrates-silicon-labs-siwx917-wi-fi-6-soc/",
+      "ts": 1795618359
     },
     {
-      "link": "https://www.eevblog.com/2026/10/18/eevblog-1779-amazing-lcd-physics-%c2%b5timer-part-4/",
-      "ts": 1795446934
-    },
-    {
-      "link": "https://www.eevblog.com/2026/10/12/eevblog-1778-product-power-measurement-masterclass-%c2%b5timer-part-3/",
-      "ts": 1795446942
-    },
-    {
-      "link": "https://www.eevblog.com/2026/10/12/eevblog-1777-miele-w1-door-interlock-teardown/",
-      "ts": 1795446949
-    },
-    {
-      "link": "https://www.eevblog.com/2026/09/28/eevblog-1776-get-paid-175-hr-to-eliminate-your-own-pcb-design-job/",
-      "ts": 1795446958
+      "link": "https://www.embedded.com/inside-synopsys-agentengineer-long-horizon-agentic-ai-for-design-and-verification/",
+      "ts": 1795618376
     },
     {
       "link": "https://www.embedded.com/mathworks-connects-ai-agents-to-tools-mikroe-adds-freertos-support-to-ide-3d-touch-sensing-for-humanoids-embedded-week-insights/",
-      "ts": 1795446969
+      "ts": 1795618385
     },
     {
       "link": "https://www.embedded.com/seco-opens-sampling-of-amd-ryzen-embedded-8000-module/",
-      "ts": 1795446978
+      "ts": 1795618392
     },
     {
       "link": "https://www.embedded.com/mathworks-connects-ai-agents-to-engineering-tools-with-mcp-and-skills/",
-      "ts": 1795446986
+      "ts": 1795618400
+    },
+    {
+      "link": "https://www.embedded.com/gigadevice-gd32h7-mcus-target-robotic-motion-control-and-industrial-hmis/",
+      "ts": 1795618407
+    },
+    {
+      "link": "https://www.embedded.com/rf-switch-supports-wideband-operation-with-low-insertion-loss/",
+      "ts": 1795618437
+    },
+    {
+      "link": "https://www.eejournal.com/industry_news/teamgroup-industrial-enhances-s845-embedded-storage-solutions-built-for-harsh-edge-computing-environments/",
+      "ts": 1795618444
+    },
+    {
+      "link": "https://www.eejournal.com/industry_news/stmicroelectronics-introduces-vl53lb-its-smallest-time-of-flight-ranging-sensor-that-completes-the-flightsense-portfolio-bringing-longer-range-depth-sensing-to-slimmer-lower-power-devices/",
+      "ts": 1795618456
+    },
+    {
+      "link": "https://www.eejournal.com/industry_news/reliability-emerges-as-the-critical-challenge-for-the-next-generation-of-robotics/",
+      "ts": 1795618464
     }
   ],
   "sent_magazines": [
