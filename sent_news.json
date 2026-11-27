@@ -1,84 +1,72 @@
 {
   "sent_news": [
     {
-      "link": "https://hackaday.com/2026/11/25/game-boy-museum-on-a-cart-gives-the-gift-of-knowledge/",
-      "ts": 1795618282
+      "link": "https://hackaday.com/2026/11/27/classic-pokemon-goes-widescreen/",
+      "ts": 1795788775
     },
     {
-      "link": "https://hackaday.com/2026/11/25/touching-a-spinner-makes-things-feel-sticky-or-slippery-in-vr/",
-      "ts": 1795618289
+      "link": "https://hackaday.com/2026/11/27/the-happy-mac-that-apple-never-made/",
+      "ts": 1795788794
     },
     {
-      "link": "https://hackaday.com/2026/11/24/the-3d-printer-scam-targeting-uk-hackerspaces/",
-      "ts": 1795618297
+      "link": "https://hackaday.com/2026/11/26/a-modular-6502-computer/",
+      "ts": 1795788829
     },
     {
-      "link": "https://hackaday.com/2026/11/24/keeping-your-molten-salt-reactor-fuel-fresh-with-helium-bubbles/",
-      "ts": 1795618304
+      "link": "https://hackaday.com/2026/11/26/when-decoupling-capacitors-go-wrong/",
+      "ts": 1795788837
     },
     {
-      "link": "https://hackaday.com/2026/11/24/the-ladybird-browser-reaches-alpha/",
-      "ts": 1795618312
+      "link": "https://hackaday.com/2026/11/26/diagnosing-a-failed-lg-fridge-ice-maker/",
+      "ts": 1795788849
     },
     {
-      "link": "https://hackaday.com/2026/11/24/watch-this-virtual-mechanical-watch-do-its-thing/",
-      "ts": 1795618322
+      "link": "https://hackaday.com/2026/11/26/another-split-flap-display-you-can-print-yourself/",
+      "ts": 1795788857
     },
     {
-      "link": "https://hackaday.com/2026/11/24/a-switchboard-operator-simulator-on-real-hardware/",
-      "ts": 1795618330
+      "link": "https://www.embedded.com/spark-microsystems-unveils-dual-radio-platform-for-wireless-gaming/",
+      "ts": 1795788927
+    },
+    {
+      "link": "https://www.embedded.com/microchip-avr-sd-mcus-achieve-ul-recognition/",
+      "ts": 1795788935
+    },
+    {
+      "link": "https://www.embedded.com/ic-manage-extends-gdp-ai-with-agentic-ai-integration/",
+      "ts": 1795788942
     },
     {
       "link": "https://www.embedded.com/ambarella-sigma-partner-on-edge-ai-product-development/",
-      "ts": 1795618337
+      "ts": 1795788950
     },
     {
       "link": "https://www.embedded.com/arrow-and-seco-expand-partnership-to-accelerate-industrial-edge-ai-adoption/",
-      "ts": 1795618344
+      "ts": 1795788957
     },
     {
       "link": "https://www.embedded.com/llms-under-iso-26262-part-8-qualify-the-tool-or-prove-the-review/",
-      "ts": 1795618351
+      "ts": 1795788965
     },
     {
       "link": "https://www.embedded.com/tuyaopen-integrates-silicon-labs-siwx917-wi-fi-6-soc/",
-      "ts": 1795618359
+      "ts": 1795788973
     },
     {
       "link": "https://www.embedded.com/inside-synopsys-agentengineer-long-horizon-agentic-ai-for-design-and-verification/",
-      "ts": 1795618376
+      "ts": 1795789001
     },
     {
-      "link": "https://www.embedded.com/mathworks-connects-ai-agents-to-tools-mikroe-adds-freertos-support-to-ide-3d-touch-sensing-for-humanoids-embedded-week-insights/",
-      "ts": 1795618385
-    },
-    {
-      "link": "https://www.embedded.com/seco-opens-sampling-of-amd-ryzen-embedded-8000-module/",
-      "ts": 1795618392
-    },
-    {
-      "link": "https://www.embedded.com/mathworks-connects-ai-agents-to-engineering-tools-with-mcp-and-skills/",
-      "ts": 1795618400
-    },
-    {
-      "link": "https://www.embedded.com/gigadevice-gd32h7-mcus-target-robotic-motion-control-and-industrial-hmis/",
-      "ts": 1795618407
-    },
-    {
-      "link": "https://www.embedded.com/rf-switch-supports-wideband-operation-with-low-insertion-loss/",
-      "ts": 1795618437
+      "link": "https://www.eejournal.com/industry_news/indium-corporation-showcases-next-gen-ai-power-electronics-solutions-at-eptc-2026/",
+      "ts": 1795789135
     },
     {
       "link": "https://www.eejournal.com/industry_news/teamgroup-industrial-enhances-s845-embedded-storage-solutions-built-for-harsh-edge-computing-environments/",
-      "ts": 1795618444
+      "ts": 1795789142
     },
     {
       "link": "https://www.eejournal.com/industry_news/stmicroelectronics-introduces-vl53lb-its-smallest-time-of-flight-ranging-sensor-that-completes-the-flightsense-portfolio-bringing-longer-range-depth-sensing-to-slimmer-lower-power-devices/",
-      "ts": 1795618456
-    },
-    {
-      "link": "https://www.eejournal.com/industry_news/reliability-emerges-as-the-critical-challenge-for-the-next-generation-of-robotics/",
-      "ts": 1795618464
+      "ts": 1795789150
     }
   ],
   "sent_magazines": [
