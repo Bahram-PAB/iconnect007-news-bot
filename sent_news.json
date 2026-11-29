@@ -1,72 +1,16 @@
 {
   "sent_news": [
     {
-      "link": "https://hackaday.com/2026/11/27/classic-pokemon-goes-widescreen/",
-      "ts": 1795788775
-    },
-    {
-      "link": "https://hackaday.com/2026/11/27/the-happy-mac-that-apple-never-made/",
-      "ts": 1795788794
-    },
-    {
-      "link": "https://hackaday.com/2026/11/26/a-modular-6502-computer/",
-      "ts": 1795788829
-    },
-    {
-      "link": "https://hackaday.com/2026/11/26/when-decoupling-capacitors-go-wrong/",
-      "ts": 1795788837
-    },
-    {
-      "link": "https://hackaday.com/2026/11/26/diagnosing-a-failed-lg-fridge-ice-maker/",
-      "ts": 1795788849
-    },
-    {
-      "link": "https://hackaday.com/2026/11/26/another-split-flap-display-you-can-print-yourself/",
-      "ts": 1795788857
-    },
-    {
-      "link": "https://www.embedded.com/spark-microsystems-unveils-dual-radio-platform-for-wireless-gaming/",
-      "ts": 1795788927
-    },
-    {
-      "link": "https://www.embedded.com/microchip-avr-sd-mcus-achieve-ul-recognition/",
-      "ts": 1795788935
-    },
-    {
-      "link": "https://www.embedded.com/ic-manage-extends-gdp-ai-with-agentic-ai-integration/",
-      "ts": 1795788942
-    },
-    {
-      "link": "https://www.embedded.com/ambarella-sigma-partner-on-edge-ai-product-development/",
-      "ts": 1795788950
-    },
-    {
-      "link": "https://www.embedded.com/arrow-and-seco-expand-partnership-to-accelerate-industrial-edge-ai-adoption/",
-      "ts": 1795788957
-    },
-    {
       "link": "https://www.embedded.com/llms-under-iso-26262-part-8-qualify-the-tool-or-prove-the-review/",
-      "ts": 1795788965
+      "ts": 1795960080
     },
     {
       "link": "https://www.embedded.com/tuyaopen-integrates-silicon-labs-siwx917-wi-fi-6-soc/",
-      "ts": 1795788973
+      "ts": 1795960096
     },
     {
       "link": "https://www.embedded.com/inside-synopsys-agentengineer-long-horizon-agentic-ai-for-design-and-verification/",
-      "ts": 1795789001
-    },
-    {
-      "link": "https://www.eejournal.com/industry_news/indium-corporation-showcases-next-gen-ai-power-electronics-solutions-at-eptc-2026/",
-      "ts": 1795789135
-    },
-    {
-      "link": "https://www.eejournal.com/industry_news/teamgroup-industrial-enhances-s845-embedded-storage-solutions-built-for-harsh-edge-computing-environments/",
-      "ts": 1795789142
-    },
-    {
-      "link": "https://www.eejournal.com/industry_news/stmicroelectronics-introduces-vl53lb-its-smallest-time-of-flight-ranging-sensor-that-completes-the-flightsense-portfolio-bringing-longer-range-depth-sensing-to-slimmer-lower-power-devices/",
-      "ts": 1795789150
+      "ts": 1795960111
     }
   ],
   "sent_magazines": [
