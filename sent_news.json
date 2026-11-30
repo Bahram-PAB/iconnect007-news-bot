@@ -1,18 +1,5 @@
 {
-  "sent_news": [
-    {
-      "link": "https://www.embedded.com/llms-under-iso-26262-part-8-qualify-the-tool-or-prove-the-review/",
-      "ts": 1795960080
-    },
-    {
-      "link": "https://www.embedded.com/tuyaopen-integrates-silicon-labs-siwx917-wi-fi-6-soc/",
-      "ts": 1795960096
-    },
-    {
-      "link": "https://www.embedded.com/inside-synopsys-agentengineer-long-horizon-agentic-ai-for-design-and-verification/",
-      "ts": 1795960111
-    }
-  ],
+  "sent_news": [],
   "sent_magazines": [
     "I-Connect007|June 2026",
     "SMT007|July 2026",
