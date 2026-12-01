@@ -1,5 +1,50 @@
 {
-  "sent_news": [],
+  "sent_news": [
+    {
+      "link": "https://hackaday.com/2026/12/01/a-3d-printed-microscope-stage-for-accurate-motion/",
+      "ts": 1796166074
+    },
+    {
+      "link": "https://hackaday.com/2026/12/01/us-air-traffic-control-is-finally-phasing-out-the-floppy/",
+      "ts": 1796166162
+    },
+    {
+      "link": "https://hackaday.com/2026/12/01/ceiling-fan-gets-upgrade-we-all-always-wanted/",
+      "ts": 1796166195
+    },
+    {
+      "link": "https://hackaday.com/2026/12/01/what-happened-to-the-cultivated-meat-revolution/",
+      "ts": 1796166223
+    },
+    {
+      "link": "https://hackaday.com/2026/12/01/air-quality-monitor-runs-for-months-on-batteries/",
+      "ts": 1796166252
+    },
+    {
+      "link": "https://www.eevblog.com/2026/11/30/eevblog-1788-ai-put-in-a-pcb-spark-gap-will-it-work/",
+      "ts": 1796166295
+    },
+    {
+      "link": "https://www.eevblog.com/2026/11/30/eevblog-1787-top-5-jellybean-diodes/",
+      "ts": 1796166329
+    },
+    {
+      "link": "https://www.eevblog.com/2026/11/30/eevblog-1786-owon-ads3500a-500mhz-oscilloscope-teardown/",
+      "ts": 1796166360
+    },
+    {
+      "link": "https://www.eevblog.com/2026/11/05/eevblog-1784-claude-code-reverse-engineer-121gw-firmware-success/",
+      "ts": 1796166445
+    },
+    {
+      "link": "https://www.eevblog.com/2026/10/18/eevblog-1779-amazing-lcd-physics-%c2%b5timer-part-4/",
+      "ts": 1796166617
+    },
+    {
+      "link": "https://www.embedded.com/hololight-showcases-on-premises-xr-ai-platform-at-i-itsec-2026/",
+      "ts": 1796166652
+    }
+  ],
   "sent_magazines": [
     "I-Connect007|June 2026",
     "SMT007|July 2026",
