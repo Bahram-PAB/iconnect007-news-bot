@@ -1,5 +1,74 @@
 {
-  "sent_news": [],
+  "sent_news": [
+    {
+      "link": "https://hackaday.com/2026/12/03/mainline-linux-on-a-mac-plus/",
+      "ts": 1796362264
+    },
+    {
+      "link": "https://hackaday.com/2026/12/03/vintage-vfds-meet-vintage-ics-in-modern-clock-build/",
+      "ts": 1796362287
+    },
+    {
+      "link": "https://hackaday.com/2026/12/03/a-robot-dog-for-the-rest-of-us/",
+      "ts": 1796362312
+    },
+    {
+      "link": "https://hackaday.com/2026/12/03/linux-fu-the-wayland-submission/",
+      "ts": 1796362336
+    },
+    {
+      "link": "https://hackaday.com/2026/12/03/stabilizing-z-pinch-nuclear-fusion-with-sheared-flow/",
+      "ts": 1796362361
+    },
+    {
+      "link": "https://hackaday.com/2026/12/03/the-terminal-browser-you-always-wanted-but-for-the-wrong-reason/",
+      "ts": 1796362401
+    },
+    {
+      "link": "https://www.eevblog.com/2026/11/30/eevblog-1788-ai-put-in-a-pcb-spark-gap-will-it-work/",
+      "ts": 1796362431
+    },
+    {
+      "link": "https://www.eevblog.com/2026/11/30/eevblog-1787-top-5-jellybean-diodes/",
+      "ts": 1796362463
+    },
+    {
+      "link": "https://www.eevblog.com/2026/11/30/eevblog-1786-owon-ads3500a-500mhz-oscilloscope-teardown/",
+      "ts": 1796362491
+    },
+    {
+      "link": "https://www.eevblog.com/2026/11/10/eevblog-1785-mailbag/",
+      "ts": 1796362515
+    },
+    {
+      "link": "https://www.eevblog.com/2026/11/05/eevblog-1784-claude-code-reverse-engineer-121gw-firmware-success/",
+      "ts": 1796362534
+    },
+    {
+      "link": "https://www.eevblog.com/2026/10/31/eevblog-1783-can-ai-reverse-engineer-the-121gw-multimeter-firmware/",
+      "ts": 1796362571
+    },
+    {
+      "link": "https://www.eevblog.com/2026/10/31/eevblog-1782-trezor-safe-3-hardware-wallet-teardown-inspection/",
+      "ts": 1796362600
+    },
+    {
+      "link": "https://www.eevblog.com/2026/10/27/eevblog-1781-a-95-hioki-multimeter-dt4215/",
+      "ts": 1796362627
+    },
+    {
+      "link": "https://www.eevblog.com/2026/10/18/eevblog-1780-ledger-hardware-supply-chain-attack-examined/",
+      "ts": 1796362646
+    },
+    {
+      "link": "https://www.eevblog.com/2026/10/18/eevblog-1779-amazing-lcd-physics-%c2%b5timer-part-4/",
+      "ts": 1796362674
+    },
+    {
+      "link": "https://www.embedded.com/congatec-pico-itx-sbc-targets-industrial-edge-ai/",
+      "ts": 1796362697
+    }
+  ],
   "sent_magazines": [
     "I-Connect007|June 2026",
     "SMT007|July 2026",
