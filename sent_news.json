@@ -1,76 +1,52 @@
 {
   "sent_news": [
     {
-      "link": "https://hackaday.com/2026/12/05/freebsd-removes-i386-will-anyone-notice/",
-      "ts": 1796478021
+      "link": "https://hackaday.com/2026/12/06/stop-motion-and-modern-3d-printing/",
+      "ts": 1796565127
     },
     {
-      "link": "https://hackaday.com/2026/12/05/its-a-loom-its-a-knitting-machine-its-a-braider-no-its-kneadix/",
-      "ts": 1796478028
+      "link": "https://hackaday.com/2026/12/06/freaking-metal-bending-lasers/",
+      "ts": 1796565135
     },
     {
-      "link": "https://hackaday.com/2026/12/04/magnetic-core-memory-as-a-usb-drive/",
-      "ts": 1796478037
+      "link": "https://hackaday.com/2026/12/05/fixing-a-memory-bug-in-linux-for-faster-networking/",
+      "ts": 1796565143
     },
     {
-      "link": "https://hackaday.com/2026/12/04/matrix-lidar-sensor-and-6-dof-imu-on-a-single-pcb/",
-      "ts": 1796478045
+      "link": "https://hackaday.com/2026/12/05/flying-an-rc-plane-controlled-by-an-old-smartphone-mainboard/",
+      "ts": 1796565151
     },
     {
-      "link": "https://hackaday.com/2026/12/04/a-better-spice/",
-      "ts": 1796478054
+      "link": "https://hackaday.com/2026/12/05/you-need-nitrous-oxide-but-all-you-have-is-urine/",
+      "ts": 1796565159
     },
     {
-      "link": "https://hackaday.com/2026/12/04/meshtastic-pager-rebuild-gets-phone-paring-product-launch/",
-      "ts": 1796478062
+      "link": "https://hackaday.com/2026/12/05/homemade-turbopump-keeps-itself-from-melting/",
+      "ts": 1796565167
     },
     {
-      "link": "https://hackaday.com/2026/12/04/optimizing-an-epaper-based-devices-software/",
-      "ts": 1796478071
+      "link": "https://hackaday.com/2026/12/05/thats-not-my-forearm-its-my-trackpad/",
+      "ts": 1796565232
+    },
+    {
+      "link": "https://www.embedded.com/risc-v-meets-automotive-virtual-development-designing-electronics-for-reliability-securing-edge-ai-embedded-week-insights/",
+      "ts": 1796565240
     },
     {
       "link": "https://www.embedded.com/kardome-unveils-on-device-voice-ai-platform-for-physical-ai/",
-      "ts": 1796478089
+      "ts": 1796565247
     },
     {
       "link": "https://www.embedded.com/congatec-pico-itx-sbc-targets-industrial-edge-ai/",
-      "ts": 1796478096
+      "ts": 1796565255
     },
     {
       "link": "https://www.embedded.com/infineon-aurix-rc1-mcus-adopt-risc-v-and-automotive-virtual-development/",
-      "ts": 1796478105
-    },
-    {
-      "link": "https://www.embedded.com/efinix-launches-titanium-ti125-fpga-development-kit-for-edge-ai/",
-      "ts": 1796478112
-    },
-    {
-      "link": "https://www.embedded.com/how-to-design-complex-electronics-systems-for-reliability/",
-      "ts": 1796478138
-    },
-    {
-      "link": "https://www.embedded.com/hololight-showcases-on-premises-xr-ai-platform-at-i-itsec-2026/",
-      "ts": 1796478152
-    },
-    {
-      "link": "https://www.embedded.com/how-to-secure-embedded-ai-and-edge-devices/",
-      "ts": 1796478159
-    },
-    {
-      "link": "https://www.embedded.com/penguin-solutions-introduces-8-dimm-ddr4-memory-card/",
-      "ts": 1796478167
-    },
-    {
-      "link": "https://www.embedded.com/inside-synopsys-agentengineer-llms-under-iso-26262-part-8-ai-agents-for-engineering-tools-embedded-week-insights/",
-      "ts": 1796478176
+      "ts": 1796565263
     },
     {
       "link": "https://www.eejournal.com/fish_fry/deep-networking-and-the-future-of-ai-infrastructure-with-aria-networks/",
-      "ts": 1796478184
-    },
-    {
-      "link": "https://www.eejournal.com/industry_news/belden-modular-industrial-patch-panels-improve-plant-floor-reliability/",
-      "ts": 1796478192
+      "ts": 1796565593
     }
   ],
   "sent_magazines": [
