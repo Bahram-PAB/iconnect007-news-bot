@@ -1,132 +1,80 @@
 {
   "sent_news": [
     {
-      "link": "https://hackaday.com/2026/12/07/100-years-of-public-research-at-csiro/",
-      "ts": 1796659331
+      "link": "https://hackaday.com/2026/12/09/kodak-revives-microfilm-for-long-term-records-preservation/",
+      "ts": 1796840269
     },
     {
-      "link": "https://hackaday.com/2026/12/07/our-favorite-atompunk-nipkow-drum-wristwatch/",
-      "ts": 1796659340
+      "link": "https://hackaday.com/2026/12/09/the-holographic-video-game-that-wasnt/",
+      "ts": 1796840276
     },
     {
-      "link": "https://hackaday.com/2026/12/07/tabletop-arcade-flips-for-vertical-shooters/",
-      "ts": 1796659349
+      "link": "https://hackaday.com/2026/12/09/reverse-engineering-ribosomes-to-answer-fundamental-questions/",
+      "ts": 1796840284
     },
     {
-      "link": "https://hackaday.com/2026/12/06/sdr-software-running-on-a-microcontroller/",
-      "ts": 1796659357
+      "link": "https://hackaday.com/2026/12/09/exploring-the-intel-8087s-logarithm-algorithms/",
+      "ts": 1796840293
     },
     {
-      "link": "https://hackaday.com/2026/12/06/hackaday-links-december-6-2026/",
-      "ts": 1796659371
+      "link": "https://hackaday.com/2026/12/09/usb-password-manager-is-offline-by-design/",
+      "ts": 1796840300
     },
     {
-      "link": "https://hackaday.com/2026/12/06/running-a-clock-alphabetically/",
-      "ts": 1796659380
+      "link": "https://hackaday.com/2026/12/08/a-proper-esp32-os-from-scratch/",
+      "ts": 1796840309
     },
     {
-      "link": "https://www.embedded.com/how-ai-is-reshaping-asic-design-verification-and-time-to-market/",
-      "ts": 1796659387
+      "link": "https://hackaday.com/2026/12/08/snooping-led-states-to-keep-a-wayward-robot-on-task/",
+      "ts": 1796840318
     },
     {
-      "link": "https://www.embedded.com/risc-v-meets-automotive-virtual-development-designing-electronics-for-reliability-securing-edge-ai-embedded-week-insights/",
-      "ts": 1796659395
+      "link": "https://www.eevblog.com/2026/11/30/eevblog-1788-ai-put-in-a-pcb-spark-gap-will-it-work/",
+      "ts": 1796840326
     },
     {
-      "link": "https://www.embedded.com/kardome-unveils-on-device-voice-ai-platform-for-physical-ai/",
-      "ts": 1796659402
+      "link": "https://www.eevblog.com/2026/11/30/eevblog-1787-top-5-jellybean-diodes/",
+      "ts": 1796840333
     },
     {
-      "link": "https://www.embedded.com/congatec-pico-itx-sbc-targets-industrial-edge-ai/",
-      "ts": 1796659411
-    },
-    {
-      "link": "https://www.embedded.com/infineon-aurix-rc1-mcus-adopt-risc-v-and-automotive-virtual-development/",
-      "ts": 1796659419
-    },
-    {
-      "link": "https://www.embedded.com/efinix-launches-titanium-ti125-fpga-development-kit-for-edge-ai/",
-      "ts": 1796659426
-    },
-    {
-      "link": "https://www.embedded.com/how-to-design-complex-electronics-systems-for-reliability/",
-      "ts": 1796659435
-    },
-    {
-      "link": "https://www.embedded.com/hololight-showcases-on-premises-xr-ai-platform-at-i-itsec-2026/",
-      "ts": 1796659443
-    },
-    {
-      "link": "https://www.embedded.com/how-to-secure-embedded-ai-and-edge-devices/",
-      "ts": 1796659451
-    },
-    {
-      "link": "https://www.embedded.com/penguin-solutions-introduces-8-dimm-ddr4-memory-card/",
-      "ts": 1796659459
-    },
-    {
-      "link": "https://www.eejournal.com/industry_news/streamlining-global-aiot-deployment-simcom-and-tuya-smart-forge-deep-collaboration-to-accelerate-commercialization/",
-      "ts": 1796659466
-    },
-    {
-      "link": "https://www.eejournal.com/industry_news/efinix-launches-titanium-ti125-development-kit-to-simplify-design-and-evaluation-of-titanium-edge-devices/",
-      "ts": 1796659474
-    },
-    {
-      "link": "https://www.eejournal.com/industry_news/micross-launches-u-s-based-300mm-wafer-bumping-campability/",
-      "ts": 1796659482
-    },
-    {
-      "link": "https://hackaday.com/2026/12/08/careful-cuts-hack-the-switchbot-dashboard/",
-      "ts": 1796745057
-    },
-    {
-      "link": "https://hackaday.com/2026/12/08/drone-tracks-scents-with-silk-moth-antenna-detector/",
-      "ts": 1796745065
-    },
-    {
-      "link": "https://hackaday.com/2026/12/07/inside-a-trojan-power-strip/",
-      "ts": 1796745074
-    },
-    {
-      "link": "https://hackaday.com/2026/12/07/single-atom-nuclear-magnetic-resonance-with-a-local-probe/",
-      "ts": 1796745082
-    },
-    {
-      "link": "https://hackaday.com/2026/12/07/behold-the-all-seeing-sao/",
-      "ts": 1796745091
-    },
-    {
-      "link": "https://hackaday.com/2026/12/07/building-a-self-contained-paperclip-weight-flying-robot/",
-      "ts": 1796745099
+      "link": "https://www.eevblog.com/2026/11/30/eevblog-1786-owon-ads3500a-500mhz-oscilloscope-teardown/",
+      "ts": 1796840342
     },
     {
       "link": "https://www.eevblog.com/2026/11/10/eevblog-1785-mailbag/",
-      "ts": 1796745117
+      "ts": 1796840350
+    },
+    {
+      "link": "https://www.eevblog.com/2026/11/05/eevblog-1784-claude-code-reverse-engineer-121gw-firmware-success/",
+      "ts": 1796840361
+    },
+    {
+      "link": "https://www.eevblog.com/2026/10/31/eevblog-1783-can-ai-reverse-engineer-the-121gw-multimeter-firmware/",
+      "ts": 1796840368
     },
     {
       "link": "https://www.eevblog.com/2026/10/31/eevblog-1782-trezor-safe-3-hardware-wallet-teardown-inspection/",
-      "ts": 1796745251
+      "ts": 1796840379
     },
     {
       "link": "https://www.eevblog.com/2026/10/27/eevblog-1781-a-95-hioki-multimeter-dt4215/",
-      "ts": 1796745259
+      "ts": 1796840387
     },
     {
       "link": "https://www.eevblog.com/2026/10/18/eevblog-1780-ledger-hardware-supply-chain-attack-examined/",
-      "ts": 1796745267
+      "ts": 1796840394
     },
     {
-      "link": "https://www.embedded.com/analog-devices-launches-project-solas-for-ai-native-engineering/",
-      "ts": 1796745338
+      "link": "https://www.eevblog.com/2026/10/18/eevblog-1779-amazing-lcd-physics-%c2%b5timer-part-4/",
+      "ts": 1796840409
     },
     {
-      "link": "https://www.eejournal.com/industry_news/lane-electronics-provides-end-to-end-support-for-strategic-connector-products/",
-      "ts": 1796745345
+      "link": "https://www.embedded.com/embedded-devices-under-attack-are-we-learning-the-wrong-security-lessons/",
+      "ts": 1796840417
     },
     {
-      "link": "https://www.eejournal.com/industry_news/mitsubishi-electric-building-solutions-to-launch-a-new-building-robot-integration-service-in-asian-markets/",
-      "ts": 1796745354
+      "link": "https://www.embedded.com/silicon-labs-unveils-find-ecosystem-development-platform/",
+      "ts": 1796840428
     }
   ],
   "sent_magazines": [
