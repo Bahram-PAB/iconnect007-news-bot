@@ -1,80 +1,68 @@
 {
   "sent_news": [
     {
-      "link": "https://hackaday.com/2026/12/09/kodak-revives-microfilm-for-long-term-records-preservation/",
-      "ts": 1796840269
+      "link": "https://hackaday.com/2026/12/10/going-inside-a-chinese-military-computer/",
+      "ts": 1796933006
     },
     {
-      "link": "https://hackaday.com/2026/12/09/the-holographic-video-game-that-wasnt/",
-      "ts": 1796840276
+      "link": "https://hackaday.com/2026/12/10/understanding-the-electrolyte-interphase-of-lithium-metal-anodes/",
+      "ts": 1796933040
     },
     {
-      "link": "https://hackaday.com/2026/12/09/reverse-engineering-ribosomes-to-answer-fundamental-questions/",
-      "ts": 1796840284
+      "link": "https://hackaday.com/2026/12/10/faradaic-printer-extrudes-electroplates/",
+      "ts": 1796933132
     },
     {
-      "link": "https://hackaday.com/2026/12/09/exploring-the-intel-8087s-logarithm-algorithms/",
-      "ts": 1796840293
+      "link": "https://hackaday.com/2026/12/10/astronav-puts-rp2350-in-the-nose-of-a-rocket/",
+      "ts": 1796933169
     },
     {
-      "link": "https://hackaday.com/2026/12/09/usb-password-manager-is-offline-by-design/",
-      "ts": 1796840300
-    },
-    {
-      "link": "https://hackaday.com/2026/12/08/a-proper-esp32-os-from-scratch/",
-      "ts": 1796840309
-    },
-    {
-      "link": "https://hackaday.com/2026/12/08/snooping-led-states-to-keep-a-wayward-robot-on-task/",
-      "ts": 1796840318
+      "link": "https://hackaday.com/2026/12/09/cheap-led-clock-fixed-by-new-esp32-brain/",
+      "ts": 1796933185
     },
     {
       "link": "https://www.eevblog.com/2026/11/30/eevblog-1788-ai-put-in-a-pcb-spark-gap-will-it-work/",
-      "ts": 1796840326
+      "ts": 1796933200
     },
     {
       "link": "https://www.eevblog.com/2026/11/30/eevblog-1787-top-5-jellybean-diodes/",
-      "ts": 1796840333
-    },
-    {
-      "link": "https://www.eevblog.com/2026/11/30/eevblog-1786-owon-ads3500a-500mhz-oscilloscope-teardown/",
-      "ts": 1796840342
+      "ts": 1796933221
     },
     {
       "link": "https://www.eevblog.com/2026/11/10/eevblog-1785-mailbag/",
-      "ts": 1796840350
+      "ts": 1796933259
     },
     {
       "link": "https://www.eevblog.com/2026/11/05/eevblog-1784-claude-code-reverse-engineer-121gw-firmware-success/",
-      "ts": 1796840361
+      "ts": 1796933272
     },
     {
       "link": "https://www.eevblog.com/2026/10/31/eevblog-1783-can-ai-reverse-engineer-the-121gw-multimeter-firmware/",
-      "ts": 1796840368
+      "ts": 1796933285
     },
     {
       "link": "https://www.eevblog.com/2026/10/31/eevblog-1782-trezor-safe-3-hardware-wallet-teardown-inspection/",
-      "ts": 1796840379
+      "ts": 1796933331
     },
     {
       "link": "https://www.eevblog.com/2026/10/27/eevblog-1781-a-95-hioki-multimeter-dt4215/",
-      "ts": 1796840387
+      "ts": 1796933362
     },
     {
       "link": "https://www.eevblog.com/2026/10/18/eevblog-1780-ledger-hardware-supply-chain-attack-examined/",
-      "ts": 1796840394
+      "ts": 1796933375
     },
     {
       "link": "https://www.eevblog.com/2026/10/18/eevblog-1779-amazing-lcd-physics-%c2%b5timer-part-4/",
-      "ts": 1796840409
+      "ts": 1796933410
+    },
+    {
+      "link": "https://www.embedded.com/altera-expands-defense-grade-fpga-portfolio/",
+      "ts": 1796933429
     },
     {
       "link": "https://www.embedded.com/embedded-devices-under-attack-are-we-learning-the-wrong-security-lessons/",
-      "ts": 1796840417
-    },
-    {
-      "link": "https://www.embedded.com/silicon-labs-unveils-find-ecosystem-development-platform/",
-      "ts": 1796840428
+      "ts": 1796933461
     }
   ],
   "sent_magazines": [
