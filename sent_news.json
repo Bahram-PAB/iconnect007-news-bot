@@ -1,68 +1,84 @@
 {
   "sent_news": [
     {
-      "link": "https://hackaday.com/2026/12/10/going-inside-a-chinese-military-computer/",
-      "ts": 1796933006
+      "link": "https://hackaday.com/2026/12/11/the-mca-card-you-always-wanted/",
+      "ts": 1797023874
     },
     {
-      "link": "https://hackaday.com/2026/12/10/understanding-the-electrolyte-interphase-of-lithium-metal-anodes/",
-      "ts": 1796933040
+      "link": "https://hackaday.com/2026/12/11/hackaday-podcast-episode-398-nipkow-drum-wristwatch-snooping-on-status-leds-and-praise-for-test-points/",
+      "ts": 1797023905
     },
     {
-      "link": "https://hackaday.com/2026/12/10/faradaic-printer-extrudes-electroplates/",
-      "ts": 1796933132
+      "link": "https://hackaday.com/2026/12/11/surface-mounting-a-nuclear-magnetic-resonance-sensing-qubit-sensor/",
+      "ts": 1797023927
     },
     {
-      "link": "https://hackaday.com/2026/12/10/astronav-puts-rp2350-in-the-nose-of-a-rocket/",
-      "ts": 1796933169
+      "link": "https://hackaday.com/2026/12/11/this-week-in-security-shaky-curves-nemesiis-hashicorp-keys-malicious-slicers/",
+      "ts": 1797023935
     },
     {
-      "link": "https://hackaday.com/2026/12/09/cheap-led-clock-fixed-by-new-esp32-brain/",
-      "ts": 1796933185
+      "link": "https://hackaday.com/2026/12/11/new-project-brings-nifty-features-to-steamvr-lighthouse-trackers/",
+      "ts": 1797023943
     },
     {
-      "link": "https://www.eevblog.com/2026/11/30/eevblog-1788-ai-put-in-a-pcb-spark-gap-will-it-work/",
-      "ts": 1796933200
+      "link": "https://hackaday.com/2026/12/11/who-says-a-raspberry-pi-cant-run-dos/",
+      "ts": 1797023951
     },
     {
-      "link": "https://www.eevblog.com/2026/11/30/eevblog-1787-top-5-jellybean-diodes/",
-      "ts": 1796933221
+      "link": "https://hackaday.com/2026/12/10/drink-carton-clock-shows-everyone-a-trashy-time/",
+      "ts": 1797023959
     },
     {
-      "link": "https://www.eevblog.com/2026/11/10/eevblog-1785-mailbag/",
-      "ts": 1796933259
+      "link": "https://www.embedded.com/iso-pas-8800-in-practice-embedded-security-lessons-how-ai-reshapes-asic-design-embedded-week-insights/",
+      "ts": 1797023966
     },
     {
-      "link": "https://www.eevblog.com/2026/11/05/eevblog-1784-claude-code-reverse-engineer-121gw-firmware-success/",
-      "ts": 1796933272
+      "link": "https://www.embedded.com/simcom-launches-sim9650w-ai-module/",
+      "ts": 1797023977
     },
     {
-      "link": "https://www.eevblog.com/2026/10/31/eevblog-1783-can-ai-reverse-engineer-the-121gw-multimeter-firmware/",
-      "ts": 1796933285
+      "link": "https://www.embedded.com/iso-pas-8800-in-practice-how-dataset-metadata-supports-the-adas-ai-safety-case/",
+      "ts": 1797023985
     },
     {
-      "link": "https://www.eevblog.com/2026/10/31/eevblog-1782-trezor-safe-3-hardware-wallet-teardown-inspection/",
-      "ts": 1796933331
-    },
-    {
-      "link": "https://www.eevblog.com/2026/10/27/eevblog-1781-a-95-hioki-multimeter-dt4215/",
-      "ts": 1796933362
-    },
-    {
-      "link": "https://www.eevblog.com/2026/10/18/eevblog-1780-ledger-hardware-supply-chain-attack-examined/",
-      "ts": 1796933375
-    },
-    {
-      "link": "https://www.eevblog.com/2026/10/18/eevblog-1779-amazing-lcd-physics-%c2%b5timer-part-4/",
-      "ts": 1796933410
+      "link": "https://www.embedded.com/silicon-labs-antmicro-bring-virtual-hardware-testing-to-wireless-socs/",
+      "ts": 1797024012
     },
     {
       "link": "https://www.embedded.com/altera-expands-defense-grade-fpga-portfolio/",
-      "ts": 1796933429
+      "ts": 1797024034
     },
     {
       "link": "https://www.embedded.com/embedded-devices-under-attack-are-we-learning-the-wrong-security-lessons/",
-      "ts": 1796933461
+      "ts": 1797024042
+    },
+    {
+      "link": "https://www.embedded.com/grinn-canonical-bring-ubuntu-to-mediatek-genio-sbcs/",
+      "ts": 1797024060
+    },
+    {
+      "link": "https://www.embedded.com/silicon-labs-unveils-find-ecosystem-development-platform/",
+      "ts": 1797024067
+    },
+    {
+      "link": "https://www.embedded.com/analog-devices-launches-project-solas-for-ai-native-engineering/",
+      "ts": 1797024093
+    },
+    {
+      "link": "https://www.embedded.com/how-ai-is-reshaping-asic-design-verification-and-time-to-market/",
+      "ts": 1797024099
+    },
+    {
+      "link": "https://www.eejournal.com/industry_news/micron-first-to-ship-automotive-grade-lpddr6-accelerating-ai-at-the-intelligent-edge/",
+      "ts": 1797024107
+    },
+    {
+      "link": "https://www.eejournal.com/industry_news/nsf-launches-quantumx-grand-research-challenge-a-33m-national-competition-to-put-quantum-computing-to-work/",
+      "ts": 1797024114
+    },
+    {
+      "link": "https://www.eejournal.com/industry_news/sim9650w-from-connectivity-to-intelligence/",
+      "ts": 1797024128
     }
   ],
   "sent_magazines": [
