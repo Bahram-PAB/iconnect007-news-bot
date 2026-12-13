@@ -1,86 +1,6 @@
 {
   "sent_news": [
     {
-      "link": "https://hackaday.com/2026/12/11/the-mca-card-you-always-wanted/",
-      "ts": 1797023874
-    },
-    {
-      "link": "https://hackaday.com/2026/12/11/hackaday-podcast-episode-398-nipkow-drum-wristwatch-snooping-on-status-leds-and-praise-for-test-points/",
-      "ts": 1797023905
-    },
-    {
-      "link": "https://hackaday.com/2026/12/11/surface-mounting-a-nuclear-magnetic-resonance-sensing-qubit-sensor/",
-      "ts": 1797023927
-    },
-    {
-      "link": "https://hackaday.com/2026/12/11/this-week-in-security-shaky-curves-nemesiis-hashicorp-keys-malicious-slicers/",
-      "ts": 1797023935
-    },
-    {
-      "link": "https://hackaday.com/2026/12/11/new-project-brings-nifty-features-to-steamvr-lighthouse-trackers/",
-      "ts": 1797023943
-    },
-    {
-      "link": "https://hackaday.com/2026/12/11/who-says-a-raspberry-pi-cant-run-dos/",
-      "ts": 1797023951
-    },
-    {
-      "link": "https://hackaday.com/2026/12/10/drink-carton-clock-shows-everyone-a-trashy-time/",
-      "ts": 1797023959
-    },
-    {
-      "link": "https://www.embedded.com/iso-pas-8800-in-practice-embedded-security-lessons-how-ai-reshapes-asic-design-embedded-week-insights/",
-      "ts": 1797023966
-    },
-    {
-      "link": "https://www.embedded.com/simcom-launches-sim9650w-ai-module/",
-      "ts": 1797023977
-    },
-    {
-      "link": "https://www.embedded.com/iso-pas-8800-in-practice-how-dataset-metadata-supports-the-adas-ai-safety-case/",
-      "ts": 1797023985
-    },
-    {
-      "link": "https://www.embedded.com/silicon-labs-antmicro-bring-virtual-hardware-testing-to-wireless-socs/",
-      "ts": 1797024012
-    },
-    {
-      "link": "https://www.embedded.com/altera-expands-defense-grade-fpga-portfolio/",
-      "ts": 1797024034
-    },
-    {
-      "link": "https://www.embedded.com/embedded-devices-under-attack-are-we-learning-the-wrong-security-lessons/",
-      "ts": 1797024042
-    },
-    {
-      "link": "https://www.embedded.com/grinn-canonical-bring-ubuntu-to-mediatek-genio-sbcs/",
-      "ts": 1797024060
-    },
-    {
-      "link": "https://www.embedded.com/silicon-labs-unveils-find-ecosystem-development-platform/",
-      "ts": 1797024067
-    },
-    {
-      "link": "https://www.embedded.com/analog-devices-launches-project-solas-for-ai-native-engineering/",
-      "ts": 1797024093
-    },
-    {
-      "link": "https://www.embedded.com/how-ai-is-reshaping-asic-design-verification-and-time-to-market/",
-      "ts": 1797024099
-    },
-    {
-      "link": "https://www.eejournal.com/industry_news/micron-first-to-ship-automotive-grade-lpddr6-accelerating-ai-at-the-intelligent-edge/",
-      "ts": 1797024107
-    },
-    {
-      "link": "https://www.eejournal.com/industry_news/nsf-launches-quantumx-grand-research-challenge-a-33m-national-competition-to-put-quantum-computing-to-work/",
-      "ts": 1797024114
-    },
-    {
-      "link": "https://www.eejournal.com/industry_news/sim9650w-from-connectivity-to-intelligence/",
-      "ts": 1797024128
-    },
-    {
       "link": "https://hackaday.com/2026/12/12/building-an-rc-112-scale-sr-n4-hovercraft-to-carry-rc-cars/",
       "ts": 1797105572
     },
@@ -147,6 +67,74 @@
     {
       "link": "https://blog.adafruit.com/2026/12/11/sparkle-motion-dance-shoes-adafruitlearnsystem/",
       "ts": 1797105700
+    },
+    {
+      "link": "https://hackaday.com/2026/12/13/openscad-generates-a-printable-pet-palace/",
+      "ts": 1797189970
+    },
+    {
+      "link": "https://hackaday.com/2026/12/13/radio-direction-finding-with-rtl-sdr-and-gps-timing/",
+      "ts": 1797189983
+    },
+    {
+      "link": "https://hackaday.com/2026/12/13/reviving-a-mini-laptop-with-a-custom-ssd/",
+      "ts": 1797190013
+    },
+    {
+      "link": "https://hackaday.com/2026/12/12/solid-state-pump-can-pump-air-and-some-iron/",
+      "ts": 1797190029
+    },
+    {
+      "link": "https://hackaday.com/2026/12/12/flipper-zero-as-a-gpu-status-display/",
+      "ts": 1797190043
+    },
+    {
+      "link": "https://hackaday.com/2026/12/12/a-watch-that-runs-on-the-power-of-suck/",
+      "ts": 1797190060
+    },
+    {
+      "link": "https://www.eevblog.com/2026/12/12/eevblog-1790-its-alive-sharp-x68000-restoration-part-2/",
+      "ts": 1797190076
+    },
+    {
+      "link": "https://www.eevblog.com/2026/12/12/eevblog-1789-sharp-x68000-restoration-part-1/",
+      "ts": 1797190087
+    },
+    {
+      "link": "https://www.eevblog.com/2026/11/30/eevblog-1788-ai-put-in-a-pcb-spark-gap-will-it-work/",
+      "ts": 1797190105
+    },
+    {
+      "link": "https://www.eevblog.com/2026/11/30/eevblog-1786-owon-ads3500a-500mhz-oscilloscope-teardown/",
+      "ts": 1797190124
+    },
+    {
+      "link": "https://www.eevblog.com/2026/11/10/eevblog-1785-mailbag/",
+      "ts": 1797190142
+    },
+    {
+      "link": "https://www.eevblog.com/2026/11/05/eevblog-1784-claude-code-reverse-engineer-121gw-firmware-success/",
+      "ts": 1797190157
+    },
+    {
+      "link": "https://www.eevblog.com/2026/10/31/eevblog-1783-can-ai-reverse-engineer-the-121gw-multimeter-firmware/",
+      "ts": 1797190170
+    },
+    {
+      "link": "https://www.eevblog.com/2026/10/31/eevblog-1782-trezor-safe-3-hardware-wallet-teardown-inspection/",
+      "ts": 1797190182
+    },
+    {
+      "link": "https://www.eevblog.com/2026/10/27/eevblog-1781-a-95-hioki-multimeter-dt4215/",
+      "ts": 1797190193
+    },
+    {
+      "link": "https://www.embedded.com/iso-pas-8800-in-practice-embedded-security-lessons-how-ai-reshapes-asic-design-embedded-week-insights/",
+      "ts": 1797190216
+    },
+    {
+      "link": "https://www.embedded.com/iso-pas-8800-in-practice-how-dataset-metadata-supports-the-adas-ai-safety-case/",
+      "ts": 1797190235
     }
   ],
   "sent_magazines": [
