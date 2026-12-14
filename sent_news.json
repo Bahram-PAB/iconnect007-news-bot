@@ -1,140 +1,84 @@
 {
   "sent_news": [
     {
-      "link": "https://hackaday.com/2026/12/12/building-an-rc-112-scale-sr-n4-hovercraft-to-carry-rc-cars/",
-      "ts": 1797105572
+      "link": "https://hackaday.com/2026/12/14/your-atari-st-can-now-speak-meshcore/",
+      "ts": 1797283672
     },
     {
-      "link": "https://hackaday.com/2026/12/12/raspberry-pi-zero-w-now-speaks-espnow/",
-      "ts": 1797105579
+      "link": "https://hackaday.com/2026/12/14/an-rca-dr2010-numitron-clock/",
+      "ts": 1797283691
     },
     {
-      "link": "https://hackaday.com/2026/12/12/a-dreamy-underwater-world-in-a-97-kb-html-file/",
-      "ts": 1797105586
+      "link": "https://hackaday.com/2026/12/14/you-can-now-play-grand-theft-auto-iii-on-the-nokia-n-gage/",
+      "ts": 1797283726
     },
     {
-      "link": "https://hackaday.com/2026/12/12/scanning-film-negatives-starts-with-tight-color-control/",
-      "ts": 1797105593
+      "link": "https://hackaday.com/2026/12/14/cheap-hotplate-gets-brain-transplant-new-enclosure/",
+      "ts": 1797283738
     },
     {
-      "link": "https://hackaday.com/2026/12/11/baofeng-dm-32-radio-hacked-over-the-air/",
-      "ts": 1797105601
+      "link": "https://hackaday.com/2026/12/14/rp2040-fills-in-for-webcam/",
+      "ts": 1797283771
     },
     {
-      "link": "https://hackaday.com/2026/12/11/an-app-store-for-a-phone-that-doesnt-exist/",
-      "ts": 1797105608
+      "link": "https://hackaday.com/2026/12/13/esp32-helps-keep-ikea-air-quality-monitor-on-track/",
+      "ts": 1797283783
     },
     {
-      "link": "https://hackaday.com/2026/12/11/mostly-reviving-ancient-22-seg-bubble-displays/",
-      "ts": 1797105615
+      "link": "https://hackaday.com/2026/12/13/a-close-approach-shines-light-on-nearby-asteroids/",
+      "ts": 1797283808
     },
     {
-      "link": "https://www.eejournal.com/industry_news/amphenol-industrial-operations-provides-repeatable-high-current-performance-to-ai-data-centers-with-compact-field-installable-connector/",
-      "ts": 1797105622
-    },
-    {
-      "link": "https://www.eejournal.com/industry_news/power-integrations-launches-first-compact-plug-and-play-gate-driver-for-high-voltage-railway-applications/",
-      "ts": 1797105632
-    },
-    {
-      "link": "https://www.eejournal.com/industry_news/stmicroelectronics-reveals-advanced-digital-mems-vibration-sensor-for-early-fault-signature-detection/",
-      "ts": 1797105640
-    },
-    {
-      "link": "https://www.eejournal.com/industry_news/synopsys-announces-next-generation-tcad-platform-to-advance-semiconductor-rd-and-manufacturing/",
-      "ts": 1797105648
-    },
-    {
-      "link": "https://www.eejournal.com/industry_news/alpha-and-omega-semiconductor-introduces-4-channel-bus-voltage-and-current-monitoring-ic-for-ai-data-center-and-graphics-power-rail-telemetry/",
-      "ts": 1797105655
-    },
-    {
-      "link": "https://www.eejournal.com/industry_news/pickering-interfaces-expands-lxi-switching-range-with-2-5-kv-modules/",
-      "ts": 1797105662
-    },
-    {
-      "link": "https://blog.adafruit.com/2026/12/12/nasas-guide-to-aerodynamics/",
-      "ts": 1797105670
-    },
-    {
-      "link": "https://blog.adafruit.com/2026/12/11/retro-game-console-with-nfc-games-piday-raspberrypi/",
-      "ts": 1797105684
-    },
-    {
-      "link": "https://blog.adafruit.com/2026/12/11/adafruit-holiday-shipping-2026-deadlines-approaching-ups-3-day-2-day-and-next-day/",
-      "ts": 1797105693
-    },
-    {
-      "link": "https://blog.adafruit.com/2026/12/11/sparkle-motion-dance-shoes-adafruitlearnsystem/",
-      "ts": 1797105700
-    },
-    {
-      "link": "https://hackaday.com/2026/12/13/openscad-generates-a-printable-pet-palace/",
-      "ts": 1797189970
-    },
-    {
-      "link": "https://hackaday.com/2026/12/13/radio-direction-finding-with-rtl-sdr-and-gps-timing/",
-      "ts": 1797189983
-    },
-    {
-      "link": "https://hackaday.com/2026/12/13/reviving-a-mini-laptop-with-a-custom-ssd/",
-      "ts": 1797190013
-    },
-    {
-      "link": "https://hackaday.com/2026/12/12/solid-state-pump-can-pump-air-and-some-iron/",
-      "ts": 1797190029
-    },
-    {
-      "link": "https://hackaday.com/2026/12/12/flipper-zero-as-a-gpu-status-display/",
-      "ts": 1797190043
-    },
-    {
-      "link": "https://hackaday.com/2026/12/12/a-watch-that-runs-on-the-power-of-suck/",
-      "ts": 1797190060
-    },
-    {
-      "link": "https://www.eevblog.com/2026/12/12/eevblog-1790-its-alive-sharp-x68000-restoration-part-2/",
-      "ts": 1797190076
-    },
-    {
-      "link": "https://www.eevblog.com/2026/12/12/eevblog-1789-sharp-x68000-restoration-part-1/",
-      "ts": 1797190087
-    },
-    {
-      "link": "https://www.eevblog.com/2026/11/30/eevblog-1788-ai-put-in-a-pcb-spark-gap-will-it-work/",
-      "ts": 1797190105
-    },
-    {
-      "link": "https://www.eevblog.com/2026/11/30/eevblog-1786-owon-ads3500a-500mhz-oscilloscope-teardown/",
-      "ts": 1797190124
-    },
-    {
-      "link": "https://www.eevblog.com/2026/11/10/eevblog-1785-mailbag/",
-      "ts": 1797190142
-    },
-    {
-      "link": "https://www.eevblog.com/2026/11/05/eevblog-1784-claude-code-reverse-engineer-121gw-firmware-success/",
-      "ts": 1797190157
-    },
-    {
-      "link": "https://www.eevblog.com/2026/10/31/eevblog-1783-can-ai-reverse-engineer-the-121gw-multimeter-firmware/",
-      "ts": 1797190170
-    },
-    {
-      "link": "https://www.eevblog.com/2026/10/31/eevblog-1782-trezor-safe-3-hardware-wallet-teardown-inspection/",
-      "ts": 1797190182
-    },
-    {
-      "link": "https://www.eevblog.com/2026/10/27/eevblog-1781-a-95-hioki-multimeter-dt4215/",
-      "ts": 1797190193
+      "link": "https://www.embedded.com/from-code-to-compliance-ai-meets-misra/",
+      "ts": 1797283849
     },
     {
       "link": "https://www.embedded.com/iso-pas-8800-in-practice-embedded-security-lessons-how-ai-reshapes-asic-design-embedded-week-insights/",
-      "ts": 1797190216
+      "ts": 1797283863
+    },
+    {
+      "link": "https://www.embedded.com/simcom-launches-sim9650w-ai-module/",
+      "ts": 1797283910
     },
     {
       "link": "https://www.embedded.com/iso-pas-8800-in-practice-how-dataset-metadata-supports-the-adas-ai-safety-case/",
-      "ts": 1797190235
+      "ts": 1797283923
+    },
+    {
+      "link": "https://www.embedded.com/silicon-labs-antmicro-bring-virtual-hardware-testing-to-wireless-socs/",
+      "ts": 1797283982
+    },
+    {
+      "link": "https://www.embedded.com/altera-expands-defense-grade-fpga-portfolio/",
+      "ts": 1797283993
+    },
+    {
+      "link": "https://www.embedded.com/embedded-devices-under-attack-are-we-learning-the-wrong-security-lessons/",
+      "ts": 1797284003
+    },
+    {
+      "link": "https://www.embedded.com/grinn-canonical-bring-ubuntu-to-mediatek-genio-sbcs/",
+      "ts": 1797284012
+    },
+    {
+      "link": "https://www.embedded.com/silicon-labs-unveils-find-ecosystem-development-platform/",
+      "ts": 1797284022
+    },
+    {
+      "link": "https://www.embedded.com/analog-devices-launches-project-solas-for-ai-native-engineering/",
+      "ts": 1797284031
+    },
+    {
+      "link": "https://www.eejournal.com/industry_news/nxp-software-free-battery-pack-architecture-enables-changans-next-generation-vehicle/",
+      "ts": 1797284040
+    },
+    {
+      "link": "https://www.eejournal.com/industry_news/cea-leti-presents-first-cmos-compatible-hybrid-bonding-of-active-gan-rf-transistors-onto-a-300-mm-silicon-wafer/",
+      "ts": 1797284048
+    },
+    {
+      "link": "https://www.eejournal.com/industry_news/taoglas-transforms-world-first-ai-antenna-recommendation-engine-into-powerful-conversational-ai-chatbot/",
+      "ts": 1797284061
     }
   ],
   "sent_magazines": [
