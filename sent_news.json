@@ -1,84 +1,68 @@
 {
   "sent_news": [
     {
-      "link": "https://hackaday.com/2026/12/14/your-atari-st-can-now-speak-meshcore/",
-      "ts": 1797283672
+      "link": "https://hackaday.com/2026/12/15/tiny-basic-for-arduino-goes-to-hello-world-in-a-flash/",
+      "ts": 1797381589
     },
     {
-      "link": "https://hackaday.com/2026/12/14/an-rca-dr2010-numitron-clock/",
-      "ts": 1797283691
+      "link": "https://hackaday.com/2026/12/15/how-tv-manufacturers-are-detecting-tv-reviewers/",
+      "ts": 1797381618
     },
     {
-      "link": "https://hackaday.com/2026/12/14/you-can-now-play-grand-theft-auto-iii-on-the-nokia-n-gage/",
-      "ts": 1797283726
+      "link": "https://hackaday.com/2026/12/15/engine-tuning-and-digital-dash-on-the-game-boy/",
+      "ts": 1797381626
     },
     {
-      "link": "https://hackaday.com/2026/12/14/cheap-hotplate-gets-brain-transplant-new-enclosure/",
-      "ts": 1797283738
+      "link": "https://hackaday.com/2026/12/15/farewell-christopher-curry-who-planted-the-acorn/",
+      "ts": 1797381634
     },
     {
-      "link": "https://hackaday.com/2026/12/14/rp2040-fills-in-for-webcam/",
-      "ts": 1797283771
+      "link": "https://hackaday.com/2026/12/15/skip-waiting-for-toasted-bread-with-a-12-kw-toaster/",
+      "ts": 1797381642
     },
     {
-      "link": "https://hackaday.com/2026/12/13/esp32-helps-keep-ikea-air-quality-monitor-on-track/",
-      "ts": 1797283783
+      "link": "https://hackaday.com/2026/12/15/graphics-on-a-16x2-lcd/",
+      "ts": 1797381650
     },
     {
-      "link": "https://hackaday.com/2026/12/13/a-close-approach-shines-light-on-nearby-asteroids/",
-      "ts": 1797283808
+      "link": "https://www.eevblog.com/2026/12/12/eevblog-1790-its-alive-sharp-x68000-restoration-part-2/",
+      "ts": 1797381657
+    },
+    {
+      "link": "https://www.eevblog.com/2026/11/30/eevblog-1788-ai-put-in-a-pcb-spark-gap-will-it-work/",
+      "ts": 1797381728
+    },
+    {
+      "link": "https://www.eevblog.com/2026/11/30/eevblog-1787-top-5-jellybean-diodes/",
+      "ts": 1797381737
+    },
+    {
+      "link": "https://www.eevblog.com/2026/11/10/eevblog-1785-mailbag/",
+      "ts": 1797381846
+    },
+    {
+      "link": "https://www.eevblog.com/2026/11/05/eevblog-1784-claude-code-reverse-engineer-121gw-firmware-success/",
+      "ts": 1797381874
+    },
+    {
+      "link": "https://www.eevblog.com/2026/10/31/eevblog-1783-can-ai-reverse-engineer-the-121gw-multimeter-firmware/",
+      "ts": 1797381888
+    },
+    {
+      "link": "https://www.eevblog.com/2026/10/31/eevblog-1782-trezor-safe-3-hardware-wallet-teardown-inspection/",
+      "ts": 1797381896
+    },
+    {
+      "link": "https://www.embedded.com/seco-introduces-extended-linux-support-through-clea-os-pro/",
+      "ts": 1797382024
+    },
+    {
+      "link": "https://www.embedded.com/mikroe-adds-integrated-firmware-trace-tool-to-necto-studio/",
+      "ts": 1797382034
     },
     {
       "link": "https://www.embedded.com/from-code-to-compliance-ai-meets-misra/",
-      "ts": 1797283849
-    },
-    {
-      "link": "https://www.embedded.com/iso-pas-8800-in-practice-embedded-security-lessons-how-ai-reshapes-asic-design-embedded-week-insights/",
-      "ts": 1797283863
-    },
-    {
-      "link": "https://www.embedded.com/simcom-launches-sim9650w-ai-module/",
-      "ts": 1797283910
-    },
-    {
-      "link": "https://www.embedded.com/iso-pas-8800-in-practice-how-dataset-metadata-supports-the-adas-ai-safety-case/",
-      "ts": 1797283923
-    },
-    {
-      "link": "https://www.embedded.com/silicon-labs-antmicro-bring-virtual-hardware-testing-to-wireless-socs/",
-      "ts": 1797283982
-    },
-    {
-      "link": "https://www.embedded.com/altera-expands-defense-grade-fpga-portfolio/",
-      "ts": 1797283993
-    },
-    {
-      "link": "https://www.embedded.com/embedded-devices-under-attack-are-we-learning-the-wrong-security-lessons/",
-      "ts": 1797284003
-    },
-    {
-      "link": "https://www.embedded.com/grinn-canonical-bring-ubuntu-to-mediatek-genio-sbcs/",
-      "ts": 1797284012
-    },
-    {
-      "link": "https://www.embedded.com/silicon-labs-unveils-find-ecosystem-development-platform/",
-      "ts": 1797284022
-    },
-    {
-      "link": "https://www.embedded.com/analog-devices-launches-project-solas-for-ai-native-engineering/",
-      "ts": 1797284031
-    },
-    {
-      "link": "https://www.eejournal.com/industry_news/nxp-software-free-battery-pack-architecture-enables-changans-next-generation-vehicle/",
-      "ts": 1797284040
-    },
-    {
-      "link": "https://www.eejournal.com/industry_news/cea-leti-presents-first-cmos-compatible-hybrid-bonding-of-active-gan-rf-transistors-onto-a-300-mm-silicon-wafer/",
-      "ts": 1797284048
-    },
-    {
-      "link": "https://www.eejournal.com/industry_news/taoglas-transforms-world-first-ai-antenna-recommendation-engine-into-powerful-conversational-ai-chatbot/",
-      "ts": 1797284061
+      "ts": 1797382041
     }
   ],
   "sent_magazines": [
