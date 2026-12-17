@@ -1,70 +1,6 @@
 {
   "sent_news": [
     {
-      "link": "https://hackaday.com/2026/12/15/tiny-basic-for-arduino-goes-to-hello-world-in-a-flash/",
-      "ts": 1797381589
-    },
-    {
-      "link": "https://hackaday.com/2026/12/15/how-tv-manufacturers-are-detecting-tv-reviewers/",
-      "ts": 1797381618
-    },
-    {
-      "link": "https://hackaday.com/2026/12/15/engine-tuning-and-digital-dash-on-the-game-boy/",
-      "ts": 1797381626
-    },
-    {
-      "link": "https://hackaday.com/2026/12/15/farewell-christopher-curry-who-planted-the-acorn/",
-      "ts": 1797381634
-    },
-    {
-      "link": "https://hackaday.com/2026/12/15/skip-waiting-for-toasted-bread-with-a-12-kw-toaster/",
-      "ts": 1797381642
-    },
-    {
-      "link": "https://hackaday.com/2026/12/15/graphics-on-a-16x2-lcd/",
-      "ts": 1797381650
-    },
-    {
-      "link": "https://www.eevblog.com/2026/12/12/eevblog-1790-its-alive-sharp-x68000-restoration-part-2/",
-      "ts": 1797381657
-    },
-    {
-      "link": "https://www.eevblog.com/2026/11/30/eevblog-1788-ai-put-in-a-pcb-spark-gap-will-it-work/",
-      "ts": 1797381728
-    },
-    {
-      "link": "https://www.eevblog.com/2026/11/30/eevblog-1787-top-5-jellybean-diodes/",
-      "ts": 1797381737
-    },
-    {
-      "link": "https://www.eevblog.com/2026/11/10/eevblog-1785-mailbag/",
-      "ts": 1797381846
-    },
-    {
-      "link": "https://www.eevblog.com/2026/11/05/eevblog-1784-claude-code-reverse-engineer-121gw-firmware-success/",
-      "ts": 1797381874
-    },
-    {
-      "link": "https://www.eevblog.com/2026/10/31/eevblog-1783-can-ai-reverse-engineer-the-121gw-multimeter-firmware/",
-      "ts": 1797381888
-    },
-    {
-      "link": "https://www.eevblog.com/2026/10/31/eevblog-1782-trezor-safe-3-hardware-wallet-teardown-inspection/",
-      "ts": 1797381896
-    },
-    {
-      "link": "https://www.embedded.com/seco-introduces-extended-linux-support-through-clea-os-pro/",
-      "ts": 1797382024
-    },
-    {
-      "link": "https://www.embedded.com/mikroe-adds-integrated-firmware-trace-tool-to-necto-studio/",
-      "ts": 1797382034
-    },
-    {
-      "link": "https://www.embedded.com/from-code-to-compliance-ai-meets-misra/",
-      "ts": 1797382041
-    },
-    {
       "link": "https://hackaday.com/2026/12/15/take-a-sip-coaster-gently-reminds-you-to-hydrate/",
       "ts": 1797435357
     },
@@ -115,6 +51,22 @@
     {
       "link": "https://www.eejournal.com/industry_news/conga-connect-core-simplifies-bios-management-of-distributed-embedded-systems-throughout-the-product-lifecycle/",
       "ts": 1797435914
+    },
+    {
+      "link": "https://hackaday.com/2026/12/16/floss-weekly-episode-885-doesnt-have-to-be-terrible/",
+      "ts": 1797506273
+    },
+    {
+      "link": "https://hackaday.com/2026/12/16/making-a-3d-printed-rocket-engine-that-does-not-melt/",
+      "ts": 1797506392
+    },
+    {
+      "link": "https://www.eejournal.com/industry_news/bourns-introduces-five-aec-q200-compliant-shielded-power-inductor-series-for-automotive-power-applications/",
+      "ts": 1797506642
+    },
+    {
+      "link": "https://www.eejournal.com/article/which-one-is-the-robot/",
+      "ts": 1797506751
     }
   ],
   "sent_magazines": [
@@ -141,6 +93,9 @@
     "I-Connect007|November 2026",
     "PCB007|November 2026",
     "Design007|November 2026",
-    "SMT007|December 2026"
+    "SMT007|December 2026",
+    "I-Connect007|December 2026",
+    "PCB007|December 2026",
+    "Design007|December 2026"
   ]
 }
