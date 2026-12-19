@@ -1,22 +1,6 @@
 {
   "sent_news": [
     {
-      "link": "https://hackaday.com/2026/12/16/floss-weekly-episode-885-doesnt-have-to-be-terrible/",
-      "ts": 1797506273
-    },
-    {
-      "link": "https://hackaday.com/2026/12/16/making-a-3d-printed-rocket-engine-that-does-not-melt/",
-      "ts": 1797506392
-    },
-    {
-      "link": "https://www.eejournal.com/industry_news/bourns-introduces-five-aec-q200-compliant-shielded-power-inductor-series-for-automotive-power-applications/",
-      "ts": 1797506642
-    },
-    {
-      "link": "https://www.eejournal.com/article/which-one-is-the-robot/",
-      "ts": 1797506751
-    },
-    {
       "link": "https://hackaday.com/2026/12/18/fresh-baked-apple-pi-brings-back-hackintosh/",
       "ts": 1797590751
     },
@@ -39,6 +23,22 @@
     {
       "link": "https://www.embedded.com/xmems-cirrus-logic-simplify-audio-integration-in-ai-wearables/",
       "ts": 1797591712
+    },
+    {
+      "link": "https://hackaday.com/2026/12/18/which-is-faster-z80-or-6502-answering-the-ultimate-1980s-playground-question/",
+      "ts": 1797675633
+    },
+    {
+      "link": "https://www.embedded.com/how-memory-protection-units-work-and-where-they-fall-short/",
+      "ts": 1797675854
+    },
+    {
+      "link": "https://www.embedded.com/seco-introduces-extended-linux-support-through-clea-os-pro/",
+      "ts": 1797675874
+    },
+    {
+      "link": "https://www.embedded.com/mikroe-adds-integrated-firmware-trace-tool-to-necto-studio/",
+      "ts": 1797675897
     }
   ],
   "sent_magazines": [
