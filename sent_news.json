@@ -1,5 +1,50 @@
 {
-  "sent_news": [],
+  "sent_news": [
+    {
+      "link": "https://hackaday.com/2026/12/22/a-singing-fruit-fly/",
+      "ts": 1798026454
+    },
+    {
+      "link": "https://hackaday.com/2026/12/22/tomy-tutor-transfer-a-bitbanged-serial-port-in-tms9995-assembly/",
+      "ts": 1798026461
+    },
+    {
+      "link": "https://hackaday.com/2026/12/22/i-cast-a-very-small-lightning-bolt/",
+      "ts": 1798026469
+    },
+    {
+      "link": "https://hackaday.com/2026/12/22/the-fictional-invention-of-the-cell-phone/",
+      "ts": 1798026487
+    },
+    {
+      "link": "https://www.eevblog.com/2026/12/12/eevblog-1790-its-alive-sharp-x68000-restoration-part-2/",
+      "ts": 1798026509
+    },
+    {
+      "link": "https://www.eevblog.com/2026/12/12/eevblog-1789-sharp-x68000-restoration-part-1/",
+      "ts": 1798026518
+    },
+    {
+      "link": "https://www.eevblog.com/2026/11/30/eevblog-1788-ai-put-in-a-pcb-spark-gap-will-it-work/",
+      "ts": 1798026535
+    },
+    {
+      "link": "https://www.eevblog.com/2026/11/30/eevblog-1787-top-5-jellybean-diodes/",
+      "ts": 1798026542
+    },
+    {
+      "link": "https://www.eevblog.com/2026/11/30/eevblog-1786-owon-ads3500a-500mhz-oscilloscope-teardown/",
+      "ts": 1798026554
+    },
+    {
+      "link": "https://www.eevblog.com/2026/11/10/eevblog-1785-mailbag/",
+      "ts": 1798026563
+    },
+    {
+      "link": "https://www.eevblog.com/2026/11/05/eevblog-1784-claude-code-reverse-engineer-121gw-firmware-success/",
+      "ts": 1798026571
+    }
+  ],
   "sent_magazines": [
     "I-Connect007|June 2026",
     "SMT007|July 2026",
