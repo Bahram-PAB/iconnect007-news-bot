@@ -1,62 +1,6 @@
 {
   "sent_news": [
     {
-      "link": "https://hackaday.com/2026/12/24/fixture-based-3d-printing-for-no-supports/",
-      "ts": 1798113173
-    },
-    {
-      "link": "https://hackaday.com/2026/12/23/merry-christmascene/",
-      "ts": 1798113194
-    },
-    {
-      "link": "https://hackaday.com/2026/12/23/how-animal-cells-encode-their-position-in-the-body/",
-      "ts": 1798113251
-    },
-    {
-      "link": "https://hackaday.com/2026/12/23/overengineering-a-router-to-show-off-to-friends/",
-      "ts": 1798113282
-    },
-    {
-      "link": "https://hackaday.com/2026/12/23/the-pregnancy-test-actually-is-positive-for-doom-this-time/",
-      "ts": 1798113303
-    },
-    {
-      "link": "https://hackaday.com/2026/12/23/floss-weekly-episode-886-you-got-bruced/",
-      "ts": 1798113328
-    },
-    {
-      "link": "https://www.eevblog.com/2026/12/20/eevblog-1792-i-coded-a-game-35-year-ago-claude-ai-just-made-it-playable-again/",
-      "ts": 1798113354
-    },
-    {
-      "link": "https://www.eevblog.com/2026/11/30/eevblog-1788-ai-put-in-a-pcb-spark-gap-will-it-work/",
-      "ts": 1798113433
-    },
-    {
-      "link": "https://www.eevblog.com/2026/11/30/eevblog-1787-top-5-jellybean-diodes/",
-      "ts": 1798113451
-    },
-    {
-      "link": "https://www.eevblog.com/2026/11/30/eevblog-1786-owon-ads3500a-500mhz-oscilloscope-teardown/",
-      "ts": 1798113471
-    },
-    {
-      "link": "https://www.eevblog.com/2026/11/10/eevblog-1785-mailbag/",
-      "ts": 1798113531
-    },
-    {
-      "link": "https://www.eevblog.com/2026/11/05/eevblog-1784-claude-code-reverse-engineer-121gw-firmware-success/",
-      "ts": 1798113554
-    },
-    {
-      "link": "https://www.eevblog.com/2026/10/31/eevblog-1782-trezor-safe-3-hardware-wallet-teardown-inspection/",
-      "ts": 1798113635
-    },
-    {
-      "link": "https://www.embedded.com/congatec-launches-secure-remote-bios-update-platform/",
-      "ts": 1798113656
-    },
-    {
       "link": "https://hackaday.com/2026/12/25/experimental-demonstration-of-electron-photon-entanglement/",
       "ts": 1798199099
     },
@@ -115,6 +59,58 @@
     {
       "link": "https://www.embedded.com/cadence-agentic-ai-tools-accelerate-renesas-automotive-design/",
       "ts": 1798199458
+    },
+    {
+      "link": "https://hackaday.com/2026/12/26/investigating-the-purpose-of-vertical-pupils-in-nocturnal-mammals/",
+      "ts": 1798283661
+    },
+    {
+      "link": "https://hackaday.com/2026/12/25/sunset-vibes-with-a-camper-van-night-light/",
+      "ts": 1798283673
+    },
+    {
+      "link": "https://hackaday.com/2026/12/25/its-a-christmas-e-ink-bauble-miracle/",
+      "ts": 1798283698
+    },
+    {
+      "link": "https://hackaday.com/2026/12/25/egg-boy-color-was-designed-to-crack-a-smile-no-matter-the-size/",
+      "ts": 1798283729
+    },
+    {
+      "link": "https://www.eevblog.com/2026/11/30/eevblog-1788-ai-put-in-a-pcb-spark-gap-will-it-work/",
+      "ts": 1798283769
+    },
+    {
+      "link": "https://www.eevblog.com/2026/11/30/eevblog-1787-top-5-jellybean-diodes/",
+      "ts": 1798283789
+    },
+    {
+      "link": "https://www.eevblog.com/2026/11/10/eevblog-1785-mailbag/",
+      "ts": 1798283809
+    },
+    {
+      "link": "https://www.eevblog.com/2026/10/31/eevblog-1782-trezor-safe-3-hardware-wallet-teardown-inspection/",
+      "ts": 1798283833
+    },
+    {
+      "link": "https://www.embedded.com/synaptics-launches-ultra-low-power-dual-frequency-gnss-ic/",
+      "ts": 1798283857
+    },
+    {
+      "link": "https://www.embedded.com/congatec-launches-secure-remote-bios-update-platform/",
+      "ts": 1798283876
+    },
+    {
+      "link": "https://www.embedded.com/rethinking-edge-ai-economics-making-computer-vision-more-affordable/",
+      "ts": 1798283899
+    },
+    {
+      "link": "https://www.embedded.com/mpus-protect-safety-critical-tasks-but-struggle-with-ai-accelerators-ai-generated-code-cuts-misra-c-violations-embedded-week-insights/",
+      "ts": 1798283909
+    },
+    {
+      "link": "https://www.eejournal.com/industry_news/%c2%b5pls-jointly-developed-by-infineon-and-nichia-is-used-in-koitos-adb-headlamps-for-lexus-es/",
+      "ts": 1798283930
     }
   ],
   "sent_magazines": [
