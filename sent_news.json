@@ -1,52 +1,52 @@
 {
   "sent_news": [
     {
-      "link": "https://hackaday.com/2026/12/27/emulating-the-fairchild-f8-processor-with-an-avr/",
-      "ts": 1798370637
+      "link": "https://hackaday.com/2026/12/28/the-cube-collective-is-listening/",
+      "ts": 1798465040
     },
     {
-      "link": "https://hackaday.com/2026/12/26/portable-64-is-getting-real-hardware/",
-      "ts": 1798370657
+      "link": "https://hackaday.com/2026/12/27/floptini-usb-floppy-controller-on-a-pico-2/",
+      "ts": 1798465121
     },
     {
-      "link": "https://hackaday.com/2026/12/26/almighty-magnet-leads-the-field/",
-      "ts": 1798370670
+      "link": "https://hackaday.com/2026/12/27/hackaday-links-december-27-2026/",
+      "ts": 1798465166
     },
     {
-      "link": "https://hackaday.com/2026/12/26/excuse-me-while-i-boot-my-font/",
-      "ts": 1798370793
-    },
-    {
-      "link": "https://hackaday.com/2026/12/26/hiding-doom-inside-a-gif-of-doom-is-pretty-dope/",
-      "ts": 1798370812
+      "link": "https://www.eevblog.com/2026/12/20/eevblog-1792-i-coded-a-game-35-year-ago-claude-ai-just-made-it-playable-again/",
+      "ts": 1798465380
     },
     {
       "link": "https://www.eevblog.com/2026/12/12/eevblog-1790-its-alive-sharp-x68000-restoration-part-2/",
-      "ts": 1798370841
-    },
-    {
-      "link": "https://www.eevblog.com/2026/12/12/eevblog-1789-sharp-x68000-restoration-part-1/",
-      "ts": 1798370860
+      "ts": 1798465393
     },
     {
       "link": "https://www.eevblog.com/2026/11/30/eevblog-1788-ai-put-in-a-pcb-spark-gap-will-it-work/",
-      "ts": 1798370881
+      "ts": 1798465416
     },
     {
       "link": "https://www.eevblog.com/2026/11/30/eevblog-1787-top-5-jellybean-diodes/",
-      "ts": 1798370892
-    },
-    {
-      "link": "https://www.eevblog.com/2026/11/30/eevblog-1786-owon-ads3500a-500mhz-oscilloscope-teardown/",
-      "ts": 1798370911
+      "ts": 1798465437
     },
     {
       "link": "https://www.eevblog.com/2026/11/10/eevblog-1785-mailbag/",
-      "ts": 1798370928
+      "ts": 1798465517
+    },
+    {
+      "link": "https://www.eevblog.com/2026/11/05/eevblog-1784-claude-code-reverse-engineer-121gw-firmware-success/",
+      "ts": 1798465533
+    },
+    {
+      "link": "https://www.eevblog.com/2026/10/31/eevblog-1783-can-ai-reverse-engineer-the-121gw-multimeter-firmware/",
+      "ts": 1798465552
+    },
+    {
+      "link": "https://www.embedded.com/can-risc-v-mcus-meet-functional-safety-requirements-in-automotive-systems/",
+      "ts": 1798465568
     },
     {
       "link": "https://www.embedded.com/making-computer-vision-more-affordable-case-study-lora-based-search-and-rescue-system-embedded-week-insights/",
-      "ts": 1798370967
+      "ts": 1798465586
     }
   ],
   "sent_magazines": [
