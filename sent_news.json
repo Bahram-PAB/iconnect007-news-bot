@@ -1,108 +1,56 @@
 {
   "sent_news": [
     {
-      "link": "https://hackaday.com/2026/12/29/a-muon-was-detected-to-ring-this-bell/",
-      "ts": 1798549137
+      "link": "https://hackaday.com/2026/12/31/found-on-a-cd-the-source-for-microsoft-windows-3-1/",
+      "ts": 1798720781
     },
     {
-      "link": "https://hackaday.com/2026/12/28/measuring-20-nanometer-displacements-with-an-opto-interrupter/",
-      "ts": 1798549227
+      "link": "https://hackaday.com/2026/12/31/the-morris-worm-source-code-surfaces/",
+      "ts": 1798720804
     },
     {
-      "link": "https://hackaday.com/2026/12/28/40c3-liberating-distance-measurement-on-the-esp32-c3/",
-      "ts": 1798549238
+      "link": "https://hackaday.com/2026/12/30/unboxing-and-booting-an-untouched-nearly-unknown-pc-from-1983/",
+      "ts": 1798720846
     },
     {
-      "link": "https://hackaday.com/2026/12/28/open-source-laser-powder-bed-fusion-machine/",
-      "ts": 1798549282
+      "link": "https://hackaday.com/2026/12/30/floss-weekly-episode-887-the-fractured-whiteboard/",
+      "ts": 1798720876
+    },
+    {
+      "link": "https://hackaday.com/2026/12/30/can-you-imagine-a-more-exciting-ps2-game-than-windows-nt/",
+      "ts": 1798720971
     },
     {
       "link": "https://www.eevblog.com/2026/12/28/eevblog-1793-a-very-merry-dumpster-sony-xmas/",
-      "ts": 1798549299
-    },
-    {
-      "link": "https://www.eevblog.com/2026/12/12/eevblog-1789-sharp-x68000-restoration-part-1/",
-      "ts": 1798549323
-    },
-    {
-      "link": "https://www.eevblog.com/2026/11/30/eevblog-1786-owon-ads3500a-500mhz-oscilloscope-teardown/",
-      "ts": 1798549353
-    },
-    {
-      "link": "https://www.embedded.com/aptiv-nvidia-expand-collaboration-for-physical-ai/",
-      "ts": 1798549395
-    },
-    {
-      "link": "https://www.embedded.com/synaptics-launches-ultra-low-power-dual-frequency-gnss-ic/",
-      "ts": 1798549429
-    },
-    {
-      "link": "https://www.embedded.com/congatec-launches-secure-remote-bios-update-platform/",
-      "ts": 1798549475
-    },
-    {
-      "link": "https://www.embedded.com/kudelski-axelera-advance-quantum-resilient-ai-security/",
-      "ts": 1798549567
-    },
-    {
-      "link": "https://hackaday.com/2026/12/30/nes-snes-controllers-can-work-on-apple-ii-no-hardware-mods-needed/",
-      "ts": 1798632706
-    },
-    {
-      "link": "https://hackaday.com/2026/12/29/read-hackaday-on-retrocampus-bbs/",
-      "ts": 1798632721
-    },
-    {
-      "link": "https://hackaday.com/2026/12/29/40c3-key-knowledge-in-lockpicking/",
-      "ts": 1798632799
-    },
-    {
-      "link": "https://hackaday.com/2026/12/29/how-to-detect-microwave-popcorn-pops-reliably/",
-      "ts": 1798632811
-    },
-    {
-      "link": "https://hackaday.com/2026/12/29/software-upgrades-for-diy-goes-stations/",
-      "ts": 1798632819
+      "ts": 1798721053
     },
     {
       "link": "https://www.eevblog.com/2026/12/20/eevblog-1792-i-coded-a-game-35-year-ago-claude-ai-just-made-it-playable-again/",
-      "ts": 1798632828
+      "ts": 1798721066
     },
     {
       "link": "https://www.eevblog.com/2026/12/12/eevblog-1790-its-alive-sharp-x68000-restoration-part-2/",
-      "ts": 1798632840
+      "ts": 1798721092
     },
     {
-      "link": "https://www.eevblog.com/2026/11/30/eevblog-1788-ai-put-in-a-pcb-spark-gap-will-it-work/",
-      "ts": 1798632856
+      "link": "https://www.eevblog.com/2026/12/12/eevblog-1789-sharp-x68000-restoration-part-1/",
+      "ts": 1798721153
     },
     {
       "link": "https://www.eevblog.com/2026/11/30/eevblog-1787-top-5-jellybean-diodes/",
-      "ts": 1798632871
+      "ts": 1798721271
     },
     {
-      "link": "https://www.eevblog.com/2026/11/10/eevblog-1785-mailbag/",
-      "ts": 1798632895
+      "link": "https://www.eevblog.com/2026/11/30/eevblog-1786-owon-ads3500a-500mhz-oscilloscope-teardown/",
+      "ts": 1798721285
     },
     {
-      "link": "https://www.eevblog.com/2026/10/31/eevblog-1783-can-ai-reverse-engineer-the-121gw-multimeter-firmware/",
-      "ts": 1798632972
+      "link": "https://www.embedded.com/sk-hynix-starts-mass-production-of-8-high-hbm4e-memory/",
+      "ts": 1798721500
     },
     {
       "link": "https://www.embedded.com/st-unveils-50-w-gan-flyback-reference-design-for-led-smps/",
-      "ts": 1798632994
-    },
-    {
-      "link": "https://www.embedded.com/can-risc-v-mcus-meet-functional-safety-requirements-in-automotive-systems/",
-      "ts": 1798633096
-    },
-    {
-      "link": "https://www.embedded.com/case-study-lora-based-search-and-rescue-system/",
-      "ts": 1798633123
-    },
-    {
-      "link": "https://www.embedded.com/rethinking-edge-ai-economics-making-computer-vision-more-affordable/",
-      "ts": 1798633146
+      "ts": 1798721557
     }
   ],
   "sent_magazines": [
