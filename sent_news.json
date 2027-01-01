@@ -1,56 +1,52 @@
 {
   "sent_news": [
     {
-      "link": "https://hackaday.com/2026/12/31/found-on-a-cd-the-source-for-microsoft-windows-3-1/",
-      "ts": 1798720781
+      "link": "https://hackaday.com/2027/01/01/nanopositioner-precisely-slides-to-the-right-slides-to-the-left/",
+      "ts": 1798808821
     },
     {
-      "link": "https://hackaday.com/2026/12/31/the-morris-worm-source-code-surfaces/",
-      "ts": 1798720804
+      "link": "https://hackaday.com/2027/01/01/blendy-cad-for-android/",
+      "ts": 1798808881
     },
     {
-      "link": "https://hackaday.com/2026/12/30/unboxing-and-booting-an-untouched-nearly-unknown-pc-from-1983/",
-      "ts": 1798720846
+      "link": "https://hackaday.com/2026/12/31/diy-e-paper-clamshell-typer/",
+      "ts": 1798808946
     },
     {
-      "link": "https://hackaday.com/2026/12/30/floss-weekly-episode-887-the-fractured-whiteboard/",
-      "ts": 1798720876
-    },
-    {
-      "link": "https://hackaday.com/2026/12/30/can-you-imagine-a-more-exciting-ps2-game-than-windows-nt/",
-      "ts": 1798720971
-    },
-    {
-      "link": "https://www.eevblog.com/2026/12/28/eevblog-1793-a-very-merry-dumpster-sony-xmas/",
-      "ts": 1798721053
+      "link": "https://hackaday.com/2026/12/31/a-look-inside-the-esp32-s3s-multi-die-package/",
+      "ts": 1798809062
     },
     {
       "link": "https://www.eevblog.com/2026/12/20/eevblog-1792-i-coded-a-game-35-year-ago-claude-ai-just-made-it-playable-again/",
-      "ts": 1798721066
-    },
-    {
-      "link": "https://www.eevblog.com/2026/12/12/eevblog-1790-its-alive-sharp-x68000-restoration-part-2/",
-      "ts": 1798721092
+      "ts": 1798809259
     },
     {
       "link": "https://www.eevblog.com/2026/12/12/eevblog-1789-sharp-x68000-restoration-part-1/",
-      "ts": 1798721153
+      "ts": 1798809387
     },
     {
-      "link": "https://www.eevblog.com/2026/11/30/eevblog-1787-top-5-jellybean-diodes/",
-      "ts": 1798721271
+      "link": "https://www.eevblog.com/2026/11/30/eevblog-1788-ai-put-in-a-pcb-spark-gap-will-it-work/",
+      "ts": 1798809399
     },
     {
-      "link": "https://www.eevblog.com/2026/11/30/eevblog-1786-owon-ads3500a-500mhz-oscilloscope-teardown/",
-      "ts": 1798721285
+      "link": "https://www.eevblog.com/2026/11/10/eevblog-1785-mailbag/",
+      "ts": 1798809576
     },
     {
-      "link": "https://www.embedded.com/sk-hynix-starts-mass-production-of-8-high-hbm4e-memory/",
-      "ts": 1798721500
+      "link": "https://www.eevblog.com/2026/11/05/eevblog-1784-claude-code-reverse-engineer-121gw-firmware-success/",
+      "ts": 1798809630
     },
     {
-      "link": "https://www.embedded.com/st-unveils-50-w-gan-flyback-reference-design-for-led-smps/",
-      "ts": 1798721557
+      "link": "https://www.eevblog.com/2026/10/31/eevblog-1783-can-ai-reverse-engineer-the-121gw-multimeter-firmware/",
+      "ts": 1798809680
+    },
+    {
+      "link": "https://www.embedded.com/embedded-com-top-10-articles-of-2026/",
+      "ts": 1798809742
+    },
+    {
+      "link": "https://www.embedded.com/embedded-com-top-10-products-of-2026/",
+      "ts": 1798809844
     }
   ],
   "sent_magazines": [
